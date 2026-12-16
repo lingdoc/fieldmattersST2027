@@ -1,0 +1,443 @@
+word,freq,match_type,matched_key,matched_gloss,candidates,sample_trn,sample_eng
+a,138,EXACT,a,LNK,a,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+nira,127,EXACT,nira,3SG.GEN,nira,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+i,83,EXACT,i,LOC,i,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+ku,76,EXACT,ku,NOM,ku,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+cingra,51,EXACT,cingra,3SG.NOM,cingra|ngra,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+wawa,48,EXACT,wawa,child,wawa,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+tu,48,EXACT,tu,OBL,tu,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+kuya,43,EXACT,kuya,that.NOM,kuya,itini i laluma' nu talid kuya takula' nikawrira masadak a milaliw kuya takula' tuni kafuti' nunian a wawa,But the frog inside the bottle went out and left when the child was sleeping.
+nu,42,EXACT,nu,GEN,nu,ira ku wacu a mi si'ayaw cangra tura takula' itini i kafuti' nu nira,There was a dog and they faced the frog. It slept here.
+itini,36,EXACT,itini,here,itini,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+takula,29,OOV,,,takula|kula,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+aku,28,OOV,,,aku,icuwaitu hakini kuya takula' aku sa'an kura wawa a mikilim,'Where is my frog?' The child looked for (the frog).
+sa'an,25,OOV,,,sa'an|sa'|'an,icuwaitu hakini kuya takula' aku sa'an kura wawa a mikilim,'Where is my frog?' The child looked for (the frog).
+tuya,25,OOV,,,tuya,ira ku ccay a wacu mapulintu nira kuya talid tuya patelian tuya takula nuya wawa saka,"Because there was a dog, and therefore the bottle where the child put the frog toppled."
+ta,24,EXACT,ta,then,ta,ta tayni satu itini,Then he came here.
+kilang,24,EXACT,kilang,tree,kilang,mikalic tu kilang a mipitpit tu,(He) climbed up a tree to pick fruits.
+ccay,23,EXACT,ccay,one,ccay,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+u,21,EXACT,u,CN,u,sa'an cingra a mikilim a miceli' u takula' aku icuwatu sa'an cingra,He searched and called. 'Where is my frog?'
+ira,20,EXACT,ira,EXIST,ira,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+saka,19,EXACT,saka,therefore,saka,ira ku ccay a wacu mapulintu nira kuya talid tuya patelian tuya takula nuya wawa saka,"Because there was a dog, and therefore the bottle where the child put the frog toppled."
+tatuluay,19,EXACT,tatuluay,CA-three-AY,tatuluay|tatulu|tuluay|tulu,ta padangen nu tatuluay a wawa cingra a miparu tuya,Three children helped that child load the basket.
+falucu,17,OOV,,,falucu,mararumtu ku falucu' nunian a wawa,The child was sad.
+kiya,17,EXACT,kiya,there,kiya,saka malepettu nira ku ccay a takula' initu kiya nu makuay a takula' sa'an ku falucu' nira,"He thus grabbed one frog. 'This is my frog,' thought he."
+heci,17,EXACT,heci,fruit,heci,nika u tayal nira i u mipitpitay tu heci nu kilang,His work was pick fruits.
+sa,16,EXACT,sa,instrument.to.accompish.a.task,sa,na wacu sa'an sa cekucekud sa'an cingra a mi mi anin tunian a matatingay i fafa'ed a a ma'an kura'an,"The dog was jumping, playing with something hung above."
+malingaday,16,AFFIX_STEM,malingad,depart,malingaday|malingad|lingaday|lingad,ira ku c'cay a malingaday,There was a farmer (worker).
+satu,13,OOV,,,satu,ma'an satu kuya takula' aku,'What happened to my frog?'
+mi,11,EXACT,mi,precious,mi,ira ku wacu a mi si'ayaw cangra tura takula' itini i kafuti' nu nira,There was a dog and they faced the frog. It slept here.
+nuya,11,EXACT,nuya,that.GEN,nuya,ira ku ccay a wacu mapulintu nira kuya talid tuya patelian tuya takula nuya wawa saka,"Because there was a dog, and therefore the bottle where the child put the frog toppled."
+kiyafes,11,EXACT,kiyafes,guava,kiyafes,uya u kiyafes kura pitpitan nira,The fruit that he plucked is guava.
+mikilim,10,EXACT,mikilim,seek,mikilim|kilim,icuwaitu hakini kuya takula' aku sa'an kura wawa a mikilim,'Where is my frog?' The child looked for (the frog).
+tamdaw,10,EXACT,tamdaw,person,tamdaw|tamd|mdaw,nikawrila ira ku c'cay a mi mipaka'enay tu siri a mitafsiw tu pipitpit nunian a c'cay a tamdaw,"However, there was a shepherd who passed the person who was plucking fruits."
+nengnenghan,10,AFFIX_STEM,nengneng,look,nengnenghan|nengneng,ta mitakaway kuninian wasanaytu ku falucu' nira saka nengnenghan nira kuya wawa,"Seeing those children, he believed that they were the thieves."
+mipitpit,9,OOV,,,mipitpit|pitpit,mikalic tu kilang a mipitpit tu,(He) climbed up a tree to pick fruits.
+su'elin,9,OOV,,,su'elin,su'elin kita u ma u malingaday,We farmers are really hard-working.
+wacu,8,OOV,,,wacu,ira ku wacu a mi si'ayaw cangra tura takula' itini i kafuti' nu nira,There was a dog and they faced the frog. It slept here.
+tura,8,OOV,,,tura,ira ku wacu a mi si'ayaw cangra tura takula' itini i kafuti' nu nira,There was a dog and they faced the frog. It slept here.
+ya,8,OOV,,,ya,malipahaktu ku falucu' a nira a pakaaraw tu ya takula',He was glad to see the frog.
+c'cay,8,OOV,,,c'cay|c'c,ira ku c'cay a malingaday,There was a farmer (worker).
+tiya,7,EXACT,tiya,then,tiya,nengnenghanen mumukhantu nuya wacu ku kuya patelian nira tiya takula' a talid,The dog got into the bottle where he put the frog.
+kuna,7,OOV,,,kuna,mima'an han isu ku patelian aku tu takula' wa hananay nuna wawa kuna wacu,'Why did you play with the bottle where I put the frog?' The child scolded the dog.
+tayra,7,EXACT,tayra,go,tayra|yra,tayra cingra i kilakilangan mikilim tunian a 'pung,He went to the forest and searched the hole.
+itira,7,EXACT,itira,there,itira,kilimen nira itira awaayitu,"He searched there, only to find nothing."
+tahira,7,EXACT,tahira,arrive,tahira|hira,tahira itini itini tu i kilakilangan cingra a mikilim tuya takula',"At this point, he went to the forest to look for the frog."
+langa,7,EXACT,langa,basket,langa,nengnenghan nira tusatu a kiyafes a langa ku kiyafes nira tu ni alaan nira tu haci nuya kiyafes nira,He saw that two baskets were filled with the guavas that he plucked.
+fakar,7,EXACT,fakar,basket,fakar,mipatala cira tu tulu a fakar sapipatala nira tu heci nu kilang saka tayra cira i umah nira a mipitpit,"He prepared three baskets for holding the fruits, so he went to the farmland to pick (fruits)."
+mita'elif,7,EXACT,mita'elif,PASS,mita'elif|ta'elif,ira ku ccay mikitingay tu siri a fa'inayan mita'elif itini i la'enu nu pipitpitan nira tu kilang,There was a man pulling a goat along; (he) passed the tree where he picked fruits.
+miceli,6,PREFIX_STEM,cel,righteous,miceli|celi,sa'an cingra a mikilim a miceli' u takula' aku icuwatu sa'an cingra,He searched and called. 'Where is my frog?'
+ma,6,EXACT,ma,NUM,ma,c<um>ikay a mikilim cingra ta matalaw ku falucu' nira tuni ka ira nuna ma malunem,"He ran and searched, afraid of this deer."
+ca'ay,6,OOV,,,ca'ay|ca',ca'ay kahemhem ku falucu' nira tu saka tamaaw tuya takula',He didn't give up. He wanted to find the frog.
+siri,6,EXACT,siri,goat,siri,nikawrila ira ku c'cay a mi mipaka'enay tu siri a mitafsiw tu pipitpit nunian a c'cay a tamdaw,"However, there was a shepherd who passed the person who was plucking fruits."
+manengneng,6,EXACT,manengneng,seen,manengneng|nengneng,manengneng nira kuya mipitpitan nunian a malingaday a tamdaw,"He saw the worker, who was plucking (fruits)."
+niya,6,OOV,,,niya,nikawlira tahira i fatad kuya wawa tiuhan niya c widang nira,"However, halfway, his friends whistled."
+tayal,6,EXACT,tayal,work,tayal|yal,su'elin mio'ok sa ku 'ayam manengneng nira hay uya tayal aku sa'an l<um>uwadtu cingra a tayni i umah nira,"When chickens crowed, he thought ""ah, my work,"" and he got up and went to his farm."
+nikawrira,5,EXACT,nikawrira,But,nikawrira|kawrira,itini i laluma' nu talid kuya takula' nikawrira masadak a milaliw kuya takula' tuni kafuti' nunian a wawa,But the frog inside the bottle went out and left when the child was sleeping.
+hakini,5,OOV,,,hakini,icuwaitu hakini kuya takula' aku sa'an kura wawa a mikilim,'Where is my frog?' The child looked for (the frog).
+kura,5,OOV,,,kura,icuwaitu hakini kuya takula' aku sa'an kura wawa a mikilim,'Where is my frog?' The child looked for (the frog).
+maaraw,5,OOV,,,maaraw|maar|araw,ta tahira itini maaraw nira ku ccay a malunem,He saw a deer there.
+ho,5,OOV,,,ho,saka tahira cingra itini mikilim ho cingra tuya,"At this point, he was still searching."
+nika,5,EXACT,nika,mill,nika,icuwaay kunu nu makuay hakiya sa'an cingra nika,"'Which one is mine,' said he."
+mitafsiw,5,PREFIX_STEM,mita,1PL,mitafsiw|tafsiw,nikawrila ira ku c'cay a mi mipaka'enay tu siri a mitafsiw tu pipitpit nunian a c'cay a tamdaw,"However, there was a shepherd who passed the person who was plucking fruits."
+minengneng,5,EXACT,minengneng,look,minengneng|nengneng,manengneng nira watah ku haci nira nuna kiyafes sa'an a minengneng mitafsiw tiya mikitingay tu siri,"He saw the fruit, the guavas; the person who pulled the goat along passed and saw (the guavas)."
+tusa,5,OOV,,,tusa,minengneng tu ni alaan nuya malingaday a tamdaw nengnenghan nira tusa a langa watah ku haci nunini a kiyafes sa'an,He looked at what the farmer plucked and saw two baskets were full of guavas.
+ka'emangay,5,OOV,,,ka'emangay|ka'emang|'emangay|'emang,ta afa miha halafintu i ira ku ccay a ka'emangay wawa mikulisiw mita'elif tura pipitpitan nira tura kilang a heci i,There was a child riding a bike; (the child) passed the tree where he picked fruits.
+talid,4,PREFIX_STEM,tali,taro,talid|lid,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+nunian,4,OOV,,,nunian|nuni,itini i laluma' nu talid kuya takula' nikawrira masadak a milaliw kuya takula' tuni kafuti' nunian a wawa,But the frog inside the bottle went out and left when the child was sleeping.
+patelian,4,AFFIX_STEM,pateli,put,patelian|pateli|telian|teli,ira ku ccay a wacu mapulintu nira kuya talid tuya patelian tuya takula nuya wawa saka,"Because there was a dog, and therefore the bottle where the child put the frog toppled."
+icuwatu,4,OOV,,,icuwatu|icuwa,sa'an cingra a mikilim a miceli' u takula' aku icuwatu sa'an cingra,He searched and called. 'Where is my frog?'
+han,4,EXACT,han,ps,han,mima'an han isu ku patelian aku tu takula' wa hananay nuna wawa kuna wacu,'Why did you play with the bottle where I put the frog?' The child scolded the dog.
+tayni,4,EXACT,tayni,come,tayni|yni,ta tayni satu itini,Then he came here.
+na,4,EXACT,na,from,na,na wacu sa'an sa cekucekud sa'an cingra a mi mi anin tunian a matatingay i fafa'ed a a ma'an kura'an,"The dog was jumping, playing with something hung above."
+mapulin,4,EXACT,mapulin,AF-fall,mapulin|pulin,mapulin cingra tu pikiliman aca nira makunkun itini i kilakilangan,"He fell when he was searching, falling down from the tree."
+matalaw,4,EXACT,matalaw,afraid,matalaw|matal|talaw|tal,matalaw cingra,He was afraid.
+mikalic,4,EXACT,mikalic,ride,mikalic|kalic,mikalic tu kilang a mipitpit tu,(He) climbed up a tree to pick fruits.
+uya,4,OOV,,,uya,uya u kiyafes kura pitpitan nira,The fruit that he plucked is guava.
+kafung,4,OOV,,,kafung|fung,matawad nira ku kafung,He forgot the hat.
+mitakaway,4,EXACT,mitakaway,steal,mitakaway|mitakaw|takaway|takaw,ta pafulien haca nuya widang nira tiya tatuluay a wawa kuya kafung tuya mitakaway tu a wawa,"His friends, those three children, returned the hat to the child, who stole the fruits."
+haci,4,EXACT,haci,fruit,haci,su'elin tahirahan nira ccay aca tapangan kuya nipaluma'an nira su'elin a malufic ku haci nira itira ku raheker nu falucu' nira,"When he arrived, (he saw) only one tree (what he planted) was fruitful, and he felt satisfied."
+harateng,4,EXACT,harateng,thought,harateng,saka harateng sa cingra i kakoyhan aku ku ccay fakar latek ca'ay pakaaraw saka,"So he thought, 'If I take one basket, maybe he won't see it.'"
+paruhan,3,OOV,,,paruhan|paru|ruhan,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+cangra,3,EXACT,cangra,3PL,cangra,ira ku wacu a mi si'ayaw cangra tura takula' itini i kafuti' nu nira,There was a dog and they faced the frog. It slept here.
+milaliw,3,EXACT,milaliw,flee,milaliw|laliw,itini i laluma' nu talid kuya takula' nikawrira masadak a milaliw kuya takula' tuni kafuti' nunian a wawa,But the frog inside the bottle went out and left when the child was sleeping.
+nuna,3,OOV,,,nuna,mima'an han isu ku patelian aku tu takula' wa hananay nuna wawa kuna wacu,'Why did you play with the bottle where I put the frog?' The child scolded the dog.
+kilakilangan,3,EXACT,kilakilangan,tree,kilakilangan|kilakilang,tayra cingra i kilakilangan mikilim tunian a 'pung,He went to the forest and searched the hole.
+pung,3,OOV,,,pung,tayra cingra i kilakilangan mikilim tunian a 'pung,He went to the forest and searched the hole.
+fafa'ed,3,PREFIX_STEM,fafa,carry.a.baby.tied.on.one's.back,fafa'ed|fa'ed,na wacu sa'an sa cekucekud sa'an cingra a mi mi anin tunian a matatingay i fafa'ed a a ma'an kura'an,"The dog was jumping, playing with something hung above."
+haca,3,EXACT,haca,again,haca,saka m miceli' haca cingra u takula' aku,"He was still calling, 'My frog!'"
+aca,3,EXACT,aca,originally,aca,mapulin cingra tu pikiliman aca nira makunkun itini i kilakilangan,"He fell when he was searching, falling down from the tree."
+pakaaraw,3,PREFIX_STEM,paka,causative.prefix,pakaaraw|pakaar|kaaraw|kaar,ta lipahak satu falucu' nira pakaaraw tu na takula' itini i fafaed nu fukeloh,He was glad to see the frog on the rock.
+la'enu,3,OOV,,,la'enu,aluman kura takula' itini i la'enu,There were many frogs below.
+kanicaw,3,OOV,,,kanicaw|kanic|nicaw|nic,ta maepud cingra mifun cingra a pateli itini i kanicaw,"Then he went down. He unpacked the fruits, and put them into a basket."
+miparu,3,OOV,,,miparu|paru,ta padangen nu tatuluay a wawa cingra a miparu tuya,Three children helped that child load the basket.
+mipadang,3,EXACT,mipadang,help,mipadang|padang,a mi paru a mipadang a mipudpud,(They) helped pick up (the guavas).
+fatad,3,EXACT,fatad,half.way,fatad,nikawlira tahira i fatad kuya wawa tiuhan niya c widang nira,"However, halfway, his friends whistled."
+widang,3,OOV,,,widang,nikawlira tahira i fatad kuya wawa tiuhan niya c widang nira,"However, halfway, his friends whistled."
+mipitpitay,3,OOV,,,mipitpitay|mipitpit|pitpitay|pitpit,ta tahira kuya tatuluay a wawa tuya mipitpitay tu a matu'asay a fayinayan,Those three children came to where the elder was plucking fruits.
+matu'asay,3,OOV,,,matu'asay|matu'as|tu'asay|tu'as,ta tahira kuya tatuluay a wawa tuya mipitpitay tu a matu'asay a fayinayan,Those three children came to where the elder was plucking fruits.
+malingad,3,EXACT,malingad,depart,malingad|lingad,ira ku ccay a tamdaw malingad tayni i lutuk,There was a person who went to the mountain.
+umah,3,OOV,,,umah,su'elin mio'ok sa ku 'ayam manengneng nira hay uya tayal aku sa'an l<um>uwadtu cingra a tayni i umah nira,"When chickens crowed, he thought ""ah, my work,"" and he got up and went to his farm."
+adihay,3,EXACT,adihay,many,adihay|adih,naw han adihay ku nipaluma'an nira a kiyafes itini i lutuk nira saka u lal<um>uwadtu cingra a tayra a miala tunini a kiyafes nira,"He grew many guavas in the mountain, so he got up and went to pluck guavas."
+miala,3,EXACT,miala,took,miala|ala,naw han adihay ku nipaluma'an nira a kiyafes itini i lutuk nira saka u lal<um>uwadtu cingra a tayra a miala tunini a kiyafes nira,"He grew many guavas in the mountain, so he got up and went to pluck guavas."
+alaan,3,AFFIX_STEM,ala,take,alaan|ala,nengnenghan nira tusatu a kiyafes a langa ku kiyafes nira tu ni alaan nira tu haci nuya kiyafes nira,He saw that two baskets were filled with the guavas that he plucked.
+mikitingay,3,AFFIX_STEM,mikiting,colt,mikitingay|mikiting|kitingay|kiting,kiya ira ku ccay mikitingay tu siri a tamdaw pakayra a mitafsiw,"Then, a person who pulled a goat along passed."
+pakayra,3,EXACT,pakayra,out,pakayra|kayra,kiya ira ku ccay mikitingay tu siri a tamdaw pakayra a mitafsiw,"Then, a person who pulled a goat along passed."
+alahan,3,AFFIX_STEM,ala,take,alahan|ala,alahan nira ku ccay a langa paruhan nira i kuliciw nira na nuya mikuliciw cingra,"He took one basket and put it on his bike, and then he rode his bike away."
+cira,3,EXACT,cira,3SG,cira,mipatala cira tu tulu a fakar sapipatala nira tu heci nu kilang saka tayra cira i umah nira a mipitpit,"He prepared three baskets for holding the fruits, so he went to the farmland to pick (fruits)."
+tulu,3,OOV,,,tulu,mipatala cira tu tulu a fakar sapipatala nira tu heci nu kilang saka tayra cira i umah nira a mipitpit,"He prepared three baskets for holding the fruits, so he went to the farmland to pick (fruits)."
+pipitpitan,3,OOV,,,pipitpitan|pipitpit|pitpitan|pitpit,ira ku ccay mikitingay tu siri a fa'inayan mita'elif itini i la'enu nu pipitpitan nira tu kilang,There was a man pulling a goat along; (he) passed the tree where he picked fruits.
+kulisiw,3,OOV,,,kulisiw,ta telihan nira ku kulisiw nira i tatihi,He put his bike by the side.
+saikor,3,AFFIX_STEM,ikor,after,saikor|ikor,sanengnengnengnenghan nira saikor saikor sa u fongoh nira minengneng i puling sa kulisiw nira itini i fatad nu lalan,"He looked around and turned round to see, falling from his bike halfway."
+kaku,3,PREFIX_STEM,kak,say,kaku,harateng sa maan satu kaku sa'an,"He thought, 'What should I do?'"
+anini,3,EXACT,anini,today,anini,anini ku tayal aku u milisuay tu matuasay,"Now, my job is to take care of elders."
+mialaan,2,AFFIX_STEM,miala,took,mialaan|miala|alaan|ala,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+kafuti,2,OOV,,,kafuti|futi,ira ku wacu a mi si'ayaw cangra tura takula' itini i kafuti' nu nira,There was a dog and they faced the frog. It slept here.
+tuni,2,OOV,,,tuni,itini i laluma' nu talid kuya takula' nikawrira masadak a milaliw kuya takula' tuni kafuti' nunian a wawa,But the frog inside the bottle went out and left when the child was sleeping.
+icuwaitu,2,OOV,,,icuwaitu|icuwa,icuwaitu hakini kuya takula' aku sa'an kura wawa a mikilim,'Where is my frog?' The child looked for (the frog).
+mapulintu,2,AFFIX_STEM,mapulin,AF-fall,mapulintu|mapulin|pulintu|pulin,ira ku ccay a wacu mapulintu nira kuya talid tuya patelian tuya takula nuya wawa saka,"Because there was a dog, and therefore the bottle where the child put the frog toppled."
+ma'an,2,OOV,,,ma'an|ma'|'an,ma'an satu kuya takula' aku,'What happened to my frog?'
+talacuwatu,2,PREFIX_STEM,tala,wait,talacuwatu|talacuwa|lacuwatu|lacuwa,saka talacuwatu kuya takula' aku sa'an cingra a miceli' a mikilim,'Where is my frog?' He called and searched.
+tunian,2,OOV,,,tunian|tuni,tayra cingra i kilakilangan mikilim tunian a 'pung,He went to the forest and searched the hole.
+suta,2,OOV,,,suta,ira ku ccay a 'pung itini i suta',There was a hole here on the ground.
+m,2,OOV,,,m,saka m miceli' haca cingra u takula' aku,"He was still calling, 'My frog!'"
+cingranan,2,PREFIX_STEM,cingra,3SG.NOM,cingranan|cingran|ngranan|ngran,tayra ku ccay a a 'anekak mi sapi siwpaw itini i cingranan,"Here came an eagle, which wanted to dive towards him."
+ongcuy,2,PREFIX_STEM,ong,priest,ongcuy,ta tayni satu cingra i fafa'ed nu ongcuy a miceli',He went up onto the rock and called.
+malunem,2,OOV,,,malunem|lunem,ta tahira itini maaraw nira ku ccay a malunem,He saw a deer there.
+ka,2,EXACT,ka,connective.in.negative.word.combinations.where.would.be.used.in.a.positive.statement:.‘I.don’t.know’,ka,c<um>ikay a mikilim cingra ta matalaw ku falucu' nira tuni ka ira nuna ma malunem,"He ran and searched, afraid of this deer."
+nanum,2,OOV,,,nanum,alul satu cingra a mapulin itini i i nanum,He fell into the water. He was drowning.
+fafaed,2,EXACT,fafaed,TOP,fafaed|faed,tahira itini maarawtu nira itini i fafaed nu ongcuy ku kuya takula atura wacu nira,"At this point, he saw the frog and his dog on the rock."
+fukeloh,2,OOV,,,fukeloh,ta lipahak satu falucu' nira pakaaraw tu na takula' itini i fafaed nu fukeloh,He was glad to see the frog on the rock.
+makuay,2,OOV,,,makuay|maku|kuay,icuwaay kunu nu makuay hakiya sa'an cingra nika,"'Which one is mine,' said he."
+telihan,2,AFFIX_STEM,teli,put,telihan|teli,a telihan nira itini i kaayaw nira a miapid ku mipitpitan nira a,He put the fruits he plucked into a bag in front of him.
+kaayaw,2,PREFIX_STEM,aya,exclamation.showing.displeasure.or.question,kaayaw|kaay|ayaw,a telihan nira itini i kaayaw nira a miapid ku mipitpitan nira a,He put the fruits he plucked into a bag in front of him.
+mipitpitan,2,OOV,,,mipitpitan|mipitpit|pitpitan|pitpit,a telihan nira itini i kaayaw nira a miapid ku mipitpitan nira a,He put the fruits he plucked into a bag in front of him.
+kyafes,2,OOV,,,kyafes,ta mafun nira itini kanicaw kuya mipipitpitan nira a kyafes,"Then, he put the guavas that he plucked into the basket."
+miliyaw,2,AFFIX_STEM,liyaw,repeat,miliyaw|miliy|liyaw|liy,miliyaw haca cingra a mikalic a mipitpit a mi tuya,He climbed up again to pluck fruits.
+pipitpit,2,OOV,,,pipitpit|pitpit,nikawrila ira ku c'cay a mi mipaka'enay tu siri a mitafsiw tu pipitpit nunian a c'cay a tamdaw,"However, there was a shepherd who passed the person who was plucking fruits."
+pakakurisiway,2,PREFIX_STEM,paka,causative.prefix,pakakurisiway|pakakurisiw|kakurisiway|kakurisiw,ira ku c'cay a wawa tu pakakurisiway,There was a child who was riding a bicycle.
+lalan,2,EXACT,lalan,road,lalan|lal|lan,laklak satu kuya nira itira i lalan,His fruits were scattered over the road.
+mipudpud,2,OOV,,,mipudpud|pudpud,a mi paru a mipadang a mipudpud,(They) helped pick up (the guavas).
+milaliwtu,2,AFFIX_STEM,milaliw,flee,milaliwtu|milaliw|laliwtu|laliw,milaliwtu kuya wawa,The child left.
+maepudtu,2,OOV,,,maepudtu|maepud|epudtu|epud,"maepudtu cingra tu sakinatusa nira a mipitpit m,/ anu awa kunian a c'cay a aku a","He plucked fruits the second time and went down, ""How come one basket of fruits is gone?"""
+lutuk,2,OOV,,,lutuk,ira ku ccay a tamdaw malingad tayni i lutuk,There was a person who went to the mountain.
+ayam,2,EXACT,ayam,birds,ayam,su'elin mio'ok sa ku 'ayam manengneng nira hay uya tayal aku sa'an l<um>uwadtu cingra a tayni i umah nira,"When chickens crowed, he thought ""ah, my work,"" and he got up and went to his farm."
+naw,2,EXACT,naw,why,naw,naw han adihay ku nipaluma'an nira a kiyafes itini i lutuk nira saka u lal<um>uwadtu cingra a tayra a miala tunini a kiyafes nira,"He grew many guavas in the mountain, so he got up and went to pluck guavas."
+nipaluma'an,2,OOV,,,nipaluma'an|nipaluma'|paluma'an|paluma',naw han adihay ku nipaluma'an nira a kiyafes itini i lutuk nira saka u lal<um>uwadtu cingra a tayra a miala tunini a kiyafes nira,"He grew many guavas in the mountain, so he got up and went to pluck guavas."
+tunini,2,OOV,,,tunini,naw han adihay ku nipaluma'an nira a kiyafes itini i lutuk nira saka u lal<um>uwadtu cingra a tayra a miala tunini a kiyafes nira,"He grew many guavas in the mountain, so he got up and went to pluck guavas."
+tusatu,2,OOV,,,tusatu|tusa,nengnenghan nira tusatu a kiyafes a langa ku kiyafes nira tu ni alaan nira tu haci nuya kiyafes nira,He saw that two baskets were filled with the guavas that he plucked.
+ni,2,EXACT,ni,genitive.of.singular.personal.names,ni,nengnenghan nira tusatu a kiyafes a langa ku kiyafes nira tu ni alaan nira tu haci nuya kiyafes nira,He saw that two baskets were filled with the guavas that he plucked.
+watah,2,OOV,,,watah,manengneng nira watah ku haci nira nuna kiyafes sa'an a minengneng mitafsiw tiya mikitingay tu siri,"He saw the fruit, the guavas; the person who pulled the goat along passed and saw (the guavas)."
+caho,2,OOV,,,caho,caho ira kuya pa ka kuliciway a wawa,"Before long, there was a child that rode a bike."
+kuliciw,2,EXACT,kuliciw,bike,kuliciw,alahan nira ku ccay a langa paruhan nira i kuliciw nira na nuya mikuliciw cingra,"He took one basket and put it on his bike, and then he rode his bike away."
+talaw,2,EXACT,talaw,be.afraid,talaw|tal|law,mapulintu ku pikuliciw nira masasungtul tunini u fikeloh naw han u talaw nira kuraran nitakawan nira,The bike hit a rock so he fell; this was because he was afraid.
+matira,2,EXACT,matira,like.that,matira|tira,saka matira ma'pud satu cingra nengenghan nira awa'aytu ku ccay a langa mararomtu kuya malingaday a tamdaw,"So he went down, and saw one basket was gone. The farmer was sad."
+ruray,2,OOV,,,ruray|rur,u ruray nira mipitpit maharateng aku ku u ruray nu malingaday nu mita matiya u malingaday itini i niyaro' nu mita,"His toil of picking fruits is reminiscent of our toil as farmers, like the farmers in our village."
+mita,2,EXACT,mita,1PL,mita,u ruray nira mipitpit maharateng aku ku u ruray nu malingaday nu mita matiya u malingaday itini i niyaro' nu mita,"His toil of picking fruits is reminiscent of our toil as farmers, like the farmers in our village."
+huni,2,OOV,,,huni,huni maherektu cingra mipitpit i patayraentu nira i fakar nira,"Before long, (after) he finished picking the fruits, he put them in his basket."
+matumesay,2,OOV,,,matumesay|matumes|tumesay|tumes,paruhan nira i nengnenghan ca'ay katumes ku tulu a fakar tusa ku matumel matumesay,"He put them (in the baskets), but the three baskets didn't seem to be full. (Only) two were full."
+sanengnengnengneng,2,PREFIX_STEM,nengneng,look,sanengnengnengneng|nengnengnengneng,mipitpit cingra tu kilang i sanengnengnengneng sa'an kiya siri tura heci nu kilang sakak<um>a'enan,"When he was picking fruits, the goat looked around and wanted to eat the fruits."
+pinengneng,2,AFFIX_STEM,nengneng,look,pinengneng|nengneng,nengnenghan nira kuya malingaday i ca'ay pinengneng cingranan,"He looked at the farmer, (but the farmer) didn't see him."
+sanengnengnengnenghan,2,PREFIX_STEM,nengneng,look,sanengnengnengnenghan|sanengnengnengneng|nengnengnengnenghan|nengnengnengneng,sapitakawan tu ccay nika sanengnengnengnenghan nira i,(He) wanted to steal one (basket) and looked around.
+fongoh,2,EXACT,fongoh,head,fongoh,sanengnengnengnenghan nira saikor saikor sa u fongoh nira minengneng i puling sa kulisiw nira itini i fatad nu lalan,"He looked around and turned round to see, falling from his bike halfway."
+sanengnenghan,2,AFFIX_STEM,nengneng,look,sanengnenghan|sanengneng|nengnenghan|nengneng,sanengnenghan nira kuya tatuluay aciyah kuna tatuluay wawa mipadang takuwanan sa'an cingra i,"'Ah, the three children helped me,' he thought."
+miliyastu,2,AFFIX_STEM,liyas,departed,miliyastu|miliyas|liyastu|liyas,ta ma miliyastu cingra,The he left.
+kafong,2,EXACT,kafong,hat,kafong|fong,kafong matefad ila'enok i pudpuden nuya ccay ka'emangay wawa,"The hat fell onto the ground, and one of the children picked it up."
+haw,2,EXACT,haw,Or,haw,ma tacuwatu kuna mi mialaan aku a heci nu kilang haw sa'an cingra,'Where were the fruits that I picked?'
+polo,2,OOV,,,polo,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+pitilidan,2,AFFIX_STEM,tilid,divorce,pitilidan|pitilid|tilidan|tilid,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+matuasay,2,OOV,,,matuasay|matuas|tuasay|tuas,mihakerong tu matuasay malingad minanam tu tayal nu malingaday,I worked with the elders and learned farming.
+misi'ayaw,1,EXACT,misi'ayaw,face,misi'ayaw|misi'ay|'ayaw|'ay,ira ku ccay a wawa misi'ayaw cingra tu mialaan nira takula' paruhan nira itini i ccay a talid,"There was a child facing the frog he caught, putting (it) in a bottle"
+si'ayaw,1,OOV,,,si'ayaw|si'ay|'ayaw|'ay,ira ku wacu a mi si'ayaw cangra tura takula' itini i kafuti' nu nira,There was a dog and they faced the frog. It slept here.
+laluma,1,OOV,,,laluma,itini i laluma' nu talid kuya takula' nikawrira masadak a milaliw kuya takula' tuni kafuti' nunian a wawa,But the frog inside the bottle went out and left when the child was sleeping.
+masadak,1,EXACT,masadak,come.out,masadak|dak,itini i laluma' nu talid kuya takula' nikawrira masadak a milaliw kuya takula' tuni kafuti' nunian a wawa,But the frog inside the bottle went out and left when the child was sleeping.
+milaliwitu,1,AFFIX_STEM,milaliw,flee,milaliwitu|milaliw|laliwitu|laliw,milaliwitu kuya takula',The frog left.
+mararumtu,1,OOV,,,mararumtu|mararum|rarumtu|rarum,mararumtu ku falucu' nunian a wawa,The child was sad.
+nengnenghanen,1,PREFIX_STEM,nengneng,look,nengnenghanen|nengnenghan,nengnenghanen mumukhantu nuya wacu ku kuya patelian nira tiya takula' a talid,The dog got into the bottle where he put the frog.
+mumukhantu,1,OOV,,,mumukhantu|mumukhan|mukhantu|mukhan,nengnenghanen mumukhantu nuya wacu ku kuya patelian nira tiya takula' a talid,The dog got into the bottle where he put the frog.
+mima'an,1,OOV,,,mima'an|mima'|ma'an|ma',mima'an han isu ku patelian aku tu takula' wa hananay nuna wawa kuna wacu,'Why did you play with the bottle where I put the frog?' The child scolded the dog.
+isu,1,OOV,,,isu,mima'an han isu ku patelian aku tu takula' wa hananay nuna wawa kuna wacu,'Why did you play with the bottle where I put the frog?' The child scolded the dog.
+wa,1,OOV,,,wa,mima'an han isu ku patelian aku tu takula' wa hananay nuna wawa kuna wacu,'Why did you play with the bottle where I put the frog?' The child scolded the dog.
+hananay,1,EXACT,hananay,called,hananay|hanan,mima'an han isu ku patelian aku tu takula' wa hananay nuna wawa kuna wacu,'Why did you play with the bottle where I put the frog?' The child scolded the dog.
+tuna,1,OOV,,,tuna,itini i hakini tuna 'pung sa'an ku falucu' nira a miceli','Is it inside this hole?' he said so and called.
+mararum,1,OOV,,,mararum|rarum,mararum ku falucu' nira,He was sad.
+kilimen,1,EXACT,kilimen,look.for,kilimen|kilim,kilimen nira itira awaayitu,"He searched there, only to find nothing."
+awaayitu,1,AFFIX_STEM,awaay,not.EXIST,awaayitu|awaay,kilimen nira itira awaayitu,"He searched there, only to find nothing."
+cekucekud,1,OOV,,,cekucekud,na wacu sa'an sa cekucekud sa'an cingra a mi mi anin tunian a matatingay i fafa'ed a a ma'an kura'an,"The dog was jumping, playing with something hung above."
+anin,1,OOV,,,anin,na wacu sa'an sa cekucekud sa'an cingra a mi mi anin tunian a matatingay i fafa'ed a a ma'an kura'an,"The dog was jumping, playing with something hung above."
+matatingay,1,PREFIX_STEM,mata,eye,matatingay|matating|tatingay|tating,na wacu sa'an sa cekucekud sa'an cingra a mi mi anin tunian a matatingay i fafa'ed a a ma'an kura'an,"The dog was jumping, playing with something hung above."
+kura'an,1,OOV,,,kura'an|kura',na wacu sa'an sa cekucekud sa'an cingra a mi mi anin tunian a matatingay i fafa'ed a a ma'an kura'an,"The dog was jumping, playing with something hung above."
+ca'ayay,1,EXACT,ca'ayay,NEG,ca'ayay|ca'ay,ca'ayay pitulas a mikilim tuya takula' nira saka,He kept looking for his frog.
+pitulas,1,OOV,,,pitulas|tulas,ca'ayay pitulas a mikilim tuya takula' nira saka,He kept looking for his frog.
+pikiliman,1,AFFIX_STEM,kilim,look.for,pikiliman|pikilim|kiliman|kilim,mapulin cingra tu pikiliman aca nira makunkun itini i kilakilangan,"He fell when he was searching, falling down from the tree."
+makunkun,1,OOV,,,makunkun|kunkun,mapulin cingra tu pikiliman aca nira makunkun itini i kilakilangan,"He fell when he was searching, falling down from the tree."
+wakang,1,OOV,,,wakang,wakang satu itini i suta' kuna wawa,The child lay on the ground.
+anekak,1,OOV,,,anekak,tayra ku ccay a a 'anekak mi sapi siwpaw itini i cingranan,"Here came an eagle, which wanted to dive towards him."
+sapi,1,OOV,,,sapi,tayra ku ccay a a 'anekak mi sapi siwpaw itini i cingranan,"Here came an eagle, which wanted to dive towards him."
+siwpaw,1,OOV,,,siwpaw|siwp|wpaw,tayra ku ccay a a 'anekak mi sapi siwpaw itini i cingranan,"Here came an eagle, which wanted to dive towards him."
+c<um>ikay,1,OOV,,,c<um>ikay|c<um>ik,c<um>ikay a mikilim cingra ta matalaw ku falucu' nira tuni ka ira nuna ma malunem,"He ran and searched, afraid of this deer."
+alul,1,OOV,,,alul,alul satu cingra a mapulin itini i i nanum,He fell into the water. He was drowning.
+tahiratu,1,AFFIX_STEM,tahira,arrive,tahiratu|tahira|hiratu|hira,saka tahiratu itini cingra ma alulitu cingra i nanum,He was drowning in the water.
+alulitu,1,OOV,,,alulitu|alul,saka tahiratu itini cingra ma alulitu cingra i nanum,He was drowning in the water.
+nura,1,OOV,,,nura,nikawrira ma nura wacu cingra saka,But the dog rescued him.
+toronghantu,1,OOV,,,toronghantu|toronghan,itini satu cingra a toronghantu nira kura wacu i fungoh nu nira itini i nanunanuman,"Here, he carried the dog on his head in the water."
+fungoh,1,OOV,,,fungoh,itini satu cingra a toronghantu nira kura wacu i fungoh nu nira itini i nanunanuman,"Here, he carried the dog on his head in the water."
+nanunanuman,1,OOV,,,nanunanuman|nanunanum,itini satu cingra a toronghantu nira kura wacu i fungoh nu nira itini i nanunanuman,"Here, he carried the dog on his head in the water."
+kahemhem,1,EXACT,kahemhem,endure,kahemhem|hemhem,ca'ay kahemhem ku falucu' nira tu saka tamaaw tuya takula',He didn't give up. He wanted to find the frog.
+tamaaw,1,AFFIX_STEM,tama,find,tamaaw|tama|maaw,ca'ay kahemhem ku falucu' nira tu saka tamaaw tuya takula',He didn't give up. He wanted to find the frog.
+mikilimay,1,AFFIX_STEM,mikilim,seek,mikilimay|mikilim|kilimay|kilim,saka mikilimay ho cingra tuya takula' han nira,He was still looking for his frog.
+maarawtu,1,OOV,,,maarawtu|maaraw|arawtu|araw,tahira itini maarawtu nira itini i fafaed nu ongcuy ku kuya takula atura wacu nira,"At this point, he saw the frog and his dog on the rock."
+atura,1,OOV,,,atura,tahira itini maarawtu nira itini i fafaed nu ongcuy ku kuya takula atura wacu nira,"At this point, he saw the frog and his dog on the rock."
+lipahak,1,EXACT,lipahak,happy,lipahak,ta lipahak satu falucu' nira pakaaraw tu na takula' itini i fafaed nu fukeloh,He was glad to see the frog on the rock.
+aluman,1,OOV,,,aluman|alum,aluman kura takula' itini i la'enu,There were many frogs below.
+icuwaay,1,OOV,,,icuwaay|icuwa,icuwaay kunu nu makuay hakiya sa'an cingra nika,"'Which one is mine,' said he."
+kunu,1,OOV,,,kunu,icuwaay kunu nu makuay hakiya sa'an cingra nika,"'Which one is mine,' said he."
+hakiya,1,OOV,,,hakiya,icuwaay kunu nu makuay hakiya sa'an cingra nika,"'Which one is mine,' said he."
+niraay,1,AFFIX_STEM,nira,3SG.GEN,niraay|nira|raay,ira ku ccay tu nu niraay a a takula',One of them was his frog.
+malepettu,1,OOV,,,malepettu|malepet|lepettu|lepet,saka malepettu nira ku ccay a takula' initu kiya nu makuay a takula' sa'an ku falucu' nira,"He thus grabbed one frog. 'This is my frog,' thought he."
+initu,1,PREFIX_STEM,ini,here,initu,saka malepettu nira ku ccay a takula' initu kiya nu makuay a takula' sa'an ku falucu' nira,"He thus grabbed one frog. 'This is my frog,' thought he."
+malipahaktu,1,AFFIX_STEM,lipahak,happy,malipahaktu|malipahak|lipahaktu|lipahak,malipahaktu ku falucu' a nira a pakaaraw tu ya takula',He was glad to see the frog.
+pitpitan,1,OOV,,,pitpitan|pitpit|tpitan|tpit,uya u kiyafes kura pitpitan nira,The fruit that he plucked is guava.
+miapid,1,OOV,,,miapid|apid,a telihan nira itini i kaayaw nira a miapid ku mipitpitan nira a,He put the fruits he plucked into a bag in front of him.
+maepud,1,OOV,,,maepud|epud,ta maepud cingra mifun cingra a pateli itini i kanicaw,"Then he went down. He unpacked the fruits, and put them into a basket."
+mifun,1,OOV,,,mifun|fun,ta maepud cingra mifun cingra a pateli itini i kanicaw,"Then he went down. He unpacked the fruits, and put them into a basket."
+pateli,1,EXACT,pateli,put,pateli|teli,ta maepud cingra mifun cingra a pateli itini i kanicaw,"Then he went down. He unpacked the fruits, and put them into a basket."
+mafun,1,OOV,,,mafun|fun,ta mafun nira itini kanicaw kuya mipipitpitan nira a kyafes,"Then, he put the guavas that he plucked into the basket."
+mipipitpitan,1,OOV,,,mipipitpitan|mipipitpit|pipitpitan|pipitpit,ta mafun nira itini kanicaw kuya mipipitpitan nira a kyafes,"Then, he put the guavas that he plucked into the basket."
+telien,1,EXACT,telien,put,telien|teli,ta telien nira itini i kaayaw nu nira,He put them in the front.
+nikawrila,1,PREFIX_STEM,nika,mill,nikawrila|kawrila,nikawrila ira ku c'cay a mi mipaka'enay tu siri a mitafsiw tu pipitpit nunian a c'cay a tamdaw,"However, there was a shepherd who passed the person who was plucking fruits."
+mipaka'enay,1,PREFIX_STEM,paka,causative.prefix,mipaka'enay|mipaka'en|paka'enay|paka'en,nikawrila ira ku c'cay a mi mipaka'enay tu siri a mitafsiw tu pipitpit nunian a c'cay a tamdaw,"However, there was a shepherd who passed the person who was plucking fruits."
+maala,1,EXACT,maala,be.taken,maala|ala,maala nira ku c'cay a a,He took one basket.
+pakalicen,1,EXACT,pakalicen,CAU-climb-PF,pakalicen|pakalic|kalicen|kalic,ta pakalicen nira itini i kurisiw nira,Then he put it onto the bicycle.
+kurisiw,1,OOV,,,kurisiw,ta pakalicen nira itini i kurisiw nira,Then he put it onto the bicycle.
+matakaw,1,AFFIX_STEM,takaw,steal,matakaw|matak|takaw|tak,matakaw nira kiya c'cay a nu ya nira a kyafes,"He stole a basket of fruits, that is, guavas."
+pakakurisiw,1,PREFIX_STEM,paka,causative.prefix,pakakurisiw|kakurisiw,ta pakakurisiw kuya wawa mastul nira ku c'cay a fukeloh mapulin,"That child, riding a bicycle, tripped over a stone and fell."
+mastul,1,EXACT,mastul,PF-collide,mastul|stul,ta pakakurisiw kuya wawa mastul nira ku c'cay a fukeloh mapulin,"That child, riding a bicycle, tripped over a stone and fell."
+laklak,1,EXACT,laklak,scatter,laklak,laklak satu kuya nira itira i lalan,His fruits were scattered over the road.
+padangen,1,EXACT,padangen,help,padangen|padang|dangen|dang,ta padangen nu tatuluay a wawa cingra a miparu tuya,Three children helped that child load the basket.
+matumus,1,AFFIX_STEM,tumus,head.louse,matumus|tumus,ta matumus nira kuya,He loaded the basket.
+paru,1,OOV,,,paru,a mi paru a mipadang a mipudpud,(They) helped pick up (the guavas).
+nikawlira,1,PREFIX_STEM,nika,mill,nikawlira|kawlira,nikawlira tahira i fatad kuya wawa tiuhan niya c widang nira,"However, halfway, his friends whistled."
+tiuhan,1,OOV,,,tiuhan|tiu,nikawlira tahira i fatad kuya wawa tiuhan niya c widang nira,"However, halfway, his friends whistled."
+c,1,OOV,,,c,nikawlira tahira i fatad kuya wawa tiuhan niya c widang nira,"However, halfway, his friends whistled."
+matawad,1,PREFIX_STEM,matawa,laugh,matawad|tawad,matawad nira ku kafung,He forgot the hat.
+pafulien,1,OOV,,,pafulien|pafuli|fulien|fuli,ta pafulien haca nuya widang nira tiya tatuluay a wawa kuya kafung tuya mitakaway tu a wawa,"His friends, those three children, returned the hat to the child, who stole the fruits."
+manga'ay,1,EXACT,manga'ay,good,manga'ay|manga'|nga'ay|nga',ta m manga'ay ku falucu' nira,He was kind.
+pafelien,1,EXACT,pafelien,give,pafelien|pafeli|felien|feli,pafelien nira kuya wawa tu alac'cay tuya,He gave each person a fruit.
+alac'cay,1,PREFIX_STEM,ala,take,alac'cay|alac'c,pafelien nira kuya wawa tu alac'cay tuya,He gave each person a fruit.
+mipadangay,1,AFFIX_STEM,mipadang,help,mipadangay|mipadang|padangay|padang,ta milaliwtu kuya tatuluay tiya mipadangay tuya mitakaway tuya a pakakurisiway a wawa,"Then, they left the child who rode a bicycle and stole the fruits."
+fayinayan,1,OOV,,,fayinayan|fayinay,ta tahira kuya tatuluay a wawa tuya mipitpitay tu a matu'asay a fayinayan,Those three children came to where the elder was plucking fruits.
+tataluay,1,OOV,,,tataluay|tatalu|taluay|talu,manengneng nira kuya tataluay a wawa tu nikak<um>a'en nu ya wawa,"He saw the three children, who were eating (fruits)."
+nikak<um>a'en,1,PREFIX_STEM,nika,mill,nikak<um>a'en|nikak<um>a'|kak<um>a'en|kak<um>a',manengneng nira kuya tataluay a wawa tu nikak<um>a'en nu ya wawa,"He saw the three children, who were eating (fruits)."
+sakinatusa,1,PREFIX_STEM,saki,asks,sakinatusa|kinatusa,"maepudtu cingra tu sakinatusa nira a mipitpit m,/ anu awa kunian a c'cay a aku a","He plucked fruits the second time and went down, ""How come one basket of fruits is gone?"""
+"m,/",1,OOV,,,"m,/","maepudtu cingra tu sakinatusa nira a mipitpit m,/ anu awa kunian a c'cay a aku a","He plucked fruits the second time and went down, ""How come one basket of fruits is gone?"""
+anu,1,OOV,,,anu,"maepudtu cingra tu sakinatusa nira a mipitpit m,/ anu awa kunian a c'cay a aku a","He plucked fruits the second time and went down, ""How come one basket of fruits is gone?"""
+awa,1,EXACT,awa,no,awa,"maepudtu cingra tu sakinatusa nira a mipitpit m,/ anu awa kunian a c'cay a aku a","He plucked fruits the second time and went down, ""How come one basket of fruits is gone?"""
+kunian,1,OOV,,,kunian|kuni,"maepudtu cingra tu sakinatusa nira a mipitpit m,/ anu awa kunian a c'cay a aku a","He plucked fruits the second time and went down, ""How come one basket of fruits is gone?"""
+kuninian,1,OOV,,,kuninian|kunini,ta mitakaway kuninian wasanaytu ku falucu' nira saka nengnenghan nira kuya wawa,"Seeing those children, he believed that they were the thieves."
+wasanaytu,1,OOV,,,wasanaytu|wasanay,ta mitakaway kuninian wasanaytu ku falucu' nira saka nengnenghan nira kuya wawa,"Seeing those children, he believed that they were the thieves."
+kita,1,EXACT,kita,we,kita,su'elin kita u ma u malingaday,We farmers are really hard-working.
+mio'ok,1,OOV,,,mio'ok|o'ok,su'elin mio'ok sa ku 'ayam manengneng nira hay uya tayal aku sa'an l<um>uwadtu cingra a tayni i umah nira,"When chickens crowed, he thought ""ah, my work,"" and he got up and went to his farm."
+hay,1,OOV,,,hay,su'elin mio'ok sa ku 'ayam manengneng nira hay uya tayal aku sa'an l<um>uwadtu cingra a tayni i umah nira,"When chickens crowed, he thought ""ah, my work,"" and he got up and went to his farm."
+l<um>uwadtu,1,OOV,,,l<um>uwadtu|l<um>uwad,su'elin mio'ok sa ku 'ayam manengneng nira hay uya tayal aku sa'an l<um>uwadtu cingra a tayni i umah nira,"When chickens crowed, he thought ""ah, my work,"" and he got up and went to his farm."
+lal<um>uwadtu,1,OOV,,,lal<um>uwadtu|lal<um>uwad,naw han adihay ku nipaluma'an nira a kiyafes itini i lutuk nira saka u lal<um>uwadtu cingra a tayra a miala tunini a kiyafes nira,"He grew many guavas in the mountain, so he got up and went to pluck guavas."
+tahirahan,1,AFFIX_STEM,tahira,arrive,tahirahan|tahira|hirahan|hira,su'elin tahirahan nira ccay aca tapangan kuya nipaluma'an nira su'elin a malufic ku haci nira itira ku raheker nu falucu' nira,"When he arrived, (he saw) only one tree (what he planted) was fruitful, and he felt satisfied."
+tapangan,1,EXACT,tapangan,stump,tapangan|tapang|pangan|pang,su'elin tahirahan nira ccay aca tapangan kuya nipaluma'an nira su'elin a malufic ku haci nira itira ku raheker nu falucu' nira,"When he arrived, (he saw) only one tree (what he planted) was fruitful, and he felt satisfied."
+malufic,1,OOV,,,malufic|lufic,su'elin tahirahan nira ccay aca tapangan kuya nipaluma'an nira su'elin a malufic ku haci nira itira ku raheker nu falucu' nira,"When he arrived, (he saw) only one tree (what he planted) was fruitful, and he felt satisfied."
+raheker,1,EXACT,raheker,satisfied,raheker,su'elin tahirahan nira ccay aca tapangan kuya nipaluma'an nira su'elin a malufic ku haci nira itira ku raheker nu falucu' nira,"When he arrived, (he saw) only one tree (what he planted) was fruitful, and he felt satisfied."
+mialatu,1,AFFIX_STEM,miala,took,mialatu|miala|alatu|ala,mialatu cingra a pakayakay a miala tu kiyafes nira,He took a ladder to pluck guavas.
+pakayakay,1,EXACT,pakayakay,bridge,pakayakay|pakayak|kayakay|kayak,mialatu cingra a pakayakay a miala tu kiyafes nira,He took a ladder to pluck guavas.
+ka'anuf,1,OOV,,,ka'anuf|'anuf,nikawrira ca'ay ka'anuf kuya pa'acaay tu siri,But the person who sold goats was not greedy.
+pa'acaay,1,OOV,,,pa'acaay|pa'aca|'acaay|'aca,nikawrira ca'ay ka'anuf kuya pa'acaay tu siri,But the person who sold goats was not greedy.
+pa,1,EXACT,pa,causative.prefix,pa,caho ira kuya pa ka kuliciway a wawa,"Before long, there was a child that rode a bike."
+kuliciway,1,AFFIX_STEM,kuliciw,bike,kuliciway|kuliciw,caho ira kuya pa ka kuliciway a wawa,"Before long, there was a child that rode a bike."
+unini,1,OOV,,,unini,unini a wawa su'elin caho ho katu'as u wawa ho kunini a wawa pakayra a mitafsiw,"Really, the child has not grown up; he passed there."
+katu'as,1,OOV,,,katu'as|tu'as,unini a wawa su'elin caho ho katu'as u wawa ho kunini a wawa pakayra a mitafsiw,"Really, the child has not grown up; he passed there."
+kunini,1,OOV,,,kunini,unini a wawa su'elin caho ho katu'as u wawa ho kunini a wawa pakayra a mitafsiw,"Really, the child has not grown up; he passed there."
+nunini,1,OOV,,,nunini,minengneng tu ni alaan nuya malingaday a tamdaw nengnenghan nira tusa a langa watah ku haci nunini a kiyafes sa'an,He looked at what the farmer plucked and saw two baskets were full of guavas.
+mikuliciw,1,AFFIX_STEM,kuliciw,bike,mikuliciw|kuliciw,alahan nira ku ccay a langa paruhan nira i kuliciw nira na nuya mikuliciw cingra,"He took one basket and put it on his bike, and then he rode his bike away."
+ma'anuf,1,OOV,,,ma'anuf|'anuf,su'elin ma'anuf ku falucu' nira,He was really greedy.
+panukay,1,OOV,,,panukay|panuk|nukay|nuk,ta alahan nira a panukay uya a wawa su'elin matalaw ku falucu' nira malalitemuh tu tamdaw su'elin matalaw,"The child took (the basket) home, and was really afraid; he met other people and was really afraid."
+malalitemuh,1,OOV,,,malalitemuh|lalitemuh,ta alahan nira a panukay uya a wawa su'elin matalaw ku falucu' nira malalitemuh tu tamdaw su'elin matalaw,"The child took (the basket) home, and was really afraid; he met other people and was really afraid."
+pikuliciw,1,AFFIX_STEM,kuliciw,bike,pikuliciw|kuliciw,mapulintu ku pikuliciw nira masasungtul tunini u fikeloh naw han u talaw nira kuraran nitakawan nira,The bike hit a rock so he fell; this was because he was afraid.
+masasungtul,1,PREFIX_STEM,masa,together,masasungtul|sungtul,mapulintu ku pikuliciw nira masasungtul tunini u fikeloh naw han u talaw nira kuraran nitakawan nira,The bike hit a rock so he fell; this was because he was afraid.
+fikeloh,1,OOV,,,fikeloh,mapulintu ku pikuliciw nira masasungtul tunini u fikeloh naw han u talaw nira kuraran nitakawan nira,The bike hit a rock so he fell; this was because he was afraid.
+kuraran,1,OOV,,,kuraran|kurar,mapulintu ku pikuliciw nira masasungtul tunini u fikeloh naw han u talaw nira kuraran nitakawan nira,The bike hit a rock so he fell; this was because he was afraid.
+nitakawan,1,AFFIX_STEM,takaw,steal,nitakawan|nitakaw|takawan|takaw,mapulintu ku pikuliciw nira masasungtul tunini u fikeloh naw han u talaw nira kuraran nitakawan nira,The bike hit a rock so he fell; this was because he was afraid.
+nialaan,1,EXACT,nialaan,take,nialaan|niala|alaan|ala,tu nialaan nu malingaday kuranan a mikiyafes saka itira ku talaw nira,"He took the farmer's guavas, so he was afraid."
+kuranan,1,OOV,,,kuranan|kuran,tu nialaan nu malingaday kuranan a mikiyafes saka itira ku talaw nira,"He took the farmer's guavas, so he was afraid."
+mikiyafes,1,EXACT,mikiyafes,pick.guava,mikiyafes|kiyafes,tu nialaan nu malingaday kuranan a mikiyafes saka itira ku talaw nira,"He took the farmer's guavas, so he was afraid."
+pudpud,1,OOV,,,pudpud,mipadang a mi pudpud tuyanan a kiyafes a miparu tuya kanicaw nira,They helped him pick up the guavas and put them in his basket.
+tuyanan,1,OOV,,,tuyanan|tuyan,mipadang a mi pudpud tuyanan a kiyafes a miparu tuya kanicaw nira,They helped him pick up the guavas and put them in his basket.
+maharek,1,OOV,,,maharek|harek,maharek a miparu pat pataduen nira a pakalic itini i kuliciw nira,"After putting the guavas in the basket, he helped him put the basket on his bike."
+pat,1,OOV,,,pat,maharek a miparu pat pataduen nira a pakalic itini i kuliciw nira,"After putting the guavas in the basket, he helped him put the basket on his bike."
+pataduen,1,PREFIX_STEM,pata,light,pataduen|patadu|taduen|tadu,maharek a miparu pat pataduen nira a pakalic itini i kuliciw nira,"After putting the guavas in the basket, he helped him put the basket on his bike."
+pakalic,1,AFFIX_STEM,kalic,ride,pakalic|kalic,maharek a miparu pat pataduen nira a pakalic itini i kuliciw nira,"After putting the guavas in the basket, he helped him put the basket on his bike."
+iyantu,1,OOV,,,iyantu|iyan,iyantu i masa paytemektu tu rakat cangra tahira i fatad nengnenghan nira ira ku kafung nuya wawa tiya kakunkunan nira patiku pafeliho tuya wawa tuya kafung,"Then they walked away separately, and halfway, he saw the child's hat at where the child fell. He went back to gave the hat to the child."
+masa,1,EXACT,masa,together,masa,iyantu i masa paytemektu tu rakat cangra tahira i fatad nengnenghan nira ira ku kafung nuya wawa tiya kakunkunan nira patiku pafeliho tuya wawa tuya kafung,"Then they walked away separately, and halfway, he saw the child's hat at where the child fell. He went back to gave the hat to the child."
+paytemektu,1,OOV,,,paytemektu|paytemek|ytemektu|ytemek,iyantu i masa paytemektu tu rakat cangra tahira i fatad nengnenghan nira ira ku kafung nuya wawa tiya kakunkunan nira patiku pafeliho tuya wawa tuya kafung,"Then they walked away separately, and halfway, he saw the child's hat at where the child fell. He went back to gave the hat to the child."
+rakat,1,EXACT,rakat,walk,rakat,iyantu i masa paytemektu tu rakat cangra tahira i fatad nengnenghan nira ira ku kafung nuya wawa tiya kakunkunan nira patiku pafeliho tuya wawa tuya kafung,"Then they walked away separately, and halfway, he saw the child's hat at where the child fell. He went back to gave the hat to the child."
+kakunkunan,1,PREFIX_STEM,kak,say,kakunkunan|kakunkun|kunkunan|kunkun,iyantu i masa paytemektu tu rakat cangra tahira i fatad nengnenghan nira ira ku kafung nuya wawa tiya kakunkunan nira patiku pafeliho tuya wawa tuya kafung,"Then they walked away separately, and halfway, he saw the child's hat at where the child fell. He went back to gave the hat to the child."
+patiku,1,OOV,,,patiku|tiku,iyantu i masa paytemektu tu rakat cangra tahira i fatad nengnenghan nira ira ku kafung nuya wawa tiya kakunkunan nira patiku pafeliho tuya wawa tuya kafung,"Then they walked away separately, and halfway, he saw the child's hat at where the child fell. He went back to gave the hat to the child."
+pafeliho,1,PREFIX_STEM,feli,give,pafeliho|feliho,iyantu i masa paytemektu tu rakat cangra tahira i fatad nengnenghan nira ira ku kafung nuya wawa tiya kakunkunan nira patiku pafeliho tuya wawa tuya kafung,"Then they walked away separately, and halfway, he saw the child's hat at where the child fell. He went back to gave the hat to the child."
+malawacuay,1,PREFIX_STEM,lawac,side,malawacuay|malawacu|lawacuay|lawacu,nuya malawacuay mialaay tuya kiyafes,(To) the person who was greedy and took the guavas.
+mialaay,1,AFFIX_STEM,miala,took,mialaay|miala|alaay|ala,nuya malawacuay mialaay tuya kiyafes,(To) the person who was greedy and took the guavas.
+fangcalay,1,EXACT,fangcalay,good,fangcalay|fangcal,su'elin ku falucu' niya tatuluay u fangcalay ku falucu' nira,Those three people were really kind.
+pi,1,OOV,,,pi,nikawrira pakayra tiya pi alaan niya malingaday mitafsiw tuya wawa tatuluay manengneng nira kuya tayal niya mama nengnenghan nira cay wata' adihay sa'an tafsiw sa,"The three people passed where the farmer plucked fruit and saw the old man's work. They saw and said 'Wow, so many!' and then went past."
+mama,1,EXACT,mama,father,mama,nikawrira pakayra tiya pi alaan niya malingaday mitafsiw tuya wawa tatuluay manengneng nira kuya tayal niya mama nengnenghan nira cay wata' adihay sa'an tafsiw sa,"The three people passed where the farmer plucked fruit and saw the old man's work. They saw and said 'Wow, so many!' and then went past."
+cay,1,OOV,,,cay,nikawrira pakayra tiya pi alaan niya malingaday mitafsiw tuya wawa tatuluay manengneng nira kuya tayal niya mama nengnenghan nira cay wata' adihay sa'an tafsiw sa,"The three people passed where the farmer plucked fruit and saw the old man's work. They saw and said 'Wow, so many!' and then went past."
+wata,1,OOV,,,wata,nikawrira pakayra tiya pi alaan niya malingaday mitafsiw tuya wawa tatuluay manengneng nira kuya tayal niya mama nengnenghan nira cay wata' adihay sa'an tafsiw sa,"The three people passed where the farmer plucked fruit and saw the old man's work. They saw and said 'Wow, so many!' and then went past."
+tafsiw,1,OOV,,,tafsiw|fsiw,nikawrira pakayra tiya pi alaan niya malingaday mitafsiw tuya wawa tatuluay manengneng nira kuya tayal niya mama nengnenghan nira cay wata' adihay sa'an tafsiw sa,"The three people passed where the farmer plucked fruit and saw the old man's work. They saw and said 'Wow, so many!' and then went past."
+ma'pudtu,1,OOV,,,ma'pudtu|ma'pud|'pudtu|'pud,uya satu ya malingaday nengnenghan nira ma'pudtu cingra,The farmer looked (down) and went down.
+ca'aytu,1,OOV,,,ca'aytu|ca'ay,miala i fafa'ed ca'aytu kafana' tu kaala nu ta'o tuya ccay a langa,He was plucking (guavas) above; he didn't know that one basket had been stolen.
+kafana,1,OOV,,,kafana|fana,miala i fafa'ed ca'aytu kafana' tu kaala nu ta'o tuya ccay a langa,He was plucking (guavas) above; he didn't know that one basket had been stolen.
+kaala,1,EXACT,kaala,take,kaala|ala,miala i fafa'ed ca'aytu kafana' tu kaala nu ta'o tuya ccay a langa,He was plucking (guavas) above; he didn't know that one basket had been stolen.
+ta'o,1,OOV,,,ta'o,miala i fafa'ed ca'aytu kafana' tu kaala nu ta'o tuya ccay a langa,He was plucking (guavas) above; he didn't know that one basket had been stolen.
+ma'pud,1,OOV,,,ma'pud|'pud,saka matira ma'pud satu cingra nengenghan nira awa'aytu ku ccay a langa mararomtu kuya malingaday a tamdaw,"So he went down, and saw one basket was gone. The farmer was sad."
+nengenghan,1,OOV,,,nengenghan|nengeng,saka matira ma'pud satu cingra nengenghan nira awa'aytu ku ccay a langa mararomtu kuya malingaday a tamdaw,"So he went down, and saw one basket was gone. The farmer was sad."
+awa'aytu,1,PREFIX_STEM,awa,no,awa'aytu|awa'ay,saka matira ma'pud satu cingra nengenghan nira awa'aytu ku ccay a langa mararomtu kuya malingaday a tamdaw,"So he went down, and saw one basket was gone. The farmer was sad."
+mararomtu,1,AFFIX_STEM,mararom,away,mararomtu|mararom|raromtu|rarom,saka matira ma'pud satu cingra nengenghan nira awa'aytu ku ccay a langa mararomtu kuya malingaday a tamdaw,"So he went down, and saw one basket was gone. The farmer was sad."
+ccayitu,1,AFFIX_STEM,ccay,one,ccayitu|ccay,nu ccayitu ku matumusay sa'an,'How come only one basket was full?'
+matumusay,1,AFFIX_STEM,tumus,head.louse,matumusay|matumus|tumusay|tumus,nu ccayitu ku matumusay sa'an,'How come only one basket was full?'
+rarom,1,EXACT,rarom,sad,rarom,itira ku rarom satu kiya malingaday a tamdaw,"At that time, the farmer was sad."
+mararom,1,EXACT,mararom,away,mararom|rarom,matira ku malingaday mararom maruray ku falucu',The farmer was like this: he was sad and industrious.
+maruray,1,OOV,,,maruray|marur|ruray|rur,matira ku malingaday mararom maruray ku falucu',The farmer was like this: he was sad and industrious.
+rumi'ad,1,OOV,,,rumi'ad,ira kuya ccay a rumi'ad masunitu ku ngiha nu 'ayam i ira ku malingaday tayratu i umah malingad,"The rooster crowed. One day, there was a farmer who went to the farmland to work."
+masunitu,1,OOV,,,masunitu|masun|sunitu|sun,ira kuya ccay a rumi'ad masunitu ku ngiha nu 'ayam i ira ku malingaday tayratu i umah malingad,"The rooster crowed. One day, there was a farmer who went to the farmland to work."
+ngiha,1,EXACT,ngiha,voice,ngiha,ira kuya ccay a rumi'ad masunitu ku ngiha nu 'ayam i ira ku malingaday tayratu i umah malingad,"The rooster crowed. One day, there was a farmer who went to the farmland to work."
+tayratu,1,AFFIX_STEM,tayra,go,tayratu|tayra|yratu|yra,ira kuya ccay a rumi'ad masunitu ku ngiha nu 'ayam i ira ku malingaday tayratu i umah malingad,"The rooster crowed. One day, there was a farmer who went to the farmland to work."
+mipatala,1,EXACT,mipatala,prepare,mipatala|patala,mipatala cira tu tulu a fakar sapipatala nira tu heci nu kilang saka tayra cira i umah nira a mipitpit,"He prepared three baskets for holding the fruits, so he went to the farmland to pick (fruits)."
+sapipatala,1,EXACT,sapipatala,prepare,sapipatala|pipatala,mipatala cira tu tulu a fakar sapipatala nira tu heci nu kilang saka tayra cira i umah nira a mipitpit,"He prepared three baskets for holding the fruits, so he went to the farmland to pick (fruits)."
+pitpit,1,OOV,,,pitpit|tpit,pitpit sa cira tu kilang a mikalic tu kawal tayra i kilang i,He climbed up the ladder to pick fruits.
+kawal,1,EXACT,kawal,ladder,kawal|wal,pitpit sa cira tu kilang a mikalic tu kawal tayra i kilang i,He climbed up the ladder to pick fruits.
+teli,1,EXACT,teli,put,teli,teli nira itini i ka'ayaw nu patalaan nira tu pitelian tu heci nu kilang,He put (the fruits) in (the bag) that he had prepared to hold the fruits.
+ka'ayaw,1,EXACT,ka'ayaw,front,ka'ayaw|ka'ay|'ayaw|'ay,teli nira itini i ka'ayaw nu patalaan nira tu pitelian tu heci nu kilang,He put (the fruits) in (the bag) that he had prepared to hold the fruits.
+patalaan,1,AFFIX_STEM,patala,prepare,patalaan|patala|talaan|tala,teli nira itini i ka'ayaw nu patalaan nira tu pitelian tu heci nu kilang,He put (the fruits) in (the bag) that he had prepared to hold the fruits.
+pitelian,1,AFFIX_STEM,teli,put,pitelian|piteli|telian|teli,teli nira itini i ka'ayaw nu patalaan nira tu pitelian tu heci nu kilang,He put (the fruits) in (the bag) that he had prepared to hold the fruits.
+maharateng,1,EXACT,maharateng,remember,maharateng|harateng,u ruray nira mipitpit maharateng aku ku u ruray nu malingaday nu mita matiya u malingaday itini i niyaro' nu mita,"His toil of picking fruits is reminiscent of our toil as farmers, like the farmers in our village."
+matiya,1,EXACT,matiya,like.that,matiya|tiya,u ruray nira mipitpit maharateng aku ku u ruray nu malingaday nu mita matiya u malingaday itini i niyaro' nu mita,"His toil of picking fruits is reminiscent of our toil as farmers, like the farmers in our village."
+niyaro,1,EXACT,niyaro,town,niyaro|yaro,u ruray nira mipitpit maharateng aku ku u ruray nu malingaday nu mita matiya u malingaday itini i niyaro' nu mita,"His toil of picking fruits is reminiscent of our toil as farmers, like the farmers in our village."
+maherektu,1,AFFIX_STEM,maherek,finish,maherektu|maherek|herektu|herek,huni maherektu cingra mipitpit i patayraentu nira i fakar nira,"Before long, (after) he finished picking the fruits, he put them in his basket."
+patayraentu,1,AFFIX_STEM,patayraen,go,patayraentu|patayraen|tayraentu|tayraen,huni maherektu cingra mipitpit i patayraentu nira i fakar nira,"Before long, (after) he finished picking the fruits, he put them in his basket."
+katumes,1,OOV,,,katumes|tumes,paruhan nira i nengnenghan ca'ay katumes ku tulu a fakar tusa ku matumel matumesay,"He put them (in the baskets), but the three baskets didn't seem to be full. (Only) two were full."
+matumel,1,OOV,,,matumel|tumel,paruhan nira i nengnenghan ca'ay katumes ku tulu a fakar tusa ku matumel matumesay,"He put them (in the baskets), but the three baskets didn't seem to be full. (Only) two were full."
+fa'inayan,1,EXACT,fa'inayan,male,fa'inayan|fa'inay,ira ku ccay mikitingay tu siri a fa'inayan mita'elif itini i la'enu nu pipitpitan nira tu kilang,There was a man pulling a goat along; (he) passed the tree where he picked fruits.
+sakak<um>a'enan,1,PREFIX_STEM,saka,therefore,sakak<um>a'enan|sakak<um>a'en|kak<um>a'enan|kak<um>a'en,mipitpit cingra tu kilang i sanengnengnengneng sa'an kiya siri tura heci nu kilang sakak<um>a'enan,"When he was picking fruits, the goat looked around and wanted to eat the fruits."
+tengteng,1,EXACT,tengteng,pull,tengteng,nika tengteng tengtenghan nira tayra i mita'eliftu mita'elif tura pipitpitan tura kilang tuya heci itira,The goat passed the tree where (he) picked fruits.
+tengtenghan,1,AFFIX_STEM,tengteng,pull,tengtenghan|tengteng,nika tengteng tengtenghan nira tayra i mita'eliftu mita'elif tura pipitpitan tura kilang tuya heci itira,The goat passed the tree where (he) picked fruits.
+mita'eliftu,1,AFFIX_STEM,mita'elif,PASS,mita'eliftu|mita'elif|ta'eliftu|ta'elif,nika tengteng tengtenghan nira tayra i mita'eliftu mita'elif tura pipitpitan tura kilang tuya heci itira,The goat passed the tree where (he) picked fruits.
+afa,1,OOV,,,afa,ta afa miha halafintu i ira ku ccay a ka'emangay wawa mikulisiw mita'elif tura pipitpitan nira tura kilang a heci i,There was a child riding a bike; (the child) passed the tree where he picked fruits.
+miha,1,OOV,,,miha,ta afa miha halafintu i ira ku ccay a ka'emangay wawa mikulisiw mita'elif tura pipitpitan nira tura kilang a heci i,There was a child riding a bike; (the child) passed the tree where he picked fruits.
+halafintu,1,OOV,,,halafintu|halafin,ta afa miha halafintu i ira ku ccay a ka'emangay wawa mikulisiw mita'elif tura pipitpitan nira tura kilang a heci i,There was a child riding a bike; (the child) passed the tree where he picked fruits.
+mikulisiw,1,OOV,,,mikulisiw|kulisiw,ta afa miha halafintu i ira ku ccay a ka'emangay wawa mikulisiw mita'elif tura pipitpitan nira tura kilang a heci i,There was a child riding a bike; (the child) passed the tree where he picked fruits.
+sapialaan,1,OOV,,,sapialaan|sapiala|pialaan|piala,maaraw nuya wawa kuya heci i sapialaan,The child saw the fruits and wanted to take them.
+tatihi,1,EXACT,tatihi,beside,tatihi|tihi,ta telihan nira ku kulisiw nira i tatihi,He put his bike by the side.
+sapitakawan,1,PREFIX_STEM,pita,temple,sapitakawan|sapitakaw|pitakawan|pitakaw,sapitakawan tu ccay nika sanengnengnengnenghan nira i,(He) wanted to steal one (basket) and looked around.
+malinagday,1,OOV,,,malinagday|malinagd|linagday|linagd,ca'ay pinengneng kiya malinagday,The farmer didn't see him.
+kakoyhan,1,PREFIX_STEM,kako,1SG .,kakoyhan|kakoy|koyhan|koy,saka harateng sa cingra i kakoyhan aku ku ccay fakar latek ca'ay pakaaraw saka,"So he thought, 'If I take one basket, maybe he won't see it.'"
+latek,1,EXACT,latek,maybe,latek,saka harateng sa cingra i kakoyhan aku ku ccay fakar latek ca'ay pakaaraw saka,"So he thought, 'If I take one basket, maybe he won't see it.'"
+pakafithan,1,AFFIX_STEM,kafit,attached.to,pakafithan|pakafit|kafithan|kafit,alahan nira ku ccay fakar pakafithan nira itini i kulisiw nira ta saharakat satu mita'elif milaliw,"He took one basket and hung it on his bike, leaving quickly."
+saharakat,1,OOV,,,saharakat|harakat,alahan nira ku ccay fakar pakafithan nira itini i kulisiw nira ta saharakat satu mita'elif milaliw,"He took one basket and hung it on his bike, leaving quickly."
+salipahak,1,EXACT,salipahak,glad,salipahak|lipahak,salipahak sa cingra a mulaliw i,He left delightedly.
+mulaliw,1,OOV,,,mulaliw,salipahak sa cingra a mulaliw i,He left delightedly.
+ayaw,1,PREFIX_STEM,aya,exclamation.showing.displeasure.or.question,ayaw,'ayaw maaraw nira ku ccay a ka'emangay a wawa u fafahian makapah sa'an cingra a minengneng i,He saw a young girl ahead. He saw (her and thought she was) beautiful.
+fafahian,1,EXACT,fafahian,female,fafahian|fafahi|fahian|fahi,'ayaw maaraw nira ku ccay a ka'emangay a wawa u fafahian makapah sa'an cingra a minengneng i,He saw a young girl ahead. He saw (her and thought she was) beautiful.
+makapah,1,EXACT,makapah,good,makapah|pah,'ayaw maaraw nira ku ccay a ka'emangay a wawa u fafahian makapah sa'an cingra a minengneng i,He saw a young girl ahead. He saw (her and thought she was) beautiful.
+puling,1,OOV,,,puling,sanengnengnengnenghan nira saikor saikor sa u fongoh nira minengneng i puling sa kulisiw nira itini i fatad nu lalan,"He looked around and turned round to see, falling from his bike halfway."
+mapuling,1,PREFIX_STEM,mapulin,AF-fall,mapuling|puling,mapuling cingra i mataktak ma'emin kiya heci nu kilang,"After he fell down, all the fruits fell off."
+mataktak,1,AFFIX_STEM,taktak,pour.out.of.a.container,mataktak|taktak,mapuling cingra i mataktak ma'emin kiya heci nu kilang,"After he fell down, all the fruits fell off."
+ma'emin,1,OOV,,,ma'emin|'emin,mapuling cingra i mataktak ma'emin kiya heci nu kilang,"After he fell down, all the fruits fell off."
+s,1,OOV,,,s,s nengnenghan nira ku wa'ay nira i malemes sakira,"He looked at his foot, which was bleeding."
+wa'ay,1,EXACT,wa'ay,foot,wa'ay|wa',s nengnenghan nira ku wa'ay nira i malemes sakira,"He looked at his foot, which was bleeding."
+malemes,1,OOV,,,malemes|lemes,s nengnenghan nira ku wa'ay nira i malemes sakira,"He looked at his foot, which was bleeding."
+sakira,1,AFFIX_STEM,kira,there,sakira|kira,s nengnenghan nira ku wa'ay nira i malemes sakira,"He looked at his foot, which was bleeding."
+maan,1,EXACT,maan,what,maan,harateng sa maan satu kaku sa'an,"He thought, 'What should I do?'"
+ca'ahan,1,OOV,,,ca'ahan|ca'a,ca'ahan nira ku fongoh nira i ira ku tatuluay a ka'emangay wawa padanghan nira tura mipudpud tiya kilang,He looked up. There were three children helping him pick up the fruits.
+padanghan,1,AFFIX_STEM,padang,help,padanghan|padang|danghan|dang,ca'ahan nira ku fongoh nira i ira ku tatuluay a ka'emangay wawa padanghan nira tura mipudpud tiya kilang,He looked up. There were three children helping him pick up the fruits.
+salihaday,1,OOV,,,salihaday|salihad|lihaday|lihad,salihaday sa kiya falucuh niya wawa,The child (who stole the fruits) felt lighthearted.
+falucuh,1,OOV,,,falucuh,salihaday sa kiya falucuh niya wawa,The child (who stole the fruits) felt lighthearted.
+aciyah,1,PREFIX_STEM,aci,Barnabas,aciyah,sanengnenghan nira kuya tatuluay aciyah kuna tatuluay wawa mipadang takuwanan sa'an cingra i,"'Ah, the three children helped me,' he thought."
+takuwanan,1,OOV,,,takuwanan|takuwan|kuwanan|kuwan,sanengnenghan nira kuya tatuluay aciyah kuna tatuluay wawa mipadang takuwanan sa'an cingra i,"'Ah, the three children helped me,' he thought."
+maherek,1,EXACT,maherek,finish,maherek|herek,maherek cingra i mapadang nira kiya tatuluay wawa kiya fakar tara i kafekang atu ya heci nu kilang,"After he was done, he helped the three children put the basket on (the bike)."
+mapadang,1,OOV,,,mapadang|dang,maherek cingra i mapadang nira kiya tatuluay wawa kiya fakar tara i kafekang atu ya heci nu kilang,"After he was done, he helped the three children put the basket on (the bike)."
+tara,1,OOV,,,tara,maherek cingra i mapadang nira kiya tatuluay wawa kiya fakar tara i kafekang atu ya heci nu kilang,"After he was done, he helped the three children put the basket on (the bike)."
+kafekang,1,OOV,,,kafekang|fekang,maherek cingra i mapadang nira kiya tatuluay wawa kiya fakar tara i kafekang atu ya heci nu kilang,"After he was done, he helped the three children put the basket on (the bike)."
+atu,1,OOV,,,atu,maherek cingra i mapadang nira kiya tatuluay wawa kiya fakar tara i kafekang atu ya heci nu kilang,"After he was done, he helped the three children put the basket on (the bike)."
+matefad,1,EXACT,matefad,fall,matefad|tefad,kafong matefad ila'enok i pudpuden nuya ccay ka'emangay wawa,"The hat fell onto the ground, and one of the children picked it up."
+ila'enok,1,OOV,,,ila'enok,kafong matefad ila'enok i pudpuden nuya ccay ka'emangay wawa,"The hat fell onto the ground, and one of the children picked it up."
+pudpuden,1,OOV,,,pudpuden|pudpud,kafong matefad ila'enok i pudpuden nuya ccay ka'emangay wawa,"The hat fell onto the ground, and one of the children picked it up."
+iyofhan,1,AFFIX_STEM,iyof,blow,iyofhan|iyof,iyofhan nira ku ngoyos miiyof tuya wawa i saikor a minengneng patikoen kiya kafong ka'emangay wawa kuya mikulisiway,"He blew and turned around to see, returning the hat to the rider."
+ngoyos,1,EXACT,ngoyos,mouth,ngoyos,iyofhan nira ku ngoyos miiyof tuya wawa i saikor a minengneng patikoen kiya kafong ka'emangay wawa kuya mikulisiway,"He blew and turned around to see, returning the hat to the rider."
+miiyof,1,AFFIX_STEM,iyof,blow,miiyof|iyof,iyofhan nira ku ngoyos miiyof tuya wawa i saikor a minengneng patikoen kiya kafong ka'emangay wawa kuya mikulisiway,"He blew and turned around to see, returning the hat to the rider."
+patikoen,1,EXACT,patikoen,return,patikoen|patiko|tikoen|tiko,iyofhan nira ku ngoyos miiyof tuya wawa i saikor a minengneng patikoen kiya kafong ka'emangay wawa kuya mikulisiway,"He blew and turned around to see, returning the hat to the rider."
+mikulisiway,1,OOV,,,mikulisiway|mikulisiw|kulisiway|kulisiw,iyofhan nira ku ngoyos miiyof tuya wawa i saikor a minengneng patikoen kiya kafong ka'emangay wawa kuya mikulisiway,"He blew and turned around to see, returning the hat to the rider."
+aya,1,EXACT,aya,exclamation.showing.displeasure.or.question,aya,harateng sa mitakaway tu heci nu kilang a wawa i aya kafangcal kuna wawa,"The child who stole the fruits thought, 'Ah, the children were so kind.'"
+kafangcal,1,AFFIX_STEM,fangcal,good,kafangcal|fangcal,harateng sa mitakaway tu heci nu kilang a wawa i aya kafangcal kuna wawa,"The child who stole the fruits thought, 'Ah, the children were so kind.'"
+pafelihan,1,AFFIX_STEM,feli,give,pafelihan|pafeli|felihan|feli,pafelihan nira tu heci nu kilang kuya X tatuluay alaccay cangra tuya heci nu kilang,"He gave some fruits to the three children, and each had one fruit."
+x,1,OOV,,,x,pafelihan nira tu heci nu kilang kuya X tatuluay alaccay cangra tuya heci nu kilang,"He gave some fruits to the three children, and each had one fruit."
+alaccay,1,PREFIX_STEM,ala,take,alaccay|alacc,pafelihan nira tu heci nu kilang kuya X tatuluay alaccay cangra tuya heci nu kilang,"He gave some fruits to the three children, and each had one fruit."
+matumestu,1,OOV,,,matumestu|matumes|tumestu|tumes,huni i ya matu'asay mi malingaday i harateng sa matumestu ku kuna piala aku mangangaytu maepudtu kaku sa'an cingra i,"Then, the old person, the farmer thought, ' (the baskets) are full.I could come down,' he thought."
+piala,1,AFFIX_STEM,ala,take,piala|ala,huni i ya matu'asay mi malingaday i harateng sa matumestu ku kuna piala aku mangangaytu maepudtu kaku sa'an cingra i,"Then, the old person, the farmer thought, ' (the baskets) are full.I could come down,' he thought."
+mangangaytu,1,OOV,,,mangangaytu|mangangay|ngangaytu|ngangay,huni i ya matu'asay mi malingaday i harateng sa matumestu ku kuna piala aku mangangaytu maepudtu kaku sa'an cingra i,"Then, the old person, the farmer thought, ' (the baskets) are full.I could come down,' he thought."
+oya,1,OOV,,,oya,oya matumesay i ccaytu kuya 'osaw,Only one was full.
+ccaytu,1,AFFIX_STEM,ccay,one,ccaytu|ccay,oya matumesay i ccaytu kuya 'osaw,Only one was full.
+osaw,1,EXACT,osaw,baskets,osaw,oya matumesay i ccaytu kuya 'osaw,Only one was full.
+tacuwatu,1,OOV,,,tacuwatu|tacuwa|cuwatu|cuwa,ma tacuwatu kuna mi mialaan aku a heci nu kilang haw sa'an cingra,'Where were the fruits that I picked?'
+ihoniay,1,OOV,,,ihoniay|ihoni,sanengnengnengneng sa mita'elif kiya tatuluay a widang ya ihoniay tatuluay a wawa mita'elif itira ta la'enu niya kilang i satongihtongih sa tu heci nu kilang,"He looked around, (seeing) the three friends/children went by eating fruits."
+satongihtongih,1,PREFIX_STEM,sato,ror,satongihtongih|tongihtongih,sanengnengnengneng sa mita'elif kiya tatuluay a widang ya ihoniay tatuluay a wawa mita'elif itira ta la'enu niya kilang i satongihtongih sa tu heci nu kilang,"He looked around, (seeing) the three friends/children went by eating fruits."
+saharatengharateng,1,PREFIX_STEM,harateng,thought,saharatengharateng|haratengharateng,nika sanengnenghan nira nuya matu'asay kiya tatuluay wawa i na tatuluay haw saharatengharateng sa cingra,"The old man was looking at the three children, thinking, 'Is it these three people (that stole my fruits)?'"
+ta'elif,1,EXACT,ta'elif,PASS,ta'elif|'elif,ta'elif sa kuya tatuluay a wawa,The three children went by.
+awatu,1,AFFIX_STEM,awa,no,awatu|awa,awatu kuna hetini aca ku pakongku aku,I'm done with my story.
+hetini,1,OOV,,,hetini,awatu kuna hetini aca ku pakongku aku,I'm done with my story.
+pakongku,1,OOV,,,pakongku|kongku,awatu kuna hetini aca ku pakongku aku,I'm done with my story.
+ngangan,1,EXACT,ngangan,name,ngangan|ngang,u ngangan aku ci panay,My name is Panay.
+ci,1,EXACT,ci,proper.name.prefix,ci,u ngangan aku ci panay,My name is Panay.
+panay,1,EXACT,panay,rice,panay|pan|nay,u ngangan aku ci panay,My name is Panay.
+hofuc,1,OOV,,,hofuc,u hofuc aku itini i ciwkangan,I was born in Ciwkangan.
+ciwkangan,1,OOV,,,ciwkangan|ciwkang|wkangan|wkang,u hofuc aku itini i ciwkangan,I was born in Ciwkangan.
+lima,1,EXACT,lima,five,lima,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+miheca'an,1,OOV,,,miheca'an|miheca'|heca'an|heca',tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+safaw,1,EXACT,safaw,ten,safaw|saf|faw,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+fulad,1,OOV,,,fulad,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+falu,1,OOV,,,falu,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+romi'ad,1,EXACT,romi'ad,weather,romi'ad,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+kahofucan,1,OOV,,,kahofucan|kahofuc|hofucan|hofuc,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+kakacawan,1,AFFIX_STEM,kacawan,PN,kakacawan|kakacaw|kacawan|kacaw,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+enem,1,EXACT,enem,six,enem,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+miheca,1,OOV,,,miheca|heca,tulu a polo' lima a miheca'an tusa ku safaw nu fulad tusa polo' ira ku falu nu romi'ad tu kahofucan aku itini i kakacawan ku pitilidan aku enem a miheca',I went to school here in Kakacawan for six years.
+misawad,1,EXACT,misawad,give.up,misawad|sawad,misawad itini i pitilidan,(I) graduated here.
+mihakerong,1,OOV,,,mihakerong|hakerong,mihakerong tu matuasay malingad minanam tu tayal nu malingaday,I worked with the elders and learned farming.
+minanam,1,EXACT,minanam,practice,minanam|nanam,mihakerong tu matuasay malingad minanam tu tayal nu malingaday,I worked with the elders and learned farming.
+matuastu,1,OOV,,,matuastu|matuas|tuastu|tuas,matuastu cifahinay kaku,I grew up and got married.
+cifahinay,1,OOV,,,cifahinay|cifahin|fahinay|fahin,matuastu cifahinay kaku,I grew up and got married.
+tatulu,1,OOV,,,tatulu|tulu,tatulu ku wawa aku sahtu fafahi'an,I have three children; all (of them) are female.
+sahtu,1,OOV,,,sahtu|sah|htu,tatulu ku wawa aku sahtu fafahi'an,I have three children; all (of them) are female.
+fafahi'an,1,PREFIX_STEM,fafahi,wife,fafahi'an|fafahi'|fahi'an|fahi',tatulu ku wawa aku sahtu fafahi'an,I have three children; all (of them) are female.
+maemintu,1,OOV,,,maemintu|maemin|emintu|emin,maemintu mikatafu,They are all married.
+mikatafu,1,OOV,,,mikatafu|katafu,maemintu mikatafu,They are all married.
+lalima,1,EXACT,lalima,five,lalima,lalima ku aku,I have five grandchildren.
+milisuay,1,OOV,,,milisuay|milisu|lisuay|lisu,anini ku tayal aku u milisuay tu matuasay,"Now, my job is to take care of elders."
+hatiraay,1,EXACT,hatiraay,like.that,hatiraay|hatira,hatiraay ku maku a urip tangasa anini,My life has been like that up to now.
+maku,1,OOV,,,maku,hatiraay ku maku a urip tangasa anini,My life has been like that up to now.
+urip,1,OOV,,,urip,hatiraay ku maku a urip tangasa anini,My life has been like that up to now.
+tangasa,1,EXACT,tangasa,arrive,tangasa|ngasa,hatiraay ku maku a urip tangasa anini,My life has been like that up to now.

@@ -1,0 +1,7 @@
+ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Family,Abbr,Group,Source,Is_Proto,Description,Dialect_Of
+227,Amis,amis1246,Amis,ami,Papunesia,23.0917,121.348,Austronesian,,Form.,fey1986,False,,
+19260,Amis (Kiwit),amis1246,Amis,ami,Papunesia,23.0917,121.348,Austronesian,,Form.,ogawa1933;ferrell1979,False,,227.0
+19547,Amis (Utrecht ms.),amis1246,Amis,ami,Papunesia,23.0917,121.348,Austronesian,,Form.,,False,,227.0
+1087,Tsou,tsou1248,Tsou,tsu,Papunesia,23.216,120.787,Austronesian,,Form.,tsuchida1976,False,,
+1088,Tsou (Duhtu),tsou1248,Tsou,tsu,Papunesia,23.216,120.787,Austronesian,,Form.,,False,,1087.0
+19315,Tsou (Tfuya),tsou1248,Tsou,tsu,Papunesia,23.216,120.787,Austronesian,,Form.,,False,,1087.0

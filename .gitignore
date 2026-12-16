@@ -1,0 +1,15 @@
+.DS_Store
+
+# Large model checkpoints & raw external dumps
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+__pycache__/
+*.pyc
+logs/
+
+# Large publicly available files
+resources/phase_1/ain_batchelor_dict.pdf

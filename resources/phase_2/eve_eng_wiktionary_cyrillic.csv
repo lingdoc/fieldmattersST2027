@@ -1,0 +1,745 @@
+source_eng,target_cyrillic,pos,romanization
+how,он,adv,ōn
+book,книга,noun,kņiga
+shoulder,мир,noun,mir
+window,окно,noun,okno
+table,стол,noun,stol
+the inside,до,noun,do
+clock,часы,noun,casi
+room,комната,noun,komnata
+bed,кровать,noun,krowat’
+inner,дог,adj,dog
+garden,сад,noun,sad
+where,иду,pron,idu
+place,буг,noun,ʙug
+whale,калим,noun,kalim
+good,ай,adj,aj
+religion,религия,noun,religija
+salt,так,noun,tak
+fruit,плод,noun,plod
+glass,стекло,noun,steklo
+sea,нам,noun,nam
+idea,идея,noun,iʒeja
+what,як,pron,jak
+pain,эн,noun,ən
+this,эр,pron,ər
+the back,аркан,noun,arkan
+freedom,свобода,noun,swoʙoda
+chair,стул,noun,stul
+corner,угол,noun,ugol
+mirror,зеркало,noun,zerkalo
+moon,бяг,noun,ʙẹg
+fact,факт,noun,fakt
+branch,гар,noun,gar
+cabinet,кабинет,noun,kaʙiņet
+you (singular),хи,pron,hi
+price,таман,noun,taman
+wood,мо,noun,mō
+tree,мо,noun,mō
+stick,мо,noun,mō
+tooth,ит,noun,īt
+armchair,кресло,noun,kreslo
+hammer,халка,noun,halka
+sleeve,ус,noun,us
+talent,талант,noun,talant
+dense,ног,adj,nōg
+fire,тог,noun,tog
+marriage,свадьба,noun,swaʒʙa
+window,окошко,noun,okosko
+moon,бег,noun,ʙēg
+"tendon, sinew",хум,noun,hum
+horn,кое,noun,kōjē
+I,би,pron,ʙi
+near,дали,adv,dali
+deep,хунта,adj,hunta
+magnet,магнит,noun,magņit
+attic,чердак,noun,cerdak
+shelf,полка,noun,polka
+hail (type of precipitation),бот,noun,ʙot
+fence,куре,noun,kurē
+enclosure (for reindeer),куре,noun,kurē
+father,аман,noun,aman
+head,дыл,noun,dil
+mouth,амӈа,noun,amŋa
+pine,дягда,noun,ʒagda
+intelligence,интеллект,noun,intellekt
+feather,буди,noun,ʙuʒi
+cupboard,буфет,noun,ʙufet
+belly,ур,noun,ur
+fox,хули,noun,huli
+three,илан,num,i̇lȧn
+bitter,гот,adj,got
+elder brother,акан,noun,akan
+hundred,няма,num,ņama
+honesty,честность,noun,cestnost’
+way,хот,noun,hot
+track,хот,noun,hot
+path,хот,noun,hot
+far,горла,adv,gorla
+"level, layer",хэн,noun,hən
+cliff,кадар,noun,kadar
+we,бу,pron,bu
+warm,ням,adj,ņam
+"far, distant, remote",гор,adj,gor
+to take,гадай,verb,gadāj
+to buy,гадай,verb,gadāj
+to accept,гадай,verb,gadāj
+spider,атаки,noun,ataki
+sledge,турки,noun,turki
+"sound, noise",иг,noun,ig
+anger,асан,noun,āsan
+nail (on fingers/toes),оста,noun,osta
+wound,хуи,noun,huji
+the back,дарам,noun,daram
+you,ху,pron,hu
+when,ок,pron,ok
+night,долбани,noun,dolʙaņi
+ear,корит,noun,korit
+bark,урта,noun,urta
+darkness,хатар,noun,hātar
+bear,накат,noun,nakat
+soup; broth,хил,noun,hil
+forward,часки,adv,cāskī
+reindeer,оран,noun,oran
+scraper (for leatherworking),чөчун,noun,cöcun
+earth,төр,noun,tȫr
+head,дэл,noun,dəl
+needle,инмэ,noun,inmə
+early,бадь,adv,ʙaʒ
+bullet,нюр,noun,ņur
+tail,ирге,noun,irge
+seven,надан,num,nadan
+fish,олра,noun,olrȧ
+brain,иргэ,noun,irgə
+mind,иргэ,noun,irgə
+intelligence,иргэ,noun,irgə
+six,нюӈэн,num,ņuŋən
+five,тунӈан,num,tu̇nŋȧn
+crow,тураки,noun,turaki
+ten,мян,num,mẹn
+four,дыгэн,num,digən
+nine,уюн,num,ujun
+eight,дяпкан,num,ʒapkan
+door,уркэ,noun,urkə
+two,дӫр,num,ʒȫr
+mouse,чамакчан,noun,cāmȧkcan
+to sing,икэдэй,verb,ikə̄dəj
+cloud,төгэчин,noun,tögə̄cin
+lake,төӈэр,noun,töŋər
+marmot,чамак,noun,cāmȧk
+alternative spelling of уркэ (urkə),үркэ,noun,ürkə
+alternative spelling of ног (nog),но̄г,adj,nōg
+rain,удан,noun,udan
+alternative spelling of ургэ (urgə),үргэ,adj,ürgə
+alternative spelling of хагди (hagʒi),хагді,adj,
+thunder,агдірі,noun,agdịrị
+alternative spelling of осикат (osikat),осікат,noun,ọsịkat
+willow,хят,noun,hẹt
+ptarmigan,кабіав,noun,kabịaw
+larch,хіакіта,noun,hịakịta
+Yukaghir,одул,noun,odul
+life,ини,noun,īnī
+husband,эди,noun,əʒi
+"stone, rock",дёл,noun,ʒol
+throat,билга,noun,ʙilga
+voice,дилган,noun,ʒilgan
+taste,амтан,noun,amtan
+"son, male child",хут,noun,hut
+joy,урус,noun,urus
+that,тарак,pron,tarak
+luck,нис,noun,ņis
+house,дю,noun,ʒu̇̄
+dream,толкун,noun,tolkun
+no; not,ач,adv,ac
+to stand up,илдай,verb,ildāj
+woman,аси,noun,asi
+wife,аси,noun,asi
+thunder,агди,noun,agʒi
+mother,энин,noun,əņin
+sole (of foot),халган,noun,halgan
+heavy,ургэ,adj,urgə
+winter,тугэни,noun,tugəņi
+summer,дюгани,noun,ʒuganī
+thin,нэмкун,adj,nəmkun
+here,эду,adv,ədu
+there,тала,adv,tala
+"war, fight",кусин,noun,kusin
+enemy,булэн,noun,ʙulən
+to return,мучудай,verb,mucūdāj
+to set,тэвдэй,verb,tə̄wdə̄j
+to catch,тэвдэй,verb,təwdə̄j
+to grab,тэвдэй,verb,təwdə̄j
+"play, game",эвин,noun,əwin
+girl,асаткан,noun,asatkan
+bird,деги,noun,ʒegi
+to cut,хустай,verb,hustāj
+to shave,хустай,verb,hustāj
+one,өмэн,num,ömən
+water,мө,noun,mö
+river,окат,noun,okāt
+star,осикат,noun,osikat
+old (e.g. person),хагди,adj,hagʒi
+house,дьу,noun,ʒu
+dog,ӈин,noun,ŋin
+light,ӈэрин,noun,ŋə̄rīn
+word,төрэн,noun,törən
+speech,төрэн,noun,törən
+language,төрэн,noun,törən
+meat,улрэ,noun,ulrə
+tree,хякита,noun,hẹkita
+swan,хуси,noun,husi
+day,инэӈ,noun,inəŋ
+silver,мэӈэн,noun,məŋən
+"coins, money, banknotes",мэӈэн,noun,məŋən
+daughter,хунадь,noun,hunaʒ
+neck,никан,noun,ņikan
+habit,хавкан,noun,hawkan
+he,ноӈан,pron,noŋan
+kidney,боста,noun,ʙosta
+awl,хилгун,noun,hilgun
+to lick,далдай,verb,daldāj
+to swallow,нимӈэдэй,verb,ņimŋədə̄j
+"foot, leg",бөдэл,noun,ʙödəl
+second part of autumn,болани,noun,ʙolaņi
+thick,дирам,adj,ʒiram
+alternative spelling of дӫр (ʒör),дөр,num,ʒȫr
+alternative spelling of дыгэн (digən),дигэн,num,ʒigən
+nose,оӈат,noun,oŋat
+lip,хэмэн,noun,həmən
+pike (fish),гөткэн,noun,götkən
+eye,ясал,noun,jāsal
+egg,умта,noun,umta
+palm (of the hand),ханӈа,noun,hanŋa
+to run,туттэй,verb,tuttə̄j
+this,эрэк,pron,ərək
+together,өмэтту,adv,öməttu
+up,өгэски,adv,ögəski
+hand,ӈал,noun,ŋāl
+year,анӈан,noun,anŋan
+forehead,омкат,noun,omkat
+tongue,енӈэ,noun,jēnnə
+nail (fastener),типкир,noun,tipkir
+naked,дьулаккан,adj,ʒulakkan
+smooth,булдути,adj,ʙulduti
+hunger,демкэн,noun,ʒemkən
+blue,чулбаня,adj,cūlʙaņā
+letter (written message),дукун,noun,dukun
+book (Yukaghir dialect),дукун,noun,dukun
+to go,ӈэндэй,verb,ŋəndə̄j
+to move,ӈэндэй,verb,ŋəndə̄j
+to mix up,ӈэндэй,verb,ŋəndə̄j
+name,гэрбэ,noun,gə̇rʙə̇
+raven,олиндьа,noun,olinʒa
+louse,кумкэ,noun,kumkə
+Russian,нючи,adj,ņuci
+row,даран,noun,daran
+to read,таӈдай,verb,taŋdāj
+body,илрэ,noun,ilrə
+red,хуланя,adj,hulaņā
+a smell,унӈэ,noun,unŋə
+dawn,гяван,noun,gẹwan
+hare,мунрукан,noun,munrukan
+healthy,абгар,adj,aʙgar
+sign,хамун,noun,hamun
+to throw (Sarkyryr and Lamunhin dialects only.),нодадай,verb,nōdādāj
+"fast, speedy",хинма,adj,hinma
+fir,ӈаӈта,noun,ŋaŋta
+mountain,урэкчэн,noun,urə̄kcə̄n
+younger brother or sister,нө,noun,nö
+sickness,энэк,noun,ənək
+beard,гургат,noun,gurgat
+to cook,ириттэй,verb,irittə̄j
+"faith, belief",тэдьэн,noun,təʒən
+springtime,нэгин,noun,nəgin
+wind,эдэн,noun,ədən
+courtyard,төлин,noun,tölin
+side,олдан,noun,oldān
+high,гуд,adj,gud
+hair,нюрит,noun,ņūrīt
+forward,дьулэски,adv,ʒuləski
+"to go out, to exit",нөдэй,verb,nödə̄j
+frog,эрики,noun,əriki
+elbow,ечэн,noun,jecən
+black,хакарин,adj,hakarīn
+"game, wild deer",буюн,noun,ʙujun
+cow,хөкэн,noun,hökən
+sultry heat,хөкэн,noun,hökən
+sweat,хөкэн,noun,hökən
+white,гилтаня,adj,giltaņa
+uncle (father's or mother's elder brother),этэ,noun,ətə
+human skin,эртэ,noun,ərtə
+lizard,исэл,noun,isəl
+dew,хилэс,noun,hiləs
+to forget,омӈадай,verb,omŋadāj
+milk,өкэнь,noun,ökəņ
+to suck (the breast),өктэй,verb,öktə̄j
+elder sister,экэн,noun,əkən
+smoke,ханин,noun,hāņin
+island,букчан,noun,ʙukcan
+sharp,эмэр,adj,əmər
+wood grouse,хиники,noun,hiņiki
+hazelhen,хиники,noun,hiņiki
+cold,иӈэнь,adj,iŋəņ
+frost,иӈэнь,adj,iŋəņ
+"wasp, bee",девэт,noun,ʒewət
+ant,хирит,noun,hirit
+saliva,дялса,noun,ʒalsa
+eyelash,харамта,noun,haramta
+fly (insect),диликан,noun,ʒilikan
+a liar,өлэк,noun,ölək
+to milk,хирдай,verb,hirdāj
+to get angry,хирдай,verb,hirdāj
+to wait,алаттай,verb,alāttāj
+yellow,хиӈаня,adj,hiŋaņā
+left,дьэгэнгэг,adj,ʒəgəŋəg
+front,дьулэг,adj,ʒuləg
+long,ӈонам,adj,ŋonam
+lower,хэрги,adj,hərgi
+upper,өиг,adj,öig
+knee,хэнӈэн,noun,hənŋən
+tomorrow,тимана,adv,timana
+thread,томкача,noun,tomkaca
+cold,гилси,adj,gilsi
+short,урумкун,adj,urumkun
+"oar, paddle",уливун,noun,uliwun
+to seek,гэлэттэй,verb,gələ̄ttə̄j
+hump,бөкчэкун,noun,ʙökcəkun
+end,мудан,noun,mudan
+"to ignite, to light on fire",нулудай,verb,nuludāj
+to wither,олгадай,verb,olgadāj
+"to weep, to cry",хоӈдай,verb,hoŋdāj
+to roar,хоӈдай,verb,hoŋdāj
+to wash,хилкадай,verb,hilkadāj
+"to beat, to hit",кусидэй,verb,kusīdə̄j
+"to choose, to select",хинмадай,verb,hinmadāj
+to extinguish,хивидэй,verb,hīwidə̄j
+to repay,хивидэй,verb,hīwidə̄j
+to knead,улкудай,verb,ulkudāj
+to arrive,эм-,noun,əm-
+to be born,балдадай,verb,ʙaldadāj
+"spit, skewer",хилун,noun,hilun
+duck,нэкичэн,noun,nəkicən
+ash,хултэн,noun,hultə̄n
+entrails,эмдэ,noun,əmdə
+innards,эмдэ,noun,əmdə
+breast,тиӈэн,noun,tiŋən
+"taiga, forest",дөмӈэ,noun,dömŋə
+"fat, grease",имсэ,noun,imsə
+"dried grass, hay",орат,noun,orāt
+liver,хакан,noun,hākan
+to cook,өлэттэй,verb,ölə̄ttə̄j
+to boil,хуйдэй,verb,hujdə̄j
+to separate,хуйдэй,verb,hujdə̄j
+leaf,эбдэнрэ,noun,əʙdənrə
+"a man, a male person",няри,noun,ņari
+cat,кэркэ,noun,kərkə
+blanket,хулра,noun,hulra
+moss,нямалра,noun,ņamalra
+place,билэк,noun,ʙilək
+shallow,арбукун,adj,arʙukun
+shadow,химӈэн,noun,himŋən
+shadow,хинян,noun,hiņan
+to pay,тамдай,verb,tamdāj
+fog,танмари,noun,tanmārī
+tale,нимкан,noun,ņimkan
+strong,эӈси,adj,əŋsi
+"strong, tough",маӈси,adj,maŋsi
+eagle,гусэтэ,noun,gusətə̄
+storm,хуги,noun,hugi
+puppy,качикан,noun,kacikan
+hawk,гякан,noun,gẹkan
+sable,хэгэп,noun,həgəp
+juice,чус,noun,cus
+lad,омолго,noun,omolgo
+intelligence,мэргэн,noun,mərgən
+sky,нянин,noun,ņāņin
+field,авалан,noun,awalan
+stream; small river,биракчан,noun,ʙirakcan
+northern lights,хэкэт,noun,həkət
+aurora,хэкэт,noun,həkət
+bird,дэгил,noun,dəgil
+pheasant,эӈтири,noun,əŋtiri
+all,эрэгэр,adv,ərəgər
+loss,бэрин,noun,ʙərīn
+chorus,алман,noun,alman
+to fall,тиктэй,verb,tiktəj
+bright,хутар,adj,hutar
+success,талан,noun,talān
+unpleasant smell,ӈо,noun,ŋo
+to ride on horseback,бадудай,verb,ʙadūdāj
+to eat meat,улпэты̄-,verb,ulpətī-
+to eat fat,имсэтыдэй,verb,imsətīdə̄j
+to eat heart,мевтыдай,verb,mēwtīdāj
+to eat liver,хактыдай,verb,hāktīdāj
+to eat lung,эвтыдэй,verb,əwtīdə̄j
+to eat bone marrow,умтыдай,verb,umtīdāj
+to eat duck,никичэтыдэй,verb,nīkīcə̄tīdə̄j
+to eat goose,эрбэттыдэй,verb,ə̄rʙə̄ttīdə̄j
+to eat partridge,кабевтыдай,verb,kaʙewtīdāj
+to eat fish,олтыдай,verb,oltīdāj
+to eat egg,умтататыдай,verb,umtatīdāj
+to eat egg,умтаты̄-,verb,umtatī-
+to eat pine nuts,бокаттыдай,verb,ʙokattīdāj
+to eat soup,хилудэй,verb,hilūdə̄j
+to raise,өгэрдэй,verb,ögə̄rdə̄j
+to sail,момирдай,verb,mōmīrdāj
+offspring,тугри,noun,tugrī
+wheel,колӯэ̄хэ,noun,kolūə̄hə
+harness,ла̄мпы,noun,lāmpi
+hurricane,хуннгэ̄,noun,hunŋə̄
+recently,тыкчэкэн,adv,tīkcə̄kə̄n
+singing,икэ̄н,noun,ikə̄n
+song,икэ̄,noun,ikə̄
+"human, man",бэй,noun,ʙəj
+sage,ха̄вай,noun,hāwaj
+month,аткекан,noun,atkekan
+January,тугэни хэе,noun,tugənī hə̄jē
+February,эври мир,noun,
+March,эври ечэн,noun,
+April,эври билэн,noun,
+May,эври унма,noun,
+June,эври чордакич,noun,
+July,дюгани хэе,noun,
+August,ойчири чордакич,noun,
+September,ойчири унма,noun,
+October,ойчири билэн,noun,
+November,ойчири ечэн,noun,
+December,ойчири мир,noun,
+horse,мурон,noun,muron
+grass,нё̄чэ̄,noun,ņōcə̄
+to braid,елчадай,verb,jelcadaj
+sand,ониӈ,noun,oņiŋ
+peninsula,ноӈдан,noun,noŋdan
+we (inclusive),мут,pron,mut
+they,ноӈартан,noun,noŋartan
+who,ӈи,noun,ŋī
+how,о̄н,pron,ōn
+a lot,энтэкэ̄е̄,pron,əntəkə̄jē
+hard,маӈ,adj,maŋ
+"repeatedly, on several occasions",адыракан-да,adv,adīrākān-dā
+few,адыкун,adj,adikun
+other,хунтэ,det,hūntə
+big,эгден,adj,əgʒen
+long,ӈоном,adj,ŋonom
+wide,калбин,adj,kalʙin
+thick,дэрам,adj,dəram
+man,няри бэй,noun,
+animal,делгэнкэ,noun,ʒelgənkə
+dog,ӈен,noun,ŋen
+snake,дябда,noun,ʒaʙda
+worm,магдили,noun,magʒilī
+many,хоя,adj,hōjā
+not,эдэй,adv,ədə̄j
+"some, whichever",ады-да,det,adī-dā
+small,кучукэн,adj,kucukə̄n
+narrow,хилумкун,adj,hilūmkūn
+child,куӈакан,noun,kuŋākān
+wife,атыкан,noun,atikān
+husband,этыкэн,noun,ətikə̄n
+forest,исаг,noun,isag
+seed,чэинэ,noun,cəjīnə
+root,ӈиӈтэ,noun,ŋiŋtə
+flower,нөчэ,noun,nöcə̄
+rope,уси,noun,usī
+animal skin,нанра,noun,nanra
+blood,хуӈэл,noun,huŋə̄l
+bone,икери,noun,ikerī
+leg,бодэл,noun,ʙōdəl
+wing,дэтлэ,noun,dətlə
+guts,хелта,noun,helta
+neck,некан,noun,ņekan
+back,нири,noun,nīrī
+breast,тыӈен,noun,tiŋen
+breast,олкэн,noun,olkə̄n
+heart,мевун,noun,mēwun
+to drink,колдай,verb,koldāj
+to eat,дебдэй,verb,ʒeʙdə̄j
+to bite,итмудэй,verb,ītmūdə̄j
+to suck,чимчадай,verb,cimcadāj
+to spit,тумнидай,verb,"tumnīdāj"""
+to vomit,истэй,verb,istə̄j
+to blow,эдэндэй,verb,ədəndə̄j
+to breathe,хирадай,verb,hīrādāj
+to laugh,ининдэй,verb,iņində̄j
+to see,иттэй,verb,ittə̄j
+to hear,долдадай,verb,doldadāj
+to know,хадай,verb,hādāj
+to think,мулгаттай,verb,mulgattāj
+to smell,ӈосудай,verb,ŋōsūdāj
+to sleep,хуклэдэй,verb,huklə̄də̄j
+to fear,ӈэлдэй,verb,ŋə̄ldə̄j
+to live,индэй,verb,īndə̄j
+to kill,мадай,verb,mādāj
+to die (human),дэрэмкэдэй,verb,dərəmkədə̄j
+to die (animal),кокэдэй,verb,kōkə̄də̄j
+to die (from hunger),кэӈэркидэй,verb,kəŋərkīdə̄j
+to fight,дэлматтай,verb,dəlmāttāj
+to hunt,буюстей,verb,ʙujūstēj
+to hit,еттэй,verb,jettə̄j
+to cut,минэдэй,verb,mīnə̄də̄j
+to split,бориттай,verb,ʙorīttāj
+to stab,ивэдэй,verb,iwə̄də̄j
+to scratch,осидай,verb,osīdāj
+to dig,улдэй,verb,uldə̄j
+to swim,тэлагандай,verb,təlagandāj
+to fly,дэгдэй,verb,dəgdə̄j
+to walk,геркадай,verb,gerkadāj
+to step,геркадай,verb,gerkadāj
+to come,эмдэй,verb,əmdə̄j
+to arrive,эмдэй,verb,əmdə̄j
+"to lie (as in ""lie in bed"")",дэсчидэй,verb,dəscidə̄j
+to sit,тэгэттэй,verb,təgəttə̄j
+to stand,елаттай,verb,jelattāj
+to turn,уттай,verb,uttāj
+to fall,тыктэй,verb,tiktə̄j
+to give,бӫдэй,verb,ʙjödə̄j
+to hold,дяваттай,verb,ʒawattāj
+to squeeze,дявдай,verb,ʒawdāj
+to rub,хэсидэй,verb,həsīdə̄j
+there,таду,adv,tadū
+river,амар,noun,āmār
+to wash,авдай,verb,awdāj
+to add (Kamchatka and Arman dialects only),авдай,verb,awdāj
+to wipe,тэстэй,verb,təstə̄j
+to pull,тандай,verb,tāndāj
+to push,туӈкэдэй,verb,tuŋkədə̄j
+to throw,улэдэй,verb,ulə̄də̄j
+to tie,ӫнедэй,verb,jöņedə̄j
+to sew,хаӈандай,verb,haŋāndāj
+to count,таӈаттай,verb,taŋattāj
+to say,гӫндэй,verb,gjöndə̄j
+to speak,гӫндэй,verb,gjöndə̄j
+to say,тӫрэдэй,verb,tjörə̄də̄j
+to speak,тӫрэдэй,verb,tjörə̄də̄j
+to play,эвидэй,verb,əwīdə̄j
+to float,эендэй,verb,əjēndə̄j
+to flow (river),эендэй,verb,əjēndə̄j
+to flow,өӈкэлбэдэй,verb,öŋkəlʙədə̄j
+to freeze,иӈэмдэй,verb,iŋəmdə̄j
+to swell,кэбдурэндэй,verb,kəʙdurəndə̄j
+to flow (blood),каӈдай,verb,kaŋdāj
+to flow (time),елтэндэй,verb,jēltəndə̄j
+to be,бидэй,verb,ʙidə̄j
+to lick,чугдай,verb,cugdāj
+sun,нӫлтэн,noun,ņöltən
+dust,булэ,noun,ʙulə̄
+snow,еманра,noun,jemanra
+ice,вөкес,noun,wökes
+to make a fire,дурудэй,verb,durūdə̄j
+road,хоторан,noun,hotoran
+street,хоторан,noun,hotoran
+white,хёбати,adj,hjoʙati
+cold,гелси,adj,gelsī
+full,милтэрэ,adj,miltərə̄
+new,анӈамта,adj,anŋamta
+old,хагды,adj,hagdī
+bad,кэнели,adj,kə̄ņēlī
+rotten,мунӈийэ,adj,munŋijə̄
+dirty,няӈсамнан,adj,ņaŋsamnan
+straight,ӈун,adj,ŋūn
+round,мэрэты,adj,mərə̄ti
+dull,муткия,adj,muktījā
+smooth,булдуты,adj,ʙuldutī
+wet,улакча,adj,ulakcā
+dry,илэӈ,adj,iləŋ
+correct,айдит,adj,ajʒit
+truth,айдит,noun,ajʒit
+justice,айдит,noun,ajʒit
+near,эвуг,adj,əwug
+right,аӈаг,adj,āŋag
+left,дэгэӈэг,adj,dəgəŋəg
+bedroom,хуклэдек,noun,huklə̄ʒēk
+bathroom,авадяк,noun,awaʒāk
+kitchen,олэчидек,noun,olə̄ciʒēk
+basement,дю хэрдэн,noun,
+stairs,токаран,noun,tokaran
+book (Kolyma-Omolon dialect),дукон,noun,dukon
+bed,хуклэӈкэ,noun,huklə̄ŋkə
+bed,хуклэк,noun,huklə̄k
+bed,харан,noun,harān
+shelf,нэкчилдывун,noun,nə̄kcildīwun
+shelf,нэкчиӈкэ,noun,nə̄kciŋkə
+curtain,кулитыӈ,noun,kulītiŋ
+box,коробдя,noun,koroʙʒa
+box,тэпкэ,noun,təpkə
+painting,онян,noun,oņān
+to paint,онядай,verb,oņādāj
+pillow,тыру,noun,tirū
+blanket (Kolyma-Omolon dialect),хулрэ,noun,hulrə
+blanket (Yukaghir dialect),хулро,noun,hulro
+chair,тэгэнмэй,noun,təgənməj
+"clock (Indigirka, Sarkyryr and Lamunhin dialects)",чахы,noun,cahi
+mirror,ичимкэвун,noun,icimkēwun
+mirror,коечилдывун,noun,kōjēcildīwun
+darkness,хатарси,noun,hātarsī
+to erase,хесидэй,verb,hesīdə̄j
+to write,дуктай,verb,duktāj
+to create,тупдэй,verb,tūpdə̄j
+to create,овкандай,verb,ōwkāndāj
+to destroy,хаюдай,verb,hājūdāj
+to destroy,хаюкаттай,verb,hājūkattāj
+to copy,копируйдай,verb,kopirujdāj
+to collect,коллекционируйдай,verb,kollekcioņirujdāj
+to steal,дёромдай,verb,ʒoromdāj
+to fix,айдай,verb,ajdāj
+to fix,айчидай,verb,ajcidāj
+to open,аӈадай,verb,aŋadāj
+to open,турдай,verb,turdāj
+to open,тэндэ̄й,verb,təndə̄j
+to close,хомдай,verb,homdāj
+to close,нипкедей,verb,ņipkədə̄j
+to hang,ноктай,verb,noktāj
+to hang,лактай,verb,laktāj
+to hang oneself,мэни апкадай,verb,
+never,ок-та,adv,ōk-tā
+forever,эрэглэ,adv,ərəglə̄
+fake,хотача,adj,hōtāca
+false,хотача,adj,hōtāca
+to care,мэргэттэй,verb,mərgəttə̄j
+to accept,алимдай,verb,alīmdāj
+to accuse,усалгадай,verb,usalgadāj
+to accuse,усалтавкаттай,verb,usaltawkattāj
+to achieve,естай,verb,jestāj
+"to achieve (Sarkyryr, Lamunhin and Yukaghir dialects only)",ихтай,verb,ihtāj
+to achieve (Arman dialect only),еттай,verb,jettāj
+to add,хавдай,verb,hāwdāj
+to feel,хавдай,verb,hawdāj
+to adopt,хутэӈдэй,verb,hutə̄ŋdə̄j
+to agree,гулдэдэй,verb,gūldədə̄j
+to apologise,извинибдай,verb,izwiņiʙdāj
+to apply,гургэвчидэй,verb,gurgə̄wcidə̄j
+to argue,налдаматтай,verb,nāldamāttāj
+to arise,олдай,verb,ōldāj
+to ask,гасчидай,verb,gascidāj
+to demand,гасчидай,verb,gascidāj
+to put,нэдэй,verb,nədəj
+to do,одай,verb,ōdāj
+to create,одай,verb,ōdāj
+to arise,одай,verb,ōdāj
+to make,одай,verb,ōdāj
+to build,одай,verb,ōdāj
+to decide,одай,verb,ōdāj
+to establish,одай,verb,ōdāj
+to feed a fire,улидэй,verb,ulidə̄j
+to row,улидай,verb,ulidāj
+to melt,ундэй,verb,undə̄j
+to brew,хирдэй,verb,hīrdə̄j
+to dive,хирдэй,verb,hirdə̄j
+to cut off,хирдэй,verb,hirdə̄j
+nothing,як-та эсни бис,noun,
+to enter,идэй,verb,īdə̄j
+to attach,аркадай,verb,arkadāj
+to try,манруттай,verb,manrūttāj
+to avoid,остай,verb,ostāj
+to begin,мокидай,verb,mokidāj
+to begin,томгидай,verb,tomgidāj
+to believe,тэдедэй,verb,təʒēdə̄j
+to trust,тэдедэй,verb,təʒēdə̄j
+to believe,тэдеттэй,verb,təʒēttə̄j
+to breed,есудай,verb,jesūdāj
+to build,тулдэй,verb,tuldə̄j
+to establish,тулдэй,verb,tuldə̄j
+to burn,дурдэй,verb,durdə̄j
+to carry,дюгуттэй,verb,ʒugūttə̄j
+to climb,ойчидай,verb,ojcidāj
+to climb,угэрэбдэй,verb,ugərəʙdə̄j
+to cling,хордай,verb,hordāj
+to compare,тэрэмкэдэй,verb,tərəmkədə̄j
+to confirm,тэдевкэттэй,verb,təʒēwkə̄ttə̄j
+to continue,часки одай,verb,cāskī ōdāj
+to dance,коплэчидэй,verb,kopləcidə̄j
+to decide,решайдай,verb,resajdāj
+to deserve,гургэли эскэвдэй,verb,
+to discover,бактай,verb,ʙaktāj
+to dive,дибактай,verb,ʒiʙaktāj
+to dream,мулиндай,verb,mulindāj
+to drive,ӈенудэй,verb,ŋenūdə̄j
+to drop,тыкэвдэй,verb,tikəwdə̄j
+to earn,гургэли тамам гадай,verb,gurgə̄lī tamam gadāj
+to enjoy,нодывдай,verb,nōdiwdāj
+to feel,чувствуйдай,verb,cuwstwujdāj
+to fight,кусикэттэй,verb,kusīkəttə̄j
+to find,надай,verb,nādāj
+to grow,исудэй,verb,isūdə̄j
+to grow,хидэй,verb,hīdə̄j
+to hate,алиттай,verb,alittāj
+to hide,дяйдай,verb,ʒajdāj
+to hope,эеттэй,verb,əjēttə̄j
+to include,включайдай,verb,wkljucajdāj
+to kick,хункидэдэй,verb,hunkīdə̄də̄j
+to kiss,гудендэй,verb,guʒēndə̄j
+to learn,хупкудэй,verb,hupkudə̄j
+to lose,бэридэй,verb,ʙəridə̄j
+poverty,бувучин,noun,ʙuwucin
+poor,бувуч,adj,ʙuwuc
+poverty,дёган,noun,ʒogan
+unemployment,гургэ аччан,noun,
+insanity,мэргэӈнэлэнмэй,noun,mərgəŋnələnməj
+insane,мэргэтлэ,adj,mərgətlə̄
+anxiety,мэргэчин,noun,mərgəcin
+belief (religious),хэвкив,noun,həwkīw
+belief,гаӈачинмай,noun,gaŋacinmaj
+power,етка,noun,jetka
+power,эӈи,noun,əŋī
+stupidity,орэм,noun,ōrə̄m
+stupid,нуӈу,adj,nuŋū
+pride,няривлан,noun,ņārīwlān
+proud,няривла,adj,ņārīwlā
+childhood,куӈарапан,noun,kuŋārapan
+childish,куӈа,adj,kuŋā
+goodness,аин,noun,ajin
+trust,тэден,noun,tədə̄n
+friendship,гемачин,noun,gēmācin
+to sacrifice,будэй,verb,ʙūdə̄j
+to sacrifice,анидай,verb,anīdāj
+to give a gift,анидай,verb,anīdāj
+envy,чакрун,noun,cakrūn
+to envy,чакрудай,verb,cakrūdāj
+anger,текулан,noun,tekūlan
+idea,мулгун,noun,mulgūn
+thought,мулгун,noun,mulgūn
+beauty,нодан,noun,nōdan
+love,аявун,noun,ajāwun
+dream,мулинь,noun,muliņ
+skill,хавкачин,noun,hawkacin
+hatred,аличин,noun,alicin
+failure,нуручин,noun,nurucin
+sorrow,набус,noun,naʙus
+victory,дабдукан,noun,daʙdūkān
+justice,дяпка,noun,ʒapka
+truth,дяпка,noun,ʒapka
+advantage,эгдэн,noun,əgdən
+joy,урэлдэн,noun,urəldən
+pleasure,урэлдэн,noun,urəldən
+joyful,урэлдэри,adj,urəldərī
+disappointment,тэкун,noun,tekūn
+growth,исун,noun,isūn
+marriage (Eastern dialect),чивадьба,noun,ciwaʒʙa
+freedom,дэлмин,noun,dəlmīn
+freedom,оля,noun,ōlẹ̄
+speed,хенман,noun,henman
+weakness,эргэдин,noun,ərgəʒin
+weakness,эргэскэ,noun,ərgəskə
+death (human),ачча он,noun,
+death (human),дэрэмкэдек,noun,dərəmkəʒēk
+death (animal),кокэн,noun,kōkə̄n
+laughter,ининэн,noun,iņinən
+compassion,ерлан,noun,jerlan
+sleep,хуклэн,noun,huklə̄n
+sleep,хуклэмси,noun,huklə̄msī
+fear,ӈэлэн,noun,ŋə̄lən
+patience,маӈчин,noun,maŋcin
+thrill,хилгэн,noun,hilgən
+success,няк,noun,ņak
+fact,эливуньбиси,noun,əliwuņʙisī
+bravery,чактын,noun,caktīn
+bravery,хэӈэн,noun,həŋən
+goal,дюг,noun,ʒug
+shock,егэн,noun,jēgən
+kick,егэн,noun,jēgən
+bright,хутаня,adj,hutaņā
+Yukaghir,юкагир,noun,jukagir
+Yukaghir woman,юкагирка,noun,jukagirka
+Yukaghir language,юкагирскай,noun,jukagirskaj
+to read,таӈран,verb,taŋran
+second,гя,num,gyā

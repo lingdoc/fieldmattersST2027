@@ -1,0 +1,779 @@
+ID,Local_ID,Language_ID,Parameter_ID,Value,Form,Segments,Comment,Source,Cognacy,Loan,Graphemes,Profile,Description,Sic,Doubt
+227-81ff444c2eacfaa7a189aba57c8fdac7-1,,227,81ff444c2eacfaa7a189aba57c8fdac7,(ka)-lawal,-lawal,,,fey1986,6583,,,,flying squirrel,False,False
+227-8fcf42697430ef99924aefad1ec758b7-1,,227,8fcf42697430ef99924aefad1ec758b7,a,a,,,fey1986,382,,,,"a connecting particle with some of the meaning of ""and""; modifying particle",False,False
+227-7a069c23854db69bf9cec1b28150f6cb-1,,227,7a069c23854db69bf9cec1b28150f6cb,afala,afala,,,fey1986,4087,,,,shoulder,False,False
+227-03b8329bda582e068b951613bbc070a0-1,,227,03b8329bda582e068b951613bbc070a0,akuŋ,akuŋ,,,fey1986,,,,,crooked,False,False
+227-0d37b855efc1eedf868d2cc8f180d5db-1,,227,0d37b855efc1eedf868d2cc8f180d5db,ala,ala,,,fey1986,118,,,,to take,False,False
+227-6fcac6db4a9e476de78df55843c9581d-1,,227,6fcac6db4a9e476de78df55843c9581d,ala-en,ala-en,,,fey1986,7768,,,,be taken,False,False
+227-d552207249ed3bdbbcec2664b91d4206-1,,227,d552207249ed3bdbbcec2664b91d4206,alafoh,alafoh,,,fey1986,,,,,dust blown by the wind,False,False
+227-b3816433a51c4839aac6ebfdc16faa49-1,,227,b3816433a51c4839aac6ebfdc16faa49,alunah,alunah,,,fey1986,7226,,,,large variety of ant,False,False
+227-1c5b4b8b19b4da3e8b5a6584dec13d40-1,,227,1c5b4b8b19b4da3e8b5a6584dec13d40,ama,ama,,,fey1986,134,,,,father (Hualien county),False,False
+227-0600da911b0fadcec554cf345ce4171a-1,,227,0600da911b0fadcec554cf345ce4171a,amo,amo,,,fey1986,9708,,,,you (plural),False,False
+227-c23946c050885b2de6860f47f2bf6787-1,,227,c23946c050885b2de6860f47f2bf6787,ano-cila,ano-cila,,,fey1986,6709,,,,tomorrow,False,False
+227-b9528f14c1895a736f1464d3883fa79a-1,,227,b9528f14c1895a736f1464d3883fa79a,anu-sauni,anu-sauni,,,tsuchida1976,5089,,,,"after, later ([Tsuchida 1976](Source#cldf:tsuchida1976))",False,False
+227-c23946c050885b2de6860f47f2bf6787-2,,227,c23946c050885b2de6860f47f2bf6787,anu-tsila,anu-tsila,,,fey1986,6709,,,,tomorrow,False,False
+227-b501c7414952450075705c4f955ce563-1,,227,b501c7414952450075705c4f955ce563,apac,apac,,,fey1986,,,,,late in arising; slow to arrive; primitive,False,False
+227-2e803bfaaa8c47ec496cbf99bae2ca48-1,,227,2e803bfaaa8c47ec496cbf99bae2ca48,apek,apek,,,fey1986,,,,,"powder, flour",False,False
+227-303b6b20bb1cc17e29193c5578a06a72-1,,227,303b6b20bb1cc17e29193c5578a06a72,asik,asik,,,fey1986,12771,,,,to sweep,False,False
+227-029afa8b516152fa34f1b2fbe50f1eab-1,,227,029afa8b516152fa34f1b2fbe50f1eab,ata,ata,,,fey1986,333,,,,let's go!,False,False
+227-3ea390bc0c8aebab06cae8499723407d-1,,227,3ea390bc0c8aebab06cae8499723407d,awa,awa,,,fey1986,,,,,"no, nothing, none; negative of action",False,False
+227-7566261444994cd0a0ce6f75af8102d2-1,,227,7566261444994cd0a0ce6f75af8102d2,aya,aya,,,fey1986,,,,,exclamation showing displeasure or question,False,False
+227-7566261444994cd0a0ce6f75af8102d2-2,,227,7566261444994cd0a0ce6f75af8102d2,ayá,ayá,,,fey1986,369,,,,exclamation showing displeasure or question,False,False
+227-53d670af9bb16ea82e7ef41ee23ec6df-1,,227,53d670af9bb16ea82e7ef41ee23ec6df,c-ima,c-ima,,,fey1986,8841,,,,who?,False,False
+227-1e6f5751bec195567e556ec45fc7f3ba-1,,227,1e6f5751bec195567e556ec45fc7f3ba,c-ima c-ima,c-ima c-ima,,,fey1986,8841,,,,whoever,False,False
+227-61145f51766bef6340e06dd1b89b7b4e-1,,227,61145f51766bef6340e06dd1b89b7b4e,c-ima c-ima-an,c-ima c-ima-an,,,fey1986,8841,,,,to whomever,False,False
+227-a457b95ca4d6ce10d7925061a8d0dd72-1,,227,a457b95ca4d6ce10d7925061a8d0dd72,ca,ca,,,fey1986,8809,,,,nominative case marker for plural personal names,False,False
+227-c6d40bb38a31a4ea8081bd8c8c16e955-1,,227,c6d40bb38a31a4ea8081bd8c8c16e955,cadiw,cadiw,,,fey1986,9276,,,,to sharpen,False,False
+227-98cb064b2a370c1e1b0b5336bfebdfea-1,,227,98cb064b2a370c1e1b0b5336bfebdfea,cafay,cafay,,,fey1986,9075,,,,companion to do something,False,False
+227-6a116d37bd93b58b4b17965776f4daed-1,,227,6a116d37bd93b58b4b17965776f4daed,cahdal,cahdal,,,fey1986,9156,,,,the condition when the sun comes out for a moment between rain showers,False,False
+227-1e56614e1b02b1fce43b2fd88b018b22-1,,227,1e56614e1b02b1fce43b2fd88b018b22,cakal,cakal,,,fey1986,4982,,,,"muzzle for ox, water buffalo",False,False
+227-da7a8a943b1056c427cb2696ae999933-1,,227,da7a8a943b1056c427cb2696ae999933,cakat,cakat,,,fey1986,4984,,,,"arise, go up",False,False
+227-1ae37141a0b5d53fb3a06d1f2a255742-1,,227,1ae37141a0b5d53fb3a06d1f2a255742,cakcak,cakcak,,,fey1986,4986,,,,"cut into pieces with a machete, as sweet potatoes; hoe ground until it is well tilled",False,False
+227-e6b867c147b2b890fe75f79191774587-1,,227,e6b867c147b2b890fe75f79191774587,caleŋ,caleŋ,,,fey1986,7523,,,,pine tree or wood,False,False
+227-98df7d4a4e6bd822670ca4d255ef99f7-1,,227,98df7d4a4e6bd822670ca4d255ef99f7,caliw,caliw,,,fey1986,5003,,,,"borrow, lend",False,False
+227-4a9b5f885dd84916dd29145234f24663-1,,227,4a9b5f885dd84916dd29145234f24663,camol,camol,,,fey1986,9758,,,,mixture,False,False
+227-103c5cbfe314e172a8c9d587601faf9e-1,,227,103c5cbfe314e172a8c9d587601faf9e,capet,capet,,,fey1986,9255,,,,to grab with the hand; catch,False,False
+227-6c661fbac76c49627dab6172804d67e0-1,,227,6c661fbac76c49627dab6172804d67e0,caŋray,caŋray,,,fey1986,5118,,,,to lean back against something,False,False
+227-c68c216a80a2b1625da4978ce42ec6cc-1,,227,c68c216a80a2b1625da4978ce42ec6cc,cekcek,cekcek,,,fey1986,8905,,,,"to press, crowd together, shake down (of people, grain, etc.)",False,False
+227-f079f1b36765e25c839f5149e416b518-1,,227,f079f1b36765e25c839f5149e416b518,celcel,celcel,,,fey1986,5149,,,,slip through a crowded place,False,False
+227-2ae414f45d2e4c074b634208a0f74ccd-1,,227,2ae414f45d2e4c074b634208a0f74ccd,celem,celem,,,fey1986,8912,,,,to sink into (as setting sun); dive into the water,False,False
+227-aa5ba03477807a5bdc0e9f7a2da0ac20-1,,227,aa5ba03477807a5bdc0e9f7a2da0ac20,cepcep,cepcep,,,fey1986,7478,,,,to suck (as a mosquito sucking blood),False,False
+227-ce4cdff7b632d3367ccdb7626fb540f7-1,,227,ce4cdff7b632d3367ccdb7626fb540f7,ceŋet,ceŋet,,,fey1986,9538,,,,tick (insect),False,False
+227-ef6ef6fa7f36fd21fd8477e490e374cf-1,,227,ef6ef6fa7f36fd21fd8477e490e374cf,cfos,cfos,,,fey1986,5130,,,,to splash liquid or water on something,False,False
+227-41e8be7e9d6193cdf1fcfc945fcf2585-1,,227,41e8be7e9d6193cdf1fcfc945fcf2585,ci,ci,,,fey1986,8782,,,,proper name prefix,False,False
+227-a7a6f49bbb8bb93aa742ab6be069d4f1-1,,227,a7a6f49bbb8bb93aa742ab6be069d4f1,ci-losaʔ,ci-losaʔ,,,fey1986,7667,,,,to have tears,False,False
+227-dc5ad7826c8808059f186d0f77208b58-1,,227,dc5ad7826c8808059f186d0f77208b58,ci-mata,ci-mata,,,fey1986,8601,,,,able to see; to wear glasses,False,False
+227-ff3f01722176f2face2a163ae72efa9c-1,,227,ff3f01722176f2face2a163ae72efa9c,ci-tiyad-to cigra,ci-tiyad-to cigra,,,fey1986,7812,,,,she has a belly (i.e. she is pregnant),False,False
+227-ebd556e6dfc99dbed29675ce1c6c68e5-1,,227,ebd556e6dfc99dbed29675ce1c6c68e5,cidal,cidal,,,fey1986,5287,,,,sun,False,False
+227-4424c99bdebc6b82d3fab42bec178fc4-1,,227,4424c99bdebc6b82d3fab42bec178fc4,ciko,ciko,,,fey1986,8485,,,,"elbow; intersection, corner",False,False
+227-93befa5dd7e2f43be962b4c792d0a9d1-1,,227,93befa5dd7e2f43be962b4c792d0a9d1,cila sato,cila sato,,,fey1986,6709,,,,next day,False,False
+227-c725f898abdbcef5a53dda94af17b755-1,,227,c725f898abdbcef5a53dda94af17b755,cila-cila,cila-cila,,,fey1986,6709,,,,frequently,False,False
+227-55dd2d86c5b320e2e74cc77e0ef987d9-1,,227,55dd2d86c5b320e2e74cc77e0ef987d9,ciwciw,ciwciw,,,fey1986,9323,,,,"baby chick, baby bird",False,False
+227-693dc5e935c5024f436ca1b067c02c43-1,,227,693dc5e935c5024f436ca1b067c02c43,ckel,ckel,,,fey1986,5140,,,,bow the head,False,False
+227-f4d10c76b9a3621179c0810c9684f494-1,,227,f4d10c76b9a3621179c0810c9684f494,cmet,cmet,,,fey1986,,,,,an interval of sleep,False,False
+227-53f84a567fe0a8e842d4ae17321aba13-1,,227,53f84a567fe0a8e842d4ae17321aba13,coco,coco,,,fey1986,7625,,,,breast of a female; udder; teat,False,False
+227-1ced677013553dda2bf21093334f754e-1,,227,1ced677013553dda2bf21093334f754e,cokcok,cokcok,,,fey1986,8293,,,,to lock,False,False
+227-1dea2221ed834d2ba99ad4690e59ea2f-1,,227,1dea2221ed834d2ba99ad4690e59ea2f,coker,coker,,,fey1986,9087,,,,"to prop up, support, help, as the cross pole in the hitch of a wagon",False,False
+227-0085a3cfadb3c4dad4efc165d3d16d86-1,,227,0085a3cfadb3c4dad4efc165d3d16d86,cokor,cokor,,,fey1986,5467,,,,"walking stick, cane",False,False
+227-4d46c0a4111265a2a1cffb70914e48d9-1,,227,4d46c0a4111265a2a1cffb70914e48d9,coled,coled,,,fey1986,5389,,,,insert; push inside a slot or opening; put into a handbag or basket,False,False
+227-fd764a330b7434906cb9551398d731ad-1,,227,fd764a330b7434906cb9551398d731ad,coli,coli,,,fey1986,9560,,,,"return, retort",False,False
+227-aa5ba03477807a5bdc0e9f7a2da0ac20-2,,227,aa5ba03477807a5bdc0e9f7a2da0ac20,copcop,copcop,,,fey1986,5426,,,,to suck (as a mosquito sucking blood),False,False
+227-3dbb95a54b83945133990ec069ccc4d6-1,,227,3dbb95a54b83945133990ec069ccc4d6,cowiɁ,cowiɁ,,,fey1986,9595,,,,"a bird, Common Sandpiper (appears at sunset with its call)",False,False
+227-08ed743b9b10b42ef5fa4d1b80c71102-1,,227,08ed743b9b10b42ef5fa4d1b80c71102,dateŋ,dateŋ,,,fey1986,7284,,,,generic term for vegetables; any kind of cooked food served except rice,False,False
+227-feb5cc9ccf9f7b9a6fa8914b05c619f7-1,,227,feb5cc9ccf9f7b9a6fa8914b05c619f7,demdem,demdem,,,fey1986,2227,,,,"endure, referring to illness or personal feelings",False,False
+227-20df8aee454d738f7041718652cba37b-1,,227,20df8aee454d738f7041718652cba37b,dihif,dihif,,,fey1986,7123,,,,"cave, den",False,False
+227-949b2f5d5293b4d68fa0d900571ddf32-1,,227,949b2f5d5293b4d68fa0d900571ddf32,ditaʔ,ditaʔ,,,fey1986,2258,,,,a lump of clay for making pottery; clay; a type of soil,False,False
+227-01540f319ff0cf88928c83de23127fbb-1,,227,01540f319ff0cf88928c83de23127fbb,ditaʔ,ditaʔ,,,fey1986,,,,,clay,False,False
+227-7e50a7de9177d9d2706f8323a4146084-1,,227,7e50a7de9177d9d2706f8323a4146084,ditaʔ,ditaʔ,,,fey1986,12782,,,,"clay, type of soil; a lump of clay for making pottery",False,False
+227-05a73895d19d89acea97814e9488c4ce-1,,227,05a73895d19d89acea97814e9488c4ce,doʔes,doʔes,,,fey1986,7124,,,,bone marrow,False,False
+227-bb4694a26a39df7501f8bb8cbdd13e38-1,,227,bb4694a26a39df7501f8bb8cbdd13e38,fa-fahi,fa-fahi,,,fey1986,6939,,,,wife,False,False
+227-af973ada4c2b73bc94902bb4e52e1b16-1,,227,af973ada4c2b73bc94902bb4e52e1b16,fa-fahi-an,fa-fahi-an,,,fey1986,6939,,,,female; woman,False,False
+227-daecfb2cf5c8d8bd2bb1c1b714c370e9-1,,227,daecfb2cf5c8d8bd2bb1c1b714c370e9,facaʔ,facaʔ,,,fey1986,6444,,,,wash clothes,False,False
+227-2aa04a3a547b2642f7c91e840bb81f7e-1,,227,2aa04a3a547b2642f7c91e840bb81f7e,facfac,facfac,,,fey1986,720,,,,"to hit, strike -- as a child or a water buffalo",False,False
+227-d212b250edcd82c382043cc290d91744-1,,227,d212b250edcd82c382043cc290d91744,fadal,fadal,,,fey1986,611,,,,thorny briar plant,False,False
+227-e42fbb3ab6cde32b5cc143b1bc63a7f8-1,,227,e42fbb3ab6cde32b5cc143b1bc63a7f8,fafa,fafa,,,fey1986,433,,,,carry a baby tied on one's back; to ride piggy back,False,False
+227-7f17d326d6c3a64cf75c007edd81f608-1,,227,7f17d326d6c3a64cf75c007edd81f608,fafaw,fafaw,,,fey1986,428,,,,"headwaters, source of a river; leaders with higher rank",False,False
+227-eb1f77def49fd18cf5bad535e3862674-1,,227,eb1f77def49fd18cf5bad535e3862674,fafoy,fafoy,,,fey1986,441,,,,pig; wild boar,False,False
+227-5fe726dcd1143a38cfc396118cea2c52-1,,227,5fe726dcd1143a38cfc396118cea2c52,fafoy-an,fafoy-an,,,fey1986,442,,,,pigpen,False,False
+227-bf527229d89677f428906a20bf27cd96-1,,227,bf527229d89677f428906a20bf27cd96,fakec,fakec,,,fey1986,480,,,,put a belt on,False,False
+227-891f0de3e29a2a57162318f91816ee61-1,,227,891f0de3e29a2a57162318f91816ee61,faki,faki,,,ferrell1969;fey1986,6554,,,,grandfather ([Ferrell 1969](Source#cldf:ferrell1969)); uncle (the authoritiy figure in the home for giving instructions; [Fey 1986](Source#cldf:fey1986)),False,False
+227-21b70384b3e097f8af96d649d269152f-1,,227,21b70384b3e097f8af96d649d269152f,fakoŋ,fakoŋ,,,fey1986,484,,,,name of an herb used on broken bones,False,False
+227-98e89bbbb4878ec0cc7833f0f91276c2-1,,227,98e89bbbb4878ec0cc7833f0f91276c2,falah,falah,,,fey1986,652,,,,ember,False,False
+227-c73d95af041a5373480d4564cf8d6924-1,,227,c73d95af041a5373480d4564cf8d6924,falat,falat,,,fey1986,666 668,,,,"crossbeam in a house; horizontal, as opposed to vertical",False,False
+227-2cf182cef6230c07c5206f027db2af4e-1,,227,2cf182cef6230c07c5206f027db2af4e,falaʔ,falaʔ,,,fey1986,662,,,,lung,False,False
+227-7e25b972e192b01004b62346ee9975a5-1,,227,7e25b972e192b01004b62346ee9975a5,fali,fali,,,fey1986,6555,,,,wind,False,False
+227-9029f45fd7ba0c11b0a352494c298a35-1,,227,9029f45fd7ba0c11b0a352494c298a35,fali,fali,,,fey1986,,True,,,"wind, air",False,False
+227-a851cccb350e00c6548d32bd1ec386c5-1,,227,a851cccb350e00c6548d32bd1ec386c5,faliyos,faliyos,,,fey1986,702,,,,typhoon; monsoon winds and rain,False,False
+227-24d27c169c2c881eb09a065116f2aa5c-1,,227,24d27c169c2c881eb09a065116f2aa5c,falo,falo,,,fey1986,5943,,,,eight,False,False
+227-659b84483dd5e3dbe3adf4088b966f6a-1,,227,659b84483dd5e3dbe3adf4088b966f6a,falod,falod,,,fey1986,578 11121,,,,to bind; a bundle,False,False
+227-e836fc1c1985912ad9d7d2903219f166-1,,227,e836fc1c1985912ad9d7d2903219f166,fanaw,fanaw,,,fey1986,9239,True,,,"lake, pond",False,False
+227-40f3df87a5145ed0c538626cc4ea220c-1,,227,40f3df87a5145ed0c538626cc4ea220c,fanaw,fanaw,,,fey1986,754,,,,to wash articles of any kind (not cloth),False,False
+227-ad2f4f980d72754e74908fb4b144655c-1,,227,ad2f4f980d72754e74908fb4b144655c,fanaʔ,fanaʔ,,,fey1986,,,,,generic form for knowledge,False,False
+227-8566bdad856dda9d9e7af70450194a2d-1,,227,8566bdad856dda9d9e7af70450194a2d,fanaʔ,fanaʔ,,,fey1986,6439,,,,"generic term for knowledge, including understanding what is heard",False,False
+227-96518056f8c3d6c2e12aae704ecf97a5-1,,227,96518056f8c3d6c2e12aae704ecf97a5,faniw,faniw,,,fey1986,7145,,,,mushrooms,False,False
+227-efb6d3fe903478e42a3ab22ec054eb76-1,,227,efb6d3fe903478e42a3ab22ec054eb76,fanol,fanol,,,fey1986,709,,,,Ashy wood pigeon,False,False
+227-4d14cc253c29926302b8c36434bf140c-1,,227,4d14cc253c29926302b8c36434bf140c,farios,farios,,,fey1986,702,,,,typhoon,False,False
+227-29c25b191235b723cd8f991cec6d4982-1,,227,29c25b191235b723cd8f991cec6d4982,fasaw,fasaw,,,fey1986,7066,,,,cooled off,False,False
+227-c272bd639d9baffbb235d82443259edc-1,,227,c272bd639d9baffbb235d82443259edc,faŋas,faŋas,,,fey1986,7114,,,,Chinaberry tree: Melia azedarach,False,False
+227-13a2858c6693b1558dd3cf997196fb18-1,,227,13a2858c6693b1558dd3cf997196fb18,faŋaw,faŋaw,,,fey1986,760,,,,bedbug; flying insect,False,False
+227-37c24a3158dc6f1aab7f6398e8cf5f70-1,,227,37c24a3158dc6f1aab7f6398e8cf5f70,faŋes,faŋes,,,fey1986,7227,,,,skin,False,False
+227-e549a200372db9f3fcfac9f384e4ac2d-1,,227,e549a200372db9f3fcfac9f384e4ac2d,faŋsis,faŋsis,,,fey1986,804,,,,sweet,False,False
+227-95d81d92a91d9bcb752344c84577fe10-1,,227,95d81d92a91d9bcb752344c84577fe10,faʔi,faʔi,,,fey1986,6438,,,,grandmother,False,False
+227-d544f1d6d50efba5157a2be5eb2e4478-1,,227,d544f1d6d50efba5157a2be5eb2e4478,faʔloh,faʔloh,,,fey1986,645,,,,new; renew,False,False
+227-ed25e9cf090c937e44c632fbc916cb0c-1,,227,ed25e9cf090c937e44c632fbc916cb0c,fecol,fecol,,,fey1986,1011,,,,"full, satisfied from eating",False,False
+227-93886cc5ec09f0aa935343ae26841c45-1,,227,93886cc5ec09f0aa935343ae26841c45,fedfed,fedfed,,,fey1986,830,,,,be bound with a lot of string wrapped around; ball of string with a hollow center,False,False
+227-9a001b175d3c7b7759deafe495f5bd05-1,,227,9a001b175d3c7b7759deafe495f5bd05,fedol,fedol,,,fey1986,824,,,,"edema, have fluids retained in one's flesh causing swelling",False,False
+227-cde85781453b097f551b260f03542f78-1,,227,cde85781453b097f551b260f03542f78,felac,felac,,,fey1986,950,,,,milled rice grain,False,False
+227-e1913d9bab66b1de8855f7f08eb5afc6-1,,227,e1913d9bab66b1de8855f7f08eb5afc6,feso,feso,,,fey1986,820,,,,"bloated; filled with air (stomach, bread, balloon); bladder",False,False
+227-d5d30bbac91dc103df34c09f6e00d052-1,,227,d5d30bbac91dc103df34c09f6e00d052,fetak,fetak,,,fey1986,1020,,,,"cracked; dry, as of soil",False,False
+227-087177eaabb46a43d13a2fadcb3343ae-1,,227,087177eaabb46a43d13a2fadcb3343ae,fetik,fetik,,,fey1986,1037,,,,wet fingers with wine and snap them to the gods; pluck the strings of a musical instrument,False,False
+227-eedc7b3db744becd9d6259ad204db1f2-1,,227,eedc7b3db744becd9d6259ad204db1f2,fickot,fickot,,,fey1986,,,,,"to cramp, double up with pain; have a spasm, convulse",False,False
+227-0e06afb1e22f0cbb14533df525d39ad7-1,,227,0e06afb1e22f0cbb14533df525d39ad7,fikfik,fikfik,,,fey1986,,,,,"shake off, shake out (as clothing)",False,False
+227-15e20cd2b25e0c662dc45ae3dccba704-1,,227,15e20cd2b25e0c662dc45ae3dccba704,filaʔ,filaʔ,,,fey1986,1218,,,,leaf used to wrap betel nut for chewing; plant sp.,False,False
+227-f6e924595f10c1d9b68b5ae6a448f051-1,,227,f6e924595f10c1d9b68b5ae6a448f051,filfil,filfil,,,fey1986,1235,,,,lip(s),False,False
+227-9d0702e9cfd28295e490b9379163f395-1,,227,9d0702e9cfd28295e490b9379163f395,firaŋ,firaŋ,,,fey1986,1234,,,,anger,False,False
+227-53e3779e981c3ffd3c74fe0ea3ed64ce-1,,227,53e3779e981c3ffd3c74fe0ea3ed64ce,fitoka,fitoka,,,fey1986,1106,,,,"stomach, place where food is digested",False,False
+227-c16c04a36cf46a1a1f9183f126de98b4-1,,227,c16c04a36cf46a1a1f9183f126de98b4,fitokol,fitokol,,,fey1986,,,,,"dried and bent over, though still alive (trees)",False,False
+227-9c1aaad6184f1bf78d056cb328d35105-1,,227,9c1aaad6184f1bf78d056cb328d35105,flat,flat,,,fey1986,,,,,"to flicker; light appearing and then disappearing, as of a lighted match",False,False
+227-dd59c8c211f3f8bac2ed64df061e86f0-1,,227,dd59c8c211f3f8bac2ed64df061e86f0,focol,focol,,,fey1986,1797,,,,"quiver, sheath for arrows",False,False
+227-ed4e33239fa376127ae71a8cf795ff26-1,,227,ed4e33239fa376127ae71a8cf795ff26,fofo,fofo,,,fey1986,1366,,,,a fish trap for catching fish and crabs in rivers,False,False
+227-5342ef9d7a084f9b0e321028e1f3fbd8-1,,227,5342ef9d7a084f9b0e321028e1f3fbd8,fofo,fofo,,,fey1986,1370,,,,grandchild/grandparent,False,False
+227-dcd1ee31f691110f5422d80177037515-1,,227,dcd1ee31f691110f5422d80177037515,fohaŋ,fohaŋ,,,fey1986,1449,,,,large hole,False,False
+227-eac074b0503b45740d49b18eb659bcfc-1,,227,eac074b0503b45740d49b18eb659bcfc,fohet,fohet,,,fey1986,1450,,,,squirrel,False,False
+227-bd047aa3c26cade313e87ba84c773cb7-1,,227,bd047aa3c26cade313e87ba84c773cb7,fokes,fokes,,,fey1986,1499,,,,head hair,False,False
+227-d73cea682feea1e7f1f96369c1bfe999-1,,227,d73cea682feea1e7f1f96369c1bfe999,folad,folad,,,fey1986,1533,,,,"moon, month; menstruation cycle",False,False
+227-864a1782cd4374b38204a6f307895c08-1,,227,864a1782cd4374b38204a6f307895c08,folaw,folaw,,,fey1986,1737,,,,"to fight; war against, causing the community to leave",False,False
+227-533660eafa186af5d2bf470c253b5f35-1,,227,533660eafa186af5d2bf470c253b5f35,foles,foles,,,fey1986,12773,,,,a tree: Chinese mahogany,False,False
+227-a6d82ada5e16eb416b34655cfcd88fc5-1,,227,a6d82ada5e16eb416b34655cfcd88fc5,folfol,folfol,,,fey1986,1568,,,,"break into small pieces, to crumble",False,False
+227-edcee6f76f9d7b96aad27081820c201d-1,,227,edcee6f76f9d7b96aad27081820c201d,folod,folod,,,fey1986,1597,,,,do or go together,False,False
+227-869450b76167fbba64bcf425da5dff1d-1,,227,869450b76167fbba64bcf425da5dff1d,foloʔ,foloʔ,,,fey1986,1601,,,,species of bamboo that makes very small poles,False,False
+227-adafe14e88e6fe1bc8652942513f84ab-1,,227,adafe14e88e6fe1bc8652942513f84ab,fonor,fonor,,,fey1986,,,,,the falling of dry twigs or leaves or fruit from a tree,False,False
+227-d8746d4f4cf1b9a1634b19990d7ab6d1-1,,227,d8746d4f4cf1b9a1634b19990d7ab6d1,fonos,fonos,,,fey1986,6561,,,,machete,False,False
+227-017190c0326eaae14157d91a468c9d9c-1,,227,017190c0326eaae14157d91a468c9d9c,fotfot,fotfot,,,fey1986,1393,,,,"to pull up, as weeds",False,False
+227-82fb9a0faa1c05159e9524567c888e26-1,,227,82fb9a0faa1c05159e9524567c888e26,fowak,fowak,,,fey1986,1325,,,,"to bubble, gurgle, motion of water",False,False
+227-96e89a298e0a9f469b9ae458d6afae9f-1,,227,96e89a298e0a9f469b9ae458d6afae9f,foŋoh,foŋoh,,,fey1986,12775,,,,head,False,False
+227-c30bfad1934b923161f71b91a6b10735-1,,227,c30bfad1934b923161f71b91a6b10735,fəkot,fəkot,,,fey1986,868,,,,"bend one's body, as to hump over double (in praying, etc.)",False,False
+227-53d613e2492b217e14de69b8a6b6a810-1,,227,53d613e2492b217e14de69b8a6b6a810,hakap,hakap,,,fey1986,,,,,"touch lightly, intending to find out the identity of an object",False,False
+227-5ee3658df22ddfd7b4c85e78ba879208-1,,227,5ee3658df22ddfd7b4c85e78ba879208,hcek,hcek,,,fey1986,,,,,"post, pillar",False,False
+227-c42856c929dbaf12ae46c22833dfb24d-1,,227,c42856c929dbaf12ae46c22833dfb24d,hcek,hcek,,,fey1986,12244,,,,"post, wooden pillar",False,False
+227-c103550f2004ba6496657a7bb8d9ed74-1,,227,c103550f2004ba6496657a7bb8d9ed74,hcep,hcep,,,fey1986,,,,,soak up,False,False
+227-9bc7c63a0abe98d227fbd17712f2d32e-1,,227,9bc7c63a0abe98d227fbd17712f2d32e,hicep,hicep,,,fey1986,,,,,slurp water,False,False
+227-f140f22e66f22fbba840a5a0a194b02a-1,,227,f140f22e66f22fbba840a5a0a194b02a,hicep,hicep,,,fey1986,2705,,,,to slurp water,False,False
+227-dc140d5e7ea8d3632755be2bbae671fc-1,,227,dc140d5e7ea8d3632755be2bbae671fc,hmay,hmay,,,fey1986,5152,,,,cooked rice,False,False
+227-67b4bc4e51a230fcad98d0cf2044ac52-1,,227,67b4bc4e51a230fcad98d0cf2044ac52,hokaʔ,hokaʔ,,,fey1986,2730,,,,"loosen something that was tight, as a belt",False,False
+227-126252d266813e0661c76e3ba11f2a59-1,,227,126252d266813e0661c76e3ba11f2a59,"honi, soni",honi,,,fey1986,5415,,,,"noise, sound",False,False
+227-126252d266813e0661c76e3ba11f2a59-2,,227,126252d266813e0661c76e3ba11f2a59,"honi, soni",soni,,,fey1986,5415,,,,"noise, sound",False,False
+227-617adbea3f68b3ad6131d50fcc96b34e-1,,227,617adbea3f68b3ad6131d50fcc96b34e,i,i,,,fey1986,3030,,,,grammatical particle indicating place,False,False
+227-c3d7e7f2f3723246cd6f0ebf23828f7c-1,,227,c3d7e7f2f3723246cd6f0ebf23828f7c,i,i,,,fey1986,,,,,particle indicating time past,False,False
+227-bed91767483f59340a75df3edbfb6f2d-1,,227,bed91767483f59340a75df3edbfb6f2d,ikor,ikor,,,fey1986,2839,,,,"after, behind",False,False
+227-6ee6a213cb02554a63b1867143572e70-1,,227,6ee6a213cb02554a63b1867143572e70,ina,ina,,,fey1986,2887,,,,mother,False,False
+227-eac9e8dd8575f4c7831f1f6a72607126-1,,227,eac9e8dd8575f4c7831f1f6a72607126,ina-cila,ina-cila,,,fey1986,6709,,,,yesterday,False,False
+227-8829d521d50feddf595461e8c49a2fa3-1,,227,8829d521d50feddf595461e8c49a2fa3,ini,ini,,,fey1986,3679,,,,"here, near at hand",False,False
+227-d2d3c654dc9745baf2827054318ef601-1,,227,d2d3c654dc9745baf2827054318ef601,irus,irus,,,fey1986,4532,,,,wooden spoon,False,False
+227-0e76494ede328eec490dbb2eb0cefed3-1,,227,0e76494ede328eec490dbb2eb0cefed3,isiʔ,isiʔ,,,fey1986,2980,,,,"urine, urinate",False,False
+227-f349f07c695b5f5ff3634cd76c0079af-1,,227,f349f07c695b5f5ff3634cd76c0079af,iso,iso,,,fey1986,2999,,,,2sg.,False,False
+227-41b400e8245cdc3ac003487b7780f5af-1,,227,41b400e8245cdc3ac003487b7780f5af,k<om>aen,k<om>aen,,,fey1986,8027,,,,to eat,False,False
+227-e2ecba38634f0440f09abf17b32c18b8-1,,227,e2ecba38634f0440f09abf17b32c18b8,ka-,ka-,,,fey1986,9730,,,,active verbal particle: _ka-tayal_ ‘work as an activity not necessarily in process’ (cp. _ma-tayal_ ‘refers to the activity of working’),False,False
+227-7626ac28cf1392d0505854a6aceab79c-1,,227,7626ac28cf1392d0505854a6aceab79c,ka-,ka-,,,fey1986[370],9727,,,,connective in negative word combinations where _ma-_ would be used in a positive statement ([Fey 1986:370](Source#cldf:fey1986)): _caay ka-fanaɁ kako_ ‘I don’t know’ (cp. _ma-fanaɁ kako_ ‘I know’),False,False
+227-bebfa5cfa26c53f11a977bc36279a5ad-1,,227,bebfa5cfa26c53f11a977bc36279a5ad,ka- -an,ka- -an,,,fey1986,9737,,,,formative for nouns of location; _ka-tayal-an_ ‘place of business’ (cp. _tayal_ ‘work’),False,False
+227-cad81053c69aa844905c0589d57c261b-1,,227,cad81053c69aa844905c0589d57c261b,ka-fanaʔ,ka-fanaʔ,,,fey1986,6441,,,,be known,False,False
+227-6a9f8abf1b193a2aaa7064eb4c03b2f3-1,,227,6a9f8abf1b193a2aaa7064eb4c03b2f3,ka-k<om>aen-an,ka-k<om>aen-an,,,fey1986,8023,,,,"table, dining area",False,False
+227-847542611592ef26525af968862c6f77-1,,227,847542611592ef26525af968862c6f77,ka-kaen-en,ka-kaen-en,,,fey1986,8024,,,,"food, things to eat",False,False
+227-4e0699daec350e6e14de087223b5d7b8-1,,227,4e0699daec350e6e14de087223b5d7b8,ka-kawit,ka-kawit,,,fey1986,7243,,,,a small sickle,False,False
+227-8438543a17996c46059719b194a2cf29-1,,227,8438543a17996c46059719b194a2cf29,ka-lafi-an,ka-lafi-an,,,fey1986,7376,,,,dinner time,False,False
+227-c1c7676b3cf89456a71e4c4f365fdcbc-1,,227,c1c7676b3cf89456a71e4c4f365fdcbc,ka-panay-an,ka-panay-an,,,fey1986,7676,,,,the time of harvest,False,False
+227-ab9bbd8cbbe825cf1b7f75c59b10edf1-1,,227,ab9bbd8cbbe825cf1b7f75c59b10edf1,ka-piliʔ-an,ka-piliʔ-an,,,fey1986,8123,,,,one who is chosen,False,False
+227-59f1ea9094b00b19fd72f0c495b03c98-1,,227,59f1ea9094b00b19fd72f0c495b03c98,ka-wili,ka-wili,,,fey1986,5999,,,,left (as opposed to right); out of step; awkward,False,False
+227-c2601a35142c229436f4f4a82f3e01e4-1,,227,c2601a35142c229436f4f4a82f3e01e4,ka-ʔorip-an,ka-ʔorip-an,,,fey1986,4639,,,,source of livelihood,False,False
+227-c213c5653c3393f91747471d3d9698f2-1,,227,c213c5653c3393f91747471d3d9698f2,kaen,kaen,,,fey1986,8008,,,,pertaining to food,False,False
+227-1788b891993ad8785cea4073650ddbda-1,,227,1788b891993ad8785cea4073650ddbda,kafit,kafit,,,fey1986,7239,,,,"attached to, stuck to; to hang",False,False
+227-013bf02b1c9d0776ca12c41326aeda77-1,,227,013bf02b1c9d0776ca12c41326aeda77,kafoŋ,kafoŋ,,,fey1986,,True,,,"hat, anything worn on the head",False,False
+227-d7a0cb6b65a081f950c36afc70a2dd61-1,,227,d7a0cb6b65a081f950c36afc70a2dd61,kahot,kahot,,,fey1986,12794,,,,to take in one’s hand (as rice when eating); a handful,False,False
+227-f3b7bd287e67074b144eb17fa4746930-1,,227,f3b7bd287e67074b144eb17fa4746930,kahot,kahot,,,fey1986,,,,,to take in one’s hands; a handful,False,False
+227-1bce992fdeb48140dd9ba8fc6102725f-1,,227,1bce992fdeb48140dd9ba8fc6102725f,kaka,kaka,,,fey1986,9742,,,,older sibling (brother or sister); one more advanced than Ego; in a superior position,False,False
+227-0110a762e6f9f5fdfc08afbd23202a0a-1,,227,0110a762e6f9f5fdfc08afbd23202a0a,kako,kako,,,fey1986,92,,,,"1sg., I",False,False
+227-a0e6fb1330e9cfecfd1c7a4d00030ed5-1,,227,a0e6fb1330e9cfecfd1c7a4d00030ed5,kalaw,kalaw,,,fey1986,12777,,,,eyebrows,False,False
+227-bd589331b99367c8db92ab7ffaecc30b-1,,227,bd589331b99367c8db92ab7ffaecc30b,kalaŋ,kalaŋ,,,fey1986,3069,,,,crab,False,False
+227-98e0c5a8a179c213b855029e17dea0af-1,,227,98e0c5a8a179c213b855029e17dea0af,kaleŋ,kaleŋ,,,fey1986,,,,,a deep voice,False,False
+227-0ce1a46d6fd845ce2172d040908401f8-1,,227,0ce1a46d6fd845ce2172d040908401f8,kali,kali,,,fey1986,3084,,,,channels for water in the fields; ditch,False,False
+227-27f2eaff9f9f27daaaf567d01aaf71a5-1,,227,27f2eaff9f9f27daaaf567d01aaf71a5,kali-tosa-en,kali-tosa-en,,,fey1986,7874,,,,be divided into two,False,False
+227-6e4400a8a1d639f369e694c50897e7ec-1,,227,6e4400a8a1d639f369e694c50897e7ec,kaloŋkoŋ,kaloŋkoŋ,,,fey1986,10101,,,,the echo of thunder,False,False
+227-fd2bbca6bb4dbfcfcd5beae96e2150be-1,,227,fd2bbca6bb4dbfcfcd5beae96e2150be,kamay ~ kayam,kamay ~ kayam,,,fey1986,3090,,,,"hands, including the arm",False,False
+227-cc7fb536f008358c0c75dc33b56c07f7-1,,227,cc7fb536f008358c0c75dc33b56c07f7,kamaya,kamaya,,,fey1986,3089,,,,"a bush, the Taiwan Ebony Velvet Apple: Diospyros discolor",False,False
+227-d299990b6539fdcfaf8a1e0776434cb3-1,,227,d299990b6539fdcfaf8a1e0776434cb3,kami,kami,,,fey1986,9705,,,,"1pl. excl. nominative, we",False,False
+227-b81ace7f89124abe41bb320d7ce63a81-1,,227,b81ace7f89124abe41bb320d7ce63a81,kamo,kamo,,,fey1986,9709,,,,"2pl. nominative, you all",False,False
+227-6db18cd654a2ad3f5526e46e2ad33e67-1,,227,6db18cd654a2ad3f5526e46e2ad33e67,kamoraw,kamoraw,,,fey1986,,,,,pomelo (in some areas),False,False
+227-d282809886f2a03a39df959b78a4b785-1,,227,d282809886f2a03a39df959b78a4b785,kamoraw,kamoraw,,,fey1986,,,,,pomelo tree (in some areas),False,False
+227-de4df2041050792b8bc2cb8de04746ab-1,,227,de4df2041050792b8bc2cb8de04746ab,kanoos,kanoos,,,fey1986,7274,,,,"fingernail, toenail, claw",False,False
+227-7f830cd731b62521f8d33b75203a2f30-1,,227,7f830cd731b62521f8d33b75203a2f30,kanuʔus,kanuʔus,,,fey1986,7274,,,,"fingernail, claw",False,False
+227-75e630615fc937ee110c8850ca032c02-1,,227,75e630615fc937ee110c8850ca032c02,kapkap,kapkap,,,fey1986,3111,,,,"reach out and feel with the hands for something you cannot see, grope",False,False
+227-2d4bd6e898348e353c66b18d3f1dfb9d-1,,227,2d4bd6e898348e353c66b18d3f1dfb9d,karkar,karkar,,,fey1986,3120,,,,dig in the soil,False,False
+227-a0f299a07b4adeafe12a5bd952c9e4d6-1,,227,a0f299a07b4adeafe12a5bd952c9e4d6,karot,karot,,,fey1986,3124,,,,rake the muddy fields with a buffalo; rake rubbish,False,False
+227-63c596dc2aa0f5d86c08296c24bd4716-1,,227,63c596dc2aa0f5d86c08296c24bd4716,kasoy,kasoy,,,fey1986,7794,,,,firewood,False,False
+227-06a47394f64ba2bbb25d10867fff08ba-1,,227,06a47394f64ba2bbb25d10867fff08ba,kasuy,kasuy,,,fey1986,7794,,,,tree; firewood,False,False
+227-f43d29855479e80b8ebc891106b216ed-1,,227,f43d29855479e80b8ebc891106b216ed,katawa,katawa,,,fey1986,10249,,,,"castor oil plant, castor bean",False,False
+227-9267f5ae9acdd1492e2e214958a16c7a-1,,227,9267f5ae9acdd1492e2e214958a16c7a,kati,kati,,,fey1986,7731,,,,exhortation to call a person or animal,False,False
+227-03724badcdcfeff39f2eef6b93a63a87-1,,227,03724badcdcfeff39f2eef6b93a63a87,kawanan,kawanan,,,fey1986,9475,,,,right side,False,False
+227-7f577fc8b877a2b74e7d7cad631f8ccc-1,,227,7f577fc8b877a2b74e7d7cad631f8ccc,kawas,kawas,,,ferrell1969,6573,,,,"heaven ([Ferrell 1969](Source#cldf:ferrell1969)); Kawas-God; gods; spirits, supernatural beings, ghosts’",False,False
+227-f742ebfc397703c875a6362ade2e651e-1,,227,f742ebfc397703c875a6362ade2e651e,kawit,kawit,,,fey1986,7243,,,,"to knit, crochet; to make nets",False,False
+227-89da0d6a92b6b75363483e63b8b35df2-1,,227,89da0d6a92b6b75363483e63b8b35df2,kawkaw,kawkaw,,,fey1986,,True,,,"long-bladed knife with curved handle, sickle",False,False
+227-97997986dfc905c6fee9d5c9628ac525-1,,227,97997986dfc905c6fee9d5c9628ac525,kawkaw,kawkaw,,,fey1986,7119,,,,sickle,False,False
+227-a34b7ce7cc4127de16c40173a6199a9e-1,,227,a34b7ce7cc4127de16c40173a6199a9e,kawkaw,kawkaw,,,fey1986,7119,,,,"sickle, long-blade knife with curved handle",False,False
+227-98ac6b4b086b5a2f47677b15e786d9ba-1,,227,98ac6b4b086b5a2f47677b15e786d9ba,kayakay,kayakay,,,fey1986,,True,,,bridge,False,False
+227-df7de89b832f591672cbd2661e7b0df2-1,,227,df7de89b832f591672cbd2661e7b0df2,kaŋkaŋ,kaŋkaŋ,,,fey1986,,True,,,a plow,False,False
+227-40939e094c3882eca4fb921b48d4649a-1,,227,40939e094c3882eca4fb921b48d4649a,kelkel,kelkel,,,fey1986,3186,,,,heart response causing a person to shake,False,False
+227-b196b412fd2f0c370032c3790f93c33a-1,,227,b196b412fd2f0c370032c3790f93c33a,kemkem,kemkem,,,fey1986,10079,,,,to chew something hard,False,False
+227-9665d23328c2dcacdf1e730339c26232-1,,227,9665d23328c2dcacdf1e730339c26232,kepit,kepit,,,fey1986,9180,,,,to close eyes,False,False
+227-888d93c584dd7a2141b4b5bc348ec969-1,,227,888d93c584dd7a2141b4b5bc348ec969,keɫatsay,keɫatsay,,,fey1986,3101,,,,gray mullet,False,False
+227-b5b211826287f83c3ec80f696a537ab6-1,,227,b5b211826287f83c3ec80f696a537ab6,kiaw-kiaw,kiaw-kiaw,,,fey1986,3214,,,,"pullet, young chicken",False,False
+227-a8d35e5933a3239ba1ab45a488edc936-1,,227,a8d35e5933a3239ba1ab45a488edc936,kickic,kickic,,,fey1986,9836,,,,to cut flesh off the bones,False,False
+227-71e6b0c7e7050c247480ffcfb91fb365-1,,227,71e6b0c7e7050c247480ffcfb91fb365,kilim,kilim,,,fey1986,6575,,,,"look for, search for",False,False
+227-2f30d2abd0c4968b7427deff5d371fc9-1,,227,2f30d2abd0c4968b7427deff5d371fc9,kilim-en,kilim-en,,,fey1986,6578,,,,look for (it),False,False
+227-1bfc7d2ef0235dea8e932721de133e35-1,,227,1bfc7d2ef0235dea8e932721de133e35,kiri-kiriʔ,kiri-kiriʔ,,,fey1986,3217,,,,to tickle a person,False,False
+227-6621cde168ec6bba299831f48f3a9208-1,,227,6621cde168ec6bba299831f48f3a9208,kiskis,kiskis,,,fey1986,3240,,,,"scrape off a surface, strip",False,False
+227-2ca1bbf326ad1b93f69a2bcea8fe2216-1,,227,2ca1bbf326ad1b93f69a2bcea8fe2216,kita,kita,,,fey1986,11768,,,,we (plural incl.),False,False
+227-8891c81db8392d8e401378ef5517ddb1-1,,227,8891c81db8392d8e401378ef5517ddb1,kiŋkiŋ,kiŋkiŋ,,,fey1986,3248,,,,bells,False,False
+227-d625601afd2f46374e95b644e528293d-1,,227,d625601afd2f46374e95b644e528293d,klet,klet,,,fey1986,7120,,,,use a sickle to cut off twine,False,False
+227-9926f32d8bee0d95bce559893938fd9a-1,,227,9926f32d8bee0d95bce559893938fd9a,kliw,kliw,,,fey1986,6574,,,,thread; the plant from which string or thread is made: China Grass-Ramie (Boehmeria frustescens),False,False
+227-f20c760d537320aa7c075803fa673d3b-1,,227,f20c760d537320aa7c075803fa673d3b,kloŋ,kloŋ,,,fey1986,3190,,,,"resounding noise, as to hear a door being closed",False,False
+227-ed0358e63d0aebd1fd165fbb7443dc0b-1,,227,ed0358e63d0aebd1fd165fbb7443dc0b,kodic,kodic,,,fey1986,3260,,,,mange; skin disease,False,False
+227-ce50a09343724eb82df11390e2c1de18-1,,227,ce50a09343724eb82df11390e2c1de18,kofit,kofit,,,fey1986,,,,,button,False,False
+227-5c5965e5d4e071df2b4582d210bacb82-1,,227,5c5965e5d4e071df2b4582d210bacb82,kohpic,kohpic,,,fey1986,,,,,thin (opp. thick),False,False
+227-60a8db49e75d75eb847c58ce3225679b-1,,227,60a8db49e75d75eb847c58ce3225679b,kolit,kolit,,,fey1986,9145,,,,"thin, underweight",False,False
+227-511fe32a89fe37c49c757a7bd0c87947-1,,227,511fe32a89fe37c49c757a7bd0c87947,komes,komes,,,fey1986,9845,,,,pubic hair found in the groin area,False,False
+227-504d6cb6cea02a9052447eaf6e089440-1,,227,504d6cb6cea02a9052447eaf6e089440,kopit,kopit,,,fey1986,3280,,,,eyes closed; to close eyes,False,False
+227-c56ca00aa54f8bc99c3aa1417559c5fb-1,,227,c56ca00aa54f8bc99c3aa1417559c5fb,korawit,korawit,,,fey1986,,,,,grasp or pull in with a hook,False,False
+227-252f71ed33cc2f3e26b304ddf00d08df-1,,227,252f71ed33cc2f3e26b304ddf00d08df,koreŋ,koreŋ,,,fey1986,9249,,,,"large earthen vessel for salted meat, water, or wine",False,False
+227-d033a2c16a357805109cadcb19d3812f-1,,227,d033a2c16a357805109cadcb19d3812f,korkor,korkor,,,fey1986,10020,,,,to dig in the soil,False,False
+227-5397675965f8cc16faedaebb5d13c7a3-1,,227,5397675965f8cc16faedaebb5d13c7a3,koskos,koskos,,,fey1986,3301,,,,to scratch one's body,False,False
+227-63b98b5b5faeecce3ed183ac7f5be58c-1,,227,63b98b5b5faeecce3ed183ac7f5be58c,kotkot,kotkot,,,fey1986,9850,,,,to use metal to scrape,False,False
+227-75ea940900d931eea22b0db78841903d-1,,227,75ea940900d931eea22b0db78841903d,koto,koto,,,fey1986,7640,,,,"louse, lice",False,False
+227-b09315ea09c6d3b5680094257f1f70e4-1,,227,b09315ea09c6d3b5680094257f1f70e4,kowaw,kowaw,,,fey1986,3258,,,,eagle,False,False
+227-49a88c1ac58defbaf34f6d0ed3273bf3-1,,227,49a88c1ac58defbaf34f6d0ed3273bf3,koŋkoŋ,koŋkoŋ,,,fey1986,9184,,,,to knock at the door; to knock on a drum (slit-gong or hollow log),False,False
+227-c36941787e8889df61301f7a2910806c-1,,227,c36941787e8889df61301f7a2910806c,ktil,ktil,,,fey1986,3196,,,,pinch with fingernails,False,False
+227-3db586d92ed0e9e9b131880961d00d00-1,,227,3db586d92ed0e9e9b131880961d00d00,ktil,ktil,,,fey1986,9004,,,,to pinch with fingernails,False,False
+227-6c1b8d7024df9f33e44ba525493d6b4b-1,,227,6c1b8d7024df9f33e44ba525493d6b4b,kton,kton,,,fey1986,6639,,,,"cut something long, with literal and figurative meanings (includes promises and agreements)",False,False
+227-ea3596139530b2abe7089082ab57ecbd-1,,227,ea3596139530b2abe7089082ab57ecbd,kuan,kuan,,,fey1986,3257,,,,hamlet,False,False
+227-e76296c336f33318939cf978845b8d2e-1,,227,e76296c336f33318939cf978845b8d2e,kuren,kuren,,,chen1988[111],6510,,,,pottery (Vakon dial.) ([Chen 1988:111](Source#cldf:chen1988)),False,False
+227-5328355b4eac3ab27eefed0d5abe0b70-1,,227,5328355b4eac3ab27eefed0d5abe0b70,l<um>akat,l<um>akat,,,fey1986,11755,,,,to walk,False,False
+227-198c3f029faacc296c7f70a686a67a95-1,,227,198c3f029faacc296c7f70a686a67a95,la-lima-y,la-lima-y,,,fey1986,7390,,,,five (people),False,False
+227-3a4e8eaf9e633b0cfbcfb7af334ceec8-1,,227,3a4e8eaf9e633b0cfbcfb7af334ceec8,lafel,lafel,,,fey1986,11771,,,,"to let run loose, roam (as sheep that are not penned up)",False,False
+227-7f6316c7fd7d031eb6e96a9dee1b5c6e-1,,227,7f6316c7fd7d031eb6e96a9dee1b5c6e,lafi,lafi,,,fey1986,4806,,,,dinner; the evening meal,False,False
+227-ab739d55f2fd08750a1165653be7ffd7-1,,227,ab739d55f2fd08750a1165653be7ffd7,lafii,lafii,,,fey1986,4806,,,,the middle of the night; midnight,False,False
+227-20b9d8170fd5cc64ffb421d03259f8ef-1,,227,20b9d8170fd5cc64ffb421d03259f8ef,lahod,lahod,,,fey1986,8156,,,,"steam, vapor",False,False
+227-c4fea9b62258abdb19120dc7bbd2bd51-1,,227,c4fea9b62258abdb19120dc7bbd2bd51,lalan,lalan,,,fey1986,7589,,,,"path, road, street, highway; direction figuratively; means to do something",False,False
+227-3b3a7d8095da18c16bea8883cb7ca4fa-1,,227,3b3a7d8095da18c16bea8883cb7ca4fa,lalaŋ,lalaŋ,,,fey1986,3360,,,,"to forbid, refuse permission",False,False
+227-11bda4bb435aa005f556de1a00250515-1,,227,11bda4bb435aa005f556de1a00250515,lalaʔ,lalaʔ,,,fey1986,7205,,,,"to menstruate, have monthly period",False,False
+227-ce0798eb7d05503294e53bcbd4b9a3ee-1,,227,ce0798eb7d05503294e53bcbd4b9a3ee,laliw,laliw,,,fey1986,3361,,,,"leave behind; desert, escape",False,False
+227-01540f319ff0cf88928c83de23127fbb-2,,227,01540f319ff0cf88928c83de23127fbb,laliʔ,laliʔ,,,fey1986,8900,,,,clay,False,False
+227-47184f140a0721d0f6b0511d9f691290-1,,227,47184f140a0721d0f6b0511d9f691290,lamec,lamec,,,fey1986,4819,,,,to mix with the hands,False,False
+227-ea4169bf81d6ea9bed48491c2cb8b3ed-1,,227,ea4169bf81d6ea9bed48491c2cb8b3ed,laviʔi,laviʔi,,,fey1986,4806,,,,"evening, night",False,False
+227-cf304196fd1d86292bc4f9ddf518a7d3-1,,227,cf304196fd1d86292bc4f9ddf518a7d3,lawat,lawat,,,fey1986,,,,,"to step, to take a step; a single step",False,False
+227-4822749d39509cb92a8d27209bd8c015-1,,227,4822749d39509cb92a8d27209bd8c015,lcik,lcik,,,fey1986,3404,,,,small broken pieces that have flown and landed someplace,False,False
+227-acf5836cc77caca333be344aeabf314c-1,,227,acf5836cc77caca333be344aeabf314c,lidoŋ,lidoŋ,,,fey1986,9153,,,,"shelter; shadow, shade",False,False
+227-040c0b0298db2cb02005550f635f0b7f-1,,227,040c0b0298db2cb02005550f635f0b7f,lifawa,lifawa,,,fey1986,6688,,,,"swell, be swollen; tumor",False,False
+227-f8d99864e2211376cc485012e1421b69-1,,227,f8d99864e2211376cc485012e1421b69,likat,likat,,,fey1986,7276,,,,light from a source,False,False
+227-e2dee36945e1dbd149392438ad915917-1,,227,e2dee36945e1dbd149392438ad915917,likat,likat,,,fey1986,7276,,,,"light, ray; lamp",False,False
+227-27a3cb53318b47c03e85e60d25eb5313-1,,227,27a3cb53318b47c03e85e60d25eb5313,likat nu tsiɬal,likat nu tsiɬal,,,fey1986,7276,,,,ray of sunlight,False,False
+227-f5ba4f4ff8ffe313a80de25a0ee72515-1,,227,f5ba4f4ff8ffe313a80de25a0ee72515,likes,likes,,,fey1986,6584,,,,"mosquito, fly",False,False
+227-30056e1cab7a61d256fc8edd970d14f5-1,,227,30056e1cab7a61d256fc8edd970d14f5,lima,lima,,,fey1986,7384,,,,five,False,False
+227-45fe7e5529d283851d93b74536e095a0-1,,227,45fe7e5529d283851d93b74536e095a0,liʔel,liʔel,,,fey1986,7356,,,,neck,False,False
+227-93dd2f64d7ece069b7f589705b7b8cd0-1,,227,93dd2f64d7ece069b7f589705b7b8cd0,lolod,lolod,,,fey1986,7543,,,,"to roll up, as to roll up a mat or paper",False,False
+227-5db6d76417450bb6c5d9277a1d0010c2-1,,227,5db6d76417450bb6c5d9277a1d0010c2,lomaʔ,lomaʔ,,,fey1986,7303,,,,"building, a house, a home",False,False
+227-510785f3377e0ba2410bec392b502555-1,,227,510785f3377e0ba2410bec392b502555,losaʔ,losaʔ,,,fey1986,7667,,,,tears,False,False
+227-7bee3e9b8f4e90786a99bfe81aa1898b-1,,227,7bee3e9b8f4e90786a99bfe81aa1898b,lotay,lotay,,,fey1986,11589,,,,"to be exhausted, either physically or emotionally",False,False
+227-3ef57996e1599e8f2f6411305c8c5af1-1,,227,3ef57996e1599e8f2f6411305c8c5af1,lotoŋ,lotoŋ,,,fey1986,6845,,,,Formosan rock monkey,False,False
+227-6fcac6db4a9e476de78df55843c9581d-2,,227,6fcac6db4a9e476de78df55843c9581d,ma-ala,ma-ala,,,fey1986,7786,,,,be taken,False,False
+227-9f2c4bdc293cc64eb58033a0efa8dc59-1,,227,9f2c4bdc293cc64eb58033a0efa8dc59,ma-caʔit,ma-caʔit,,,fey1986,9197,,,,to be hung up,False,False
+227-d669c645b8c38ee6cc53bd401681ae77-1,,227,d669c645b8c38ee6cc53bd401681ae77,ma-cidal,ma-cidal,,,fey1986,5287,,,,"shining, of the sun",False,False
+227-8532cd9991b4f048e6bc8ebe094a9e7a-1,,227,8532cd9991b4f048e6bc8ebe094a9e7a,ma-dokaʔ,ma-dokaʔ,,,fey1986,3708,,,,"wounded, hurt",False,False
+227-3b0ecaa7e8513b6def213c5fa831f050-1,,227,3b0ecaa7e8513b6def213c5fa831f050,ma-fasaw,ma-fasaw,,,fey1986,7068,,,,"cold, as rice that has been left to sit too long; cooled off, of anger; grown cool, as one’s feelings toward someone",False,False
+227-682073c69880747769100a0cd61278d1-1,,227,682073c69880747769100a0cd61278d1,ma-faŋaw,ma-faŋaw,,,fey1986,760,,,,rice which doesn't mature,False,False
+227-89e433c0ffa084e2d3689d9fc4c27c10-1,,227,89e433c0ffa084e2d3689d9fc4c27c10,ma-folaw,ma-folaw,,,fey1986,1741,,,,to leave the village,False,False
+227-cfd582b1ae85e2312204e4caaf7e6015-1,,227,cfd582b1ae85e2312204e4caaf7e6015,ma-kaen,ma-kaen,,,fey1986,8010,,,,to have eaten,False,False
+227-6cfe61694ee1bb13ae719d47c2f80b7a-1,,227,6cfe61694ee1bb13ae719d47c2f80b7a,ma-kilim,ma-kilim,,,fey1986,6576,,,,found,False,False
+227-9bedf504ac2580d7b1ab66f1d916d92b-1,,227,9bedf504ac2580d7b1ab66f1d916d92b,ma-koŋkoŋ,ma-koŋkoŋ,,,fey1986,9184,,,,to be hollow inside,False,False
+227-5298d07e652b6bb71e396c14878658fb-1,,227,5298d07e652b6bb71e396c14878658fb,ma-lafi,ma-lafi,,,fey1986,4806,,,,to eat dinner (as in _ma-lafi kita_ ‘Let’s eat dinner!’),False,False
+227-29e537f5784ad6d5cc7363c29f58703d-1,,227,29e537f5784ad6d5cc7363c29f58703d,ma-likat,ma-likat,,,fey1986,7276,,,,"to be burning, glowing",False,False
+227-ed1f2637fec292fca0d6efc486ebefde-1,,227,ed1f2637fec292fca0d6efc486ebefde,ma-nanam,ma-nanam,,,fey1986,3642,,,,tamed,False,False
+227-45793d862ee49ff7759cf6c5e35ab7cb-1,,227,45793d862ee49ff7759cf6c5e35ab7cb,ma-orad,ma-orad,,,fey1986,4783,,,,rainy,False,False
+227-dd4c2b03ed8933ede9627d3bdeeaf7bb-1,,227,dd4c2b03ed8933ede9627d3bdeeaf7bb,ma-pikpik,ma-pikpik,,,fey1986,3969,,,,flap the wings,False,False
+227-34475bd7933c7eae6cd46f8a0d0b9c4c-1,,227,34475bd7933c7eae6cd46f8a0d0b9c4c,ma-piliʔ,ma-piliʔ,,,fey1986,8116,,,,be chosen,False,False
+227-1ded9b1f6d1e4dc46ea30093118a33a8-1,,227,1ded9b1f6d1e4dc46ea30093118a33a8,ma-poton,ma-poton,,,fey1986,8266,,,,"bobbed, as a cat’s tail; amputated, as a person’s arm",False,False
+227-f27a1ed579e9aad99412a9c9948b992c-1,,227,f27a1ed579e9aad99412a9c9948b992c,ma-psiʔ,ma-psiʔ,,,fey1986,6626,,,,"squeeze out juice, as from a pepper",False,False
+227-a82fd95db10ff25dfad39f07372ebe37-1,,227,a82fd95db10ff25dfad39f07372ebe37,ma-simdim,ma-simdim,,,fey1986,7569,,,,dark,False,False
+227-baacb61489570a3923c7a38206848d2d-1,,227,baacb61489570a3923c7a38206848d2d,ma-talaw,ma-talaw,,,fey1986,7421,,,,afraid,False,False
+227-76e5ca44222a53da67e0d5f44000d7f6-1,,227,76e5ca44222a53da67e0d5f44000d7f6,ma-tawa,ma-tawa,,,fey1986,2023 2028,,,,to laugh,False,False
+227-919652480ca89d8f5f58ece5ef0e74e8-1,,227,919652480ca89d8f5f58ece5ef0e74e8,ma-toʔas,ma-toʔas,,,fey1986,11752,,,,"old, of people",False,False
+227-1339103d98b821fde9c592d8cad3d51f-1,,227,1339103d98b821fde9c592d8cad3d51f,ma-ʔinap,ma-ʔinap,,,fey1986,4535,,,,jealous,False,False
+227-46f2ffabb4e4e94ca7b6f5e3a92c369d-1,,227,46f2ffabb4e4e94ca7b6f5e3a92c369d,maca-coli,maca-coli,,,fey1986,9560,,,,disagree with each other (two parties),False,False
+227-b9193d002bdd626abab7ef6a0a1028e7-1,,227,b9193d002bdd626abab7ef6a0a1028e7,mal-oina,mal-oina,,,fey1986,2898,,,,family with the mother (&lt; _wina_ 'mother'),False,False
+227-5abcff9041312b560486340b0717010f-1,,227,5abcff9041312b560486340b0717010f,mali-kaka,mali-kaka,,,fey1986,9742,,,,brothers and sisters belonging to each other,False,False
+227-8422bd7fc61c2776c8002098427ac1b9-1,,227,8422bd7fc61c2776c8002098427ac1b9,mamoʔmoʔ,mamoʔmoʔ,,,fey1986,,,,,a mole (rodent),False,False
+227-104d7022d4c7dbd1888b7b7bae41e45e-1,,227,104d7022d4c7dbd1888b7b7bae41e45e,mapa-pdek,mapa-pdek,,,fey1986,3920,,,,to blink,False,False
+227-f19bd0844e53369373385609e28dbf84-1,,227,f19bd0844e53369373385609e28dbf84,mata,mata,,,fey1986,8601,,,,eye,False,False
+227-fc0ed1b5efa6f3ab219eb03fc32d9985-1,,227,fc0ed1b5efa6f3ab219eb03fc32d9985,mecmec,mecmec,,,fey1986,3584,,,,to massage,False,False
+227-a655d43e2282a128599019c4adbb1382-1,,227,a655d43e2282a128599019c4adbb1382,metmet,metmet,,,fey1986,12729,,,,to hold in one’s hand; to grasp the hand of someone; handshake,False,False
+227-01ce2326a3460361fe5a18a6e6dbda79-1,,227,01ce2326a3460361fe5a18a6e6dbda79,mi-camol,mi-camol,,,fey1986,9758,,,,to mix,False,False
+227-0da02cae054c23e55fb13d3d69b1b76d-1,,227,0da02cae054c23e55fb13d3d69b1b76d,mi-caʔit,mi-caʔit,,,fey1986,9197,,,,to hang up,False,False
+227-3ce4b956ea7e07d3129e072a98d71a1f-1,,227,3ce4b956ea7e07d3129e072a98d71a1f,mi-coco,mi-coco,,,fey1986,7625,,,,to suck or nurse; give the breast to,False,False
+227-19f1f681f456f58884e17df984688ea4-1,,227,19f1f681f456f58884e17df984688ea4,mi-folaw,mi-folaw,,,fey1986,1737,,,,to force to leave the village,False,False
+227-c845f55038bdce0ca07648f80088cde4-1,,227,c845f55038bdce0ca07648f80088cde4,mi-kalat,mi-kalat,,,fey1986,7712,,,,"to bite; to be burned, as by the sun; to have an allergic reaction",False,False
+227-16bfbcd985e99c43de93546bcab60e6a-1,,227,16bfbcd985e99c43de93546bcab60e6a,mi-kasoy,mi-kasoy,,,fey1986,7794,,,,to hunt for firewood,False,False
+227-f57726448e9141f5e222e0b1a630e961-1,,227,f57726448e9141f5e222e0b1a630e961,mi-kaŋkaŋ,mi-kaŋkaŋ,,,fey1986,,True,,,to plow a field,False,False
+227-989dd0740007f144b21dd5d7d8ddabac-1,,227,989dd0740007f144b21dd5d7d8ddabac,mi-keskes,mi-keskes,,,fey1986,3192,,,,scratch,False,False
+227-23e60add245941f2e320297dcbaea636-1,,227,23e60add245941f2e320297dcbaea636,mi-kiŋkiŋ,mi-kiŋkiŋ,,,fey1986,3248,,,,to ring a bell or bells,False,False
+227-e961eeb55a7d16a978e7d138bed9ae92-1,,227,e961eeb55a7d16a978e7d138bed9ae92,mi-osa,mi-osa,,,fey1986,6655,,,,to approach a person,False,False
+227-fcb2500779693f65a493136d10f64737-1,,227,fcb2500779693f65a493136d10f64737,mi-pacek,mi-pacek,,,fey1986,8184,,,,"to nail, hammer a nail into",False,False
+227-c03ca69903e6fe03b5df4ec664cc6021-1,,227,c03ca69903e6fe03b5df4ec664cc6021,mi-palu,mi-palu,,,fey1986,7422,,,,to fight with fists,False,False
+227-c68311a9939bd5ac53ef6cc5dc429475-1,,227,c68311a9939bd5ac53ef6cc5dc429475,mi-patsuk,mi-patsuk,,,fey1986,11213,,,,to stab,False,False
+227-cfe15e78612865c9bd8a71167ea34468-1,,227,cfe15e78612865c9bd8a71167ea34468,mi-pikpik,mi-pikpik,,,fey1986,3969,,,,"to fly, of birds",False,False
+227-ce1a9ff37d2a6f24cd3cfceca7022af2-1,,227,ce1a9ff37d2a6f24cd3cfceca7022af2,mi-porod,mi-porod,,,fey1986,4019,,,,to wind string into a ball,False,False
+227-a0d4fb628434dd3b931c48d98f302fab-1,,227,a0d4fb628434dd3b931c48d98f302fab,mi-taqis,mi-taqis,,,fey1986,1997,,,,"to sew (, )",False,False
+227-4b81db7e0316256fe775cceb23dd91d6-1,,227,4b81db7e0316256fe775cceb23dd91d6,mi-tfos,mi-tfos,,,fey1986,7952,,,,to harvest sugarcane,False,False
+227-5fd3e195a4eb88c70ea85ce64e39e9c5-1,,227,5fd3e195a4eb88c70ea85ce64e39e9c5,mi-tivuk,mi-tivuk,,,fey1986,5600,,,,pound rice,False,False
+227-24cb9ef496c704f67e3646836cfd4494-1,,227,24cb9ef496c704f67e3646836cfd4494,mi-ɬaŋuy,mi-ɬaŋuy,,,fey1986,8380,,,,to swim,False,False
+227-40135bf3393d20eeedfce862def1e1e7-1,,227,40135bf3393d20eeedfce862def1e1e7,mili-mata,mili-mata,,,fey1986,8601,,,,to put out someone’s eye,False,False
+227-23592d8d860a726c1e9902143b62f819-1,,227,23592d8d860a726c1e9902143b62f819,mili-ŋaŋan,mili-ŋaŋan,,,fey1986,7493,,,,to take the name of someone else for oneself; to take land distributed for oneself,False,False
+227-ad3e293355264da5c7d2a673ab20e273-1,,227,ad3e293355264da5c7d2a673ab20e273,misa-lomaʔ,misa-lomaʔ,,,fey1986,7303,,,,to build a building or house,False,False
+227-651ee890e75422e89cd9e6da297d26e4-1,,227,651ee890e75422e89cd9e6da297d26e4,misa-ʔada,misa-ʔada,,,fey1986,7126,,,,do evil against; make a person out to be bad,False,False
+227-3fbac7d5339fea34dabe64545f7fbf2d-1,,227,3fbac7d5339fea34dabe64545f7fbf2d,misaka-lafi,misaka-lafi,,,fey1986,4806,,,,to prepare dinner,False,False
+227-03b0e87d81d370e14c37fc08ae1892e2-1,,227,03b0e87d81d370e14c37fc08ae1892e2,molamol,molamol,,,fey1986,3631,,,,suck something hard until it is dissolved and swallowed,False,False
+227-07c6a9f9eede56ee4d49006717817fac-1,,227,07c6a9f9eede56ee4d49006717817fac,molaʔ ~ muraʔ,molaʔ ~ muraʔ,,,fey1986,12796,,,,"immature, unlearned, uneducated, childish, without experience",False,False
+227-21818fcecdbe48ed0dc435743ba6eabc-1,,227,21818fcecdbe48ed0dc435743ba6eabc,molmol,molmol,,,fey1986,3631,,,,to chew without teeth; to fill the mouth and mix with saliva before swallowing,False,False
+227-d146e719830a384edd6cc11e8d35c909-1,,227,d146e719830a384edd6cc11e8d35c909,mu-nanaw,mu-nanaw,,,fey1986,6049,,,,"wash (hands, feet)",False,False
+227-e8e7d204060426623c1adf8c90a63210-1,,227,e8e7d204060426623c1adf8c90a63210,na,na,,,fey1986,8693,,,,genitive of plural personal nouns,False,False
+227-b085fb00295fe23b0252f5d367c9d400-1,,227,b085fb00295fe23b0252f5d367c9d400,namo,namo,,,fey1986,9711,,,,"your, by you (agent/possessor form)",False,False
+227-a265c5e75282249252e5572290e8e57e-1,,227,a265c5e75282249252e5572290e8e57e,nanam,nanam,,,fey1986,3641,,,,"to be familiar with, accustomed to",False,False
+227-9460370bb0ca1c98a779b1bcc6861c2c-1,,227,9460370bb0ca1c98a779b1bcc6861c2c,nanom,nanom,,,fey1986,7456,,,,water,False,False
+227-5e3e06f9d4fb17000ae2be29de663de1-1,,227,5e3e06f9d4fb17000ae2be29de663de1,neŋneŋ,neŋneŋ,,,fey1986,3664,,,,"to look, see",False,False
+227-f146cfb4ef2b40f1b9766e52c5bb6e99-1,,227,f146cfb4ef2b40f1b9766e52c5bb6e99,neŋneŋ-en,neŋneŋ-en,,,fey1986,3664,,,,look at someone or something,False,False
+227-6f9f3e3d48ea8f12d4282663492f938a-1,,227,6f9f3e3d48ea8f12d4282663492f938a,ni,ni,,,fey1986,8781,,,,genitive of singular personal names,False,False
+227-d5241a12bf6d96d1a673be2cf3b84d24-1,,227,d5241a12bf6d96d1a673be2cf3b84d24,noka,noka,,,fey1986,12666,,,,to make thread or twine,False,False
+227-b6216181dd16e0b2ded65332baae0bde-1,,227,b6216181dd16e0b2ded65332baae0bde,nu,nu,,,fey1986,8802,,,,genitive case marker for common nouns,False,False
+227-9e925e9341b490bfd3b4c4ca3b0c1ef2-1,,227,9e925e9341b490bfd3b4c4ca3b0c1ef2,o-na,o-na,,,fey1986,3655,,,,this,False,False
+227-290899f834a3feeea66cbc8d27dc2ed4-1,,227,290899f834a3feeea66cbc8d27dc2ed4,olat,olat,,,fey1986,5840,,,,tendons; blood vessels,False,False
+227-34c29813b04e1ca7c261e21fabf6f570-1,,227,34c29813b04e1ca7c261e21fabf6f570,omah,omah,,,fey1986,4687,,,,"field, farm",False,False
+227-09fc0bba918cfae0fa02c098fc12bc9a-1,,227,09fc0bba918cfae0fa02c098fc12bc9a,opir,opir,,,fey1986,12786,,,,a braid of hair or of rope,False,False
+227-f36acfa3674037fc4f43dab0f06c14b0-1,,227,f36acfa3674037fc4f43dab0f06c14b0,osa,osa,,,fey1986,6655,,,,approach,False,False
+227-e5f18c6746faca00f7d36f1955baa798-1,,227,e5f18c6746faca00f7d36f1955baa798,otaʔ,otaʔ,,,fey1986,5865,,,,vomit,False,False
+227-b5c1d764e87cde9cf016e1d235772fc5-1,,227,b5c1d764e87cde9cf016e1d235772fc5,otaʔ-en,otaʔ-en,,,fey1986,5873,,,,vomit (a command),False,False
+227-c056d35276d779b03c79fb1a91c5296d-1,,227,c056d35276d779b03c79fb1a91c5296d,pa-,pa-,,,fey1986,9461,,,,causative prefix,False,False
+227-573157dae376165ee5b8a6b225ebf386-1,,227,573157dae376165ee5b8a6b225ebf386,pa-cafay,pa-cafay,,,fey1986,9075,,,,"to be a companion, to go with",False,False
+227-84efa45ff0c413a6cfac85e31ef2a1c1-1,,227,84efa45ff0c413a6cfac85e31ef2a1c1,pa-camol,pa-camol,,,fey1986,9758,,,,to add something to,False,False
+227-60941d7fc384044b9f4bbf29adf99d5b-1,,227,60941d7fc384044b9f4bbf29adf99d5b,pa-cidal,pa-cidal,,,fey1986,5287,,,,to put out in the sun,False,False
+227-8d5be1595ed806d7b7c4ad813a17e8bf-1,,227,8d5be1595ed806d7b7c4ad813a17e8bf,pa-cmet,pa-cmet,,,fey1986,,,,,to nap,False,False
+227-4cf3f9f956a2a3ca7816e1af53fdd2cd-1,,227,4cf3f9f956a2a3ca7816e1af53fdd2cd,pa-coli,pa-coli,,,fey1986,9560,,,,"to oppose, rebel",False,False
+227-b13344c8e59a8db87a9b3e58b03b6cf6-1,,227,b13344c8e59a8db87a9b3e58b03b6cf6,pa-fa-fahi-en,pa-fa-fahi-en,,,fey1986,6939,,,,get someone a wife,False,False
+227-0b1408435048388c113accfa22a24e40-1,,227,0b1408435048388c113accfa22a24e40,pa-hcek,pa-hcek,,,fey1986,12244,,,,"put stakes of wood in the ground, as when staking claims",False,False
+227-4647618c877cfa2c501ceda67e11fd75-1,,227,4647618c877cfa2c501ceda67e11fd75,pa-kaen,pa-kaen,,,fey1986,8015,,,,"to feed, give food",False,False
+227-6430232221bbb22fe9f194e4d349b5ba-1,,227,6430232221bbb22fe9f194e4d349b5ba,pa-kafoŋ-en,pa-kafoŋ-en,,,fey1986,,True,,,to put a hat on someone,False,False
+227-efe7c34fcba05b0640c50b1e6f2648fa-1,,227,efe7c34fcba05b0640c50b1e6f2648fa,pa-lafi,pa-lafi,,,fey1986,4806,,,,to give dinner to (as in feeding a child),False,False
+227-2154ac9ce15643d49e6f8c32c2b66dbd-1,,227,2154ac9ce15643d49e6f8c32c2b66dbd,pa-osa,pa-osa,,,fey1986,6656,,,,"take food to someone, as to workers in a field",False,False
+227-6ed82b117edd3e1635aae87d59a92e75-1,,227,6ed82b117edd3e1635aae87d59a92e75,pa-pina,pa-pina,,,fey1986,8053,,,,how many? (of people),False,False
+227-c92c97625816825f7bfd432905f32f30-1,,227,c92c97625816825f7bfd432905f32f30,pa-pina-pina,pa-pina-pina,,,fey1986,8056,,,,several (people),False,False
+227-7f127527507b7e163664c7b80cc09aa7-1,,227,7f127527507b7e163664c7b80cc09aa7,pa-pito,pa-pito,,,fey1986,8316,,,,seven (people),False,False
+227-9834ba1bd77e8cf16f4bbdd014a5f557-1,,227,9834ba1bd77e8cf16f4bbdd014a5f557,pa-sema,pa-sema,,,fey1986,5155,,,,stick out the tongue,False,False
+227-bf026766a5ad65f55c157ce3d7d7bee9-1,,227,bf026766a5ad65f55c157ce3d7d7bee9,pa-tala,pa-tala,,,fey1986,6679,,,,to prepare,False,False
+227-68637366a6d68f9bb9e11976607f2be1-1,,227,68637366a6d68f9bb9e11976607f2be1,pa-talaw,pa-talaw,,,fey1986,5481,,,,to threaten,False,False
+227-94eb0a16a22d5436e0124e415b05701d-1,,227,94eb0a16a22d5436e0124e415b05701d,pa-taŋic-en,pa-taŋic-en,,,fey1986,2044,,,,"to beseech, try to force someone to comply",False,False
+227-5df34ee0f58172d61d512ea65d13bb26-1,,227,5df34ee0f58172d61d512ea65d13bb26,pa-wali,pa-wali,,,fey1986,5968,,,,to dry outside,False,False
+227-c32eb38cf5e1e2b7ce3fbff0ea4c53af-1,,227,c32eb38cf5e1e2b7ce3fbff0ea4c53af,pa-ʔorip-ay,pa-ʔorip-ay,,,fey1986,4641,,,,"provider, rescuer; deliverer, saviour",False,False
+227-eef1ae6436748cf8e3e2cd7fb43d4ed5-1,,227,eef1ae6436748cf8e3e2cd7fb43d4ed5,pa-ʔorip-en,pa-ʔorip-en,,,fey1986,4641,,,,"be saved (physically, as from drowning; spiritually)",False,False
+227-4992627207e52803494f10e6b5658b54-1,,227,4992627207e52803494f10e6b5658b54,pacek,pacek,,,fey1986,8184,,,,"a nail, nails",False,False
+227-5a53ef3c631b09182ffbb9ef4b28c072-1,,227,5a53ef3c631b09182ffbb9ef4b28c072,pacok,pacok,,,fey1986,11213,,,,"to slaughter, to kill with a knife or sword",False,False
+227-5a8664d199528505567bb8dc2793d773-1,,227,5a8664d199528505567bb8dc2793d773,pacpac,pacpac,,,fey1986,3877,,,,beat hard; thresh out; hit with twigs,False,False
+227-7bc8c1b8fa6b472509cb2be51738127b-1,,227,7bc8c1b8fa6b472509cb2be51738127b,padeŋ,padeŋ,,,fey1986,10860,,,,"to put out, literally to extinguish a fire; to turn off",False,False
+227-25ccf105adfa5a4d87470b7336afc6a2-1,,227,25ccf105adfa5a4d87470b7336afc6a2,pahko,pahko,,,fey1986,6706,,,,type of fern that is edible,False,False
+227-c056d35276d779b03c79fb1a91c5296d-2,,227,c056d35276d779b03c79fb1a91c5296d,paka-,paka-,,,fey1986,9463,,,,causative prefix,False,False
+227-999024defb3d37075b8a71268f440def-1,,227,999024defb3d37075b8a71268f440def,paka-tawa-en,paka-tawa-en,,,fey1986,2023,,,,make someone laugh,False,False
+227-ae9592c4e3bca703e80a3abef22824b2-1,,227,ae9592c4e3bca703e80a3abef22824b2,paki-foŋoh,paki-foŋoh,,,fey1986,12775,,,,to put on one’s head to carry,False,False
+227-fde3acace3f82c44fe8ee75df4516259-1,,227,fde3acace3f82c44fe8ee75df4516259,paki-ʔafala,paki-ʔafala,,,fey1986,4087,,,,carry on the shoulders,False,False
+227-4a5ab805ff257936be3d09644062c4db-1,,227,4a5ab805ff257936be3d09644062c4db,pakpak,pakpak,,,fey1986,7507,,,,"to clap hands, to hit with the hand",False,False
+227-80e14317cffb4cd02873ab2aa50ec372-1,,227,80e14317cffb4cd02873ab2aa50ec372,palit,palit,,,fey1986,,,,,"tied, ensnared",False,False
+227-96404aba2d88ba0f1f6e75bffe00d738-1,,227,96404aba2d88ba0f1f6e75bffe00d738,palo,palo,,,fey1986,7422,,,,"to hit with something large or flat-surfaced, or with the hand",False,False
+227-e9c622f0340538cbd3a0d99094fef393-1,,227,e9c622f0340538cbd3a0d99094fef393,panay,panay,,,fey1986,7675,,,,rice; the harvested grain,False,False
+227-26e8c55e61fb9c72e33cf4a8907875d6-1,,227,26e8c55e61fb9c72e33cf4a8907875d6,panaʔ,panaʔ,,,fey1986,6474,,,,bow for shooting arrows,False,False
+227-51a6854c03e3c3d4fd084660db067543-1,,227,51a6854c03e3c3d4fd084660db067543,parpar,parpar,,,fey1986,,True,,,to beat out grain or beans from the shells or husks,False,False
+227-1050b9a76dbce75cc5e9c1ab5785ed6f-1,,227,1050b9a76dbce75cc5e9c1ab5785ed6f,patay,patay,,,fey1986,55,,,,death; die; figuratively to be crushed and despair; go to extreme limits to do something,False,False
+227-8ab8a4dfab57b4618331ffc958ebb4ec-1,,227,8ab8a4dfab57b4618331ffc958ebb4ec,patsek,patsek,,,fey1986,3733,,,,nail,False,False
+227-6cfaa7305162a5d3470c2bd813d47533-1,,227,6cfaa7305162a5d3470c2bd813d47533,paʔpaʔ,paʔpaʔ,,,fey1986,3829,,,,chew; the action of the jaws and teeth in chewing,False,False
+227-c33162c293e91c15804fe7b926eb5c32-1,,227,c33162c293e91c15804fe7b926eb5c32,pdek,pdek,,,fey1986,3920,,,,"to put out, as when lights are turned off",False,False
+227-ac8ab5bc1eb8204c65654d1f1b9d6249-1,,227,ac8ab5bc1eb8204c65654d1f1b9d6249,pedped,pedped,,,fey1986,3922,,,,"to crown, pack solid",False,False
+227-4634c666052eeee3f4408bc8df106c3c-1,,227,4634c666052eeee3f4408bc8df106c3c,pekpek,pekpek,,,fey1986,3929,,,,to beat with hand or board,False,False
+227-0a8a9c61c0b946ac200047743dda5342-1,,227,0a8a9c61c0b946ac200047743dda5342,pi-flac-an,pi-flac-an,,,fey1986,952,,,,a basket for rice that has been milled,False,False
+227-c514cf87be52a33111d03e90e66fa491-1,,227,c514cf87be52a33111d03e90e66fa491,pi-kaŋkaŋ-an,pi-kaŋkaŋ-an,,,fey1986,,True,,,time to plow; field to be plowed,False,False
+227-84506d9405fd43c3e85ba49c27f12f28-1,,227,84506d9405fd43c3e85ba49c27f12f28,pi-koŋkoŋ-an,pi-koŋkoŋ-an,,,fey1986,9184,,,,"a drum made from a tree trunk, used to arouse the village to action",False,False
+227-5d4800cb502f69fa507c105aad9c087e-1,,227,5d4800cb502f69fa507c105aad9c087e,pi-tosor,pi-tosor,,,fey1986,7350,,,,to kneel,False,False
+227-0751969d602bfcc4ffbbdf7d23e635aa-1,,227,0751969d602bfcc4ffbbdf7d23e635aa,piko,piko,,,fey1986,11916,,,,intersection; place where there is a turn in the road,False,False
+227-b44c7fdb8a1c556248200c88da4bb50d-1,,227,b44c7fdb8a1c556248200c88da4bb50d,piliʔ,piliʔ,,,fey1986,8112,,,,"to choose, pick one",False,False
+227-d11fecb8873b4db66ce35367b247aaf3-1,,227,d11fecb8873b4db66ce35367b247aaf3,pina,pina,,,fey1986,8047,,,,how many?; several,False,False
+227-b7337765dd833bd8d327439edaa759ec-1,,227,b7337765dd833bd8d327439edaa759ec,pisa-dateŋ-an,pisa-dateŋ-an,,,fey1986,7284,,,,vegetable garden,False,False
+227-59e3fb795fc42d1b07a202bdbf65b909-1,,227,59e3fb795fc42d1b07a202bdbf65b909,pispis,pispis,,,fey1986,,True,,,to tear in pieces (paper or material),False,False
+227-bb3aec0fdcdbc2974890f805c585d432-1,,227,bb3aec0fdcdbc2974890f805c585d432,pito,pito,,,fey1986,8310,,,,seven,False,False
+227-f42aa50724c9a704ea79fac91231d902-1,,227,f42aa50724c9a704ea79fac91231d902,plaʔ,plaʔ,,,fey1986,,,,,split in two,False,False
+227-91662da81eaf400be4d0724a325610f9-1,,227,91662da81eaf400be4d0724a325610f9,ploc,ploc,,,fey1986,3934,,,,"pull off (as a ring), disengage (as to let down a baby that has been tied on its mother's back)",False,False
+227-56bdf9edf32b2954ef610f71f2b38494-1,,227,56bdf9edf32b2954ef610f71f2b38494,poki,poki,,,fey1986,7143,,,,women’s genitals; labia; a vegetable called _komiyat_ [chayote] is given this term for a nickname because of its shape,False,False
+227-af9fffab0fc1ee5e470b0048cda22083-1,,227,af9fffab0fc1ee5e470b0048cda22083,poloŋ,poloŋ,,,fey1986,11175,,,,"all, all together (as people gathering for some occasion)",False,False
+227-3996f8951a821cf1ff2dce7ea27e2b2d-1,,227,3996f8951a821cf1ff2dce7ea27e2b2d,poloʔ,poloʔ,,,fey1986,6902,,,,group of ten,False,False
+227-bc89f1a57c73fc603cc949b5e9d7c026-1,,227,bc89f1a57c73fc603cc949b5e9d7c026,pona,pona,,,fey1986,6627,,,,navel,False,False
+227-8b373710bcf876edd91f281e50ed58ab-1,,227,8b373710bcf876edd91f281e50ed58ab,ponoʔ,ponoʔ,,,fey1986,6645,,,,brain,False,False
+227-4f13a557376a6719eee19991b7cb9556-1,,227,4f13a557376a6719eee19991b7cb9556,porod,porod,,,fey1986,4019,,,,a ball of string or yarn,False,False
+227-182de3980732352c1e11cb80a078dc23-1,,227,182de3980732352c1e11cb80a078dc23,pota7,pota7,,,fey1986,,,,,"soil, soft mushy dirt",False,False
+227-9978aa33206d1e419248a0c1284db9bb-1,,227,9978aa33206d1e419248a0c1284db9bb,potapot,potapot,,,fey1986,8670,,,,to work in the rice field pulling weeds and cultivating young rice plants,False,False
+227-29018a1283ae5ed00f23c1a8dc376028-1,,227,29018a1283ae5ed00f23c1a8dc376028,poton,poton,,,fey1986,8266,,,,"to cut off, referring to someone or thing with a stump from a missing limb",False,False
+227-4f9b3b1c34d216d721971ac455f536bd-1,,227,4f9b3b1c34d216d721971ac455f536bd,proc,proc,,,fey1986,3938,,,,slide down,False,False
+227-00b72b6667a1a9c8aeddcb3af1b14c39-1,,227,00b72b6667a1a9c8aeddcb3af1b14c39,psiʔ,psiʔ,,,fey1986,6626,,,,"to smash dead, as an insect; to squeeze juice",False,False
+227-f5acc5b8a61eb802d6e5dd03e0b5389e-1,,227,f5acc5b8a61eb802d6e5dd03e0b5389e,puluʔ,puluʔ,,,fey1986,4058,,,,"quail, partridge",False,False
+227-dbc10559e16e43e76ee6e507ece79e2a-1,,227,dbc10559e16e43e76ee6e507ece79e2a,rafraf,rafraf,,,fey1986,,,,,be inflamed with (anger),False,False
+227-063c78aa4186e4ab68804ad4ab7284f1-1,,227,063c78aa4186e4ab68804ad4ab7284f1,rakat,rakat,,,fey1986,4813,,,,movement; walk,False,False
+227-c0be86942096cd3e68f27b13ad018d3e-1,,227,c0be86942096cd3e68f27b13ad018d3e,rakes,rakes,,,fey1986,6682,,,,camphor tree,False,False
+227-77dc5e59504982743ac188e5c0f9607d-1,,227,77dc5e59504982743ac188e5c0f9607d,risris,risris,,,fey1986,6653,,,,"to hoe out grass, roots and all",False,False
+227-5befeb66119fa17e78093ddf0a74c189-1,,227,5befeb66119fa17e78093ddf0a74c189,rohroh,rohroh,,,fey1986,2269,,,,the sound of far-away thunder,False,False
+227-5d23eba392815d7642fda7af182cfcc5-1,,227,5d23eba392815d7642fda7af182cfcc5,roma,roma,,,fey1986,7685,,,,"other, another; different; some, some other, sometimes",False,False
+227-70411bc8845660b08392e0362dc42d6c-1,,227,70411bc8845660b08392e0362dc42d6c,roma-sato,roma-sato,,,fey1986,7685,,,,moreover,False,False
+227-289e32d8d94f2deb293c9cba0dea0e59-1,,227,289e32d8d94f2deb293c9cba0dea0e59,sa-,sa-,,,fey1986,12676,,,,"instrument to accompish a task (_asik_ ‘to sweep’, _sa-asik_ ‘broom’)",False,False
+227-5bfab488f433de37ce0c779dcf2074cb-1,,227,5bfab488f433de37ce0c779dcf2074cb,sa-asik,sa-asik,,,fey1986,12771,,,,broom,False,False
+227-c0c141335875b6adaf2a42772d7584af-1,,227,c0c141335875b6adaf2a42772d7584af,sa-cadiw,sa-cadiw,,,fey1986,9276,,,,"instrument used for sharpening, as a rock",False,False
+227-2141d942a2e86c7085551e2d629e87df-1,,227,2141d942a2e86c7085551e2d629e87df,sa-fakec,sa-fakec,,,fey1986,480,,,,a belt,False,False
+227-9dc6bc4fd19148e0356dd5301c156c25-1,,227,9dc6bc4fd19148e0356dd5301c156c25,sa-falod,sa-falod,,,fey1986,11121,,,,"thing used to bind, as string",False,False
+227-29412c59519b5f0be8bc82a17540bf5b-1,,227,29412c59519b5f0be8bc82a17540bf5b,sa-kafoŋ-en,sa-kafoŋ-en,,,fey1986,,True,,,to put on one’s hat,False,False
+227-1b118d129ad291c980e0aff56dcca877-1,,227,1b118d129ad291c980e0aff56dcca877,sa-pa-ʔorip,sa-pa-ʔorip,,,fey1986,4641,,,,the provision of salvation,False,False
+227-afec197b61678208cdd60d24ec0a31a5-1,,227,afec197b61678208cdd60d24ec0a31a5,sa-pdek,sa-pdek,,,fey1986,3920,,,,"eyelashes, something for blinking",False,False
+227-3328e4f7fbcce95180abf8bc6075e78b-1,,227,3328e4f7fbcce95180abf8bc6075e78b,sa-pikpík,sa-pikpík,,,fey1986,3969,,,,wing,False,False
+227-2feaaf89c21770ea5c21196bc33848dd-1,,227,2feaaf89c21770ea5c21196bc33848dd,sa-qaɬev,sa-qaɬev,,,fey1986,7258,,,,door,False,False
+227-f39c480f05a098404cd42b6b83e55ac8-1,,227,f39c480f05a098404cd42b6b83e55ac8,sa-spat,sa-spat,,,fey1986,5179,,,,four (animals and humans),False,False
+227-5db3be56722c580709bd5cf5ca99b1ef-1,,227,5db3be56722c580709bd5cf5ca99b1ef,sa-toktok,sa-toktok,,,fey1986,10573,,,,a hammer,False,False
+227-aa7622fd9bd42306f6d2bc73a712d965-1,,227,aa7622fd9bd42306f6d2bc73a712d965,sa-ʔdef,sa-ʔdef,,,fey1986,4456,,,,a door,False,False
+227-f5fd9bcb79fcc4bc5943f15ab8ad44c6-1,,227,f5fd9bcb79fcc4bc5943f15ab8ad44c6,safalat,safalat,,,fey1986,4953,,,,south wind,False,False
+227-3e9ef68b6bb9695406804fa157b5a8da-1,,227,3e9ef68b6bb9695406804fa157b5a8da,safit,safit,,,fey1986,4960,,,,long cloth used as a band to tie a baby on one's back; cloth used as a belt; cloth used as a headdress; cloth wrapped around the feet to help climb betel nut tree,False,False
+227-b005354faaec5d6ed46e5c5752c2852d-1,,227,b005354faaec5d6ed46e5c5752c2852d,saka-lima,saka-lima,,,fey1986,7384,,,,the fifth,False,False
+227-ed971f9f1ea92b0116c4a4c38d9e522c-1,,227,ed971f9f1ea92b0116c4a4c38d9e522c,saka-siwa,saka-siwa,,,fey1986,9164,,,,ninth,False,False
+227-256de4455376baa0a39f0e7ab642497e-1,,227,256de4455376baa0a39f0e7ab642497e,sakina-tosa,sakina-tosa,,,fey1986,7874,,,,second time,False,False
+227-42b90196b487c54069097a68fe98ab6f-1,,227,42b90196b487c54069097a68fe98ab6f,salili,salili,,,chen1982[141],4964,,,,post ([Chen 1982:141](Source#cldf:chen1982)),False,False
+227-f8d8cd1886cc1af66dc060b68366e82b-1,,227,f8d8cd1886cc1af66dc060b68366e82b,samaʔ,samaʔ,,,fey1986,6630,,,,tender edible greens which look somewhat like dandelions,False,False
+227-3114cd92cf563da6d9ca1f76a7cd7d85-1,,227,3114cd92cf563da6d9ca1f76a7cd7d85,sanek,sanek,,,fey1986,4976,,,,"a bad odor, smell",False,False
+227-c46bde9d39d14a6b7326d26405b7efc3-1,,227,c46bde9d39d14a6b7326d26405b7efc3,sanek,sanek,,,fey1986,4976,,,,"to sniff, smell something",False,False
+227-43f07d743eb825d583e26fc5f25af6d4-1,,227,43f07d743eb825d583e26fc5f25af6d4,sapsap,sapsap,,,fey1986,5031,,,,feel with one's hands; figuratively feel: find out,False,False
+227-5eb05151f601dd4c15527a0aded564ca-1,,227,5eb05151f601dd4c15527a0aded564ca,saw,saw,,,fey1986,5100,,,,question particle indicating that the speaker expects the answer to be obvious,False,False
+227-6583fc3fe0ac18cc8aa022058eeb2c1a-1,,227,6583fc3fe0ac18cc8aa022058eeb2c1a,sawsaw,sawsaw,,,fey1986,5098,,,,generic word for wash,False,False
+227-cc99541ff10660a5542cc6eec7b81ac4-1,,227,cc99541ff10660a5542cc6eec7b81ac4,sema,sema,,,fey1986,5155,,,,tongue,False,False
+227-13d777561c4ee4452ff97e6431f5fc37-1,,227,13d777561c4ee4452ff97e6431f5fc37,siket,siket,,,fey1986,,,,,"attached to, joined to",False,False
+227-39c49f732538a061e857514aac771871-1,,227,39c49f732538a061e857514aac771871,siket,siket,,,fey1986,5256,,,,"be attached, joined to",False,False
+227-bf02d0b60341df4fd639ac6714b3757d-1,,227,bf02d0b60341df4fd639ac6714b3757d,simal,simal,,,fey1986,5277,,,,"oil, grease, fat; gasoline",False,False
+227-a94aa000f9a94cc51775bd5eac97c926-1,,227,a94aa000f9a94cc51775bd5eac97c926,siri,siri,,,fey1986,6600,,,,goat,False,False
+227-fcdedc6a058fd26e02fc5855d6cef838-1,,227,fcdedc6a058fd26e02fc5855d6cef838,sisir,sisir,,,fey1986,,,,,scraping sound; to slide,False,False
+227-c785e1ed2950e3e36b1e2ca01f299a54-1,,227,c785e1ed2950e3e36b1e2ca01f299a54,siwa,siwa,,,fey1986,9164,,,,nine,False,False
+227-bcc1a5254612aceca2966a697894eaf4-1,,227,bcc1a5254612aceca2966a697894eaf4,siwit,siwit,,,fey1986,5331,,,,"slant, set at an angle, off course",False,False
+227-aed121616d2fe39484d7079a15f9d2fe-1,,227,aed121616d2fe39484d7079a15f9d2fe,siwit,siwit,,,fey1986,,,,,"to slant, set at an angle",False,False
+227-bbae7cc5f5f46ae0ee25a4718d169455-1,,227,bbae7cc5f5f46ae0ee25a4718d169455,skak,skak,,,fey1986,5137,,,,the crow of a rooster; to crow,False,False
+227-cd3888fe7deb1885def4f71f8cf63855-1,,227,cd3888fe7deb1885def4f71f8cf63855,sodoc,sodoc,,,fey1986,5420,,,,"pull out, draw, as a sword",False,False
+227-2de62e81c459bf6cbb0bcdf239492048-1,,227,2de62e81c459bf6cbb0bcdf239492048,solol,solol,,,fey1986,5398,,,,slide down (as a log down a hill),False,False
+227-07f08779ecfdf1bd59d2d876fd771e62-1,,227,07f08779ecfdf1bd59d2d876fd771e62,solot,solot,,,fey1986,5446,,,,"to pull; draw something literally; attract, exert influence on",False,False
+227-a12f9700670f19d9677b2fb1c2f74707-1,,227,a12f9700670f19d9677b2fb1c2f74707,solot-en,solot-en,,,fey1986,5447,,,,pull (imper.),False,False
+227-e82cc09db36bba4b66ab057212929818-1,,227,e82cc09db36bba4b66ab057212929818,solsol,solsol,,,fey1986,5443,,,,"to thread through holes and draw, as to run a drawn string through holes; to string together",False,False
+227-2e1f509ca90e4ae0b9ca0b5c0cb6454f-1,,227,2e1f509ca90e4ae0b9ca0b5c0cb6454f,sosoʔ,sosoʔ,,,fey1986,5448,,,,"to let drip out, to drain",False,False
+227-56439ffa17683f5c7450d3a7e5d2c4fb-1,,227,56439ffa17683f5c7450d3a7e5d2c4fb,sotaʔ,sotaʔ,,,fey1986,,,,,"earth, dirt; mud; land",False,False
+227-58fbc29d55ea85c04c90a252816da6d9-1,,227,58fbc29d55ea85c04c90a252816da6d9,sowaf,sowaf,,,fey1986,5359,,,,to yawn,False,False
+227-52def7c94d005c020297bef28628392a-1,,227,52def7c94d005c020297bef28628392a,soʔaw,soʔaw,,,fey1986,4748,,,,thirsty,False,False
+227-888ce68e42cee987aaa8f647aec48015-1,,227,888ce68e42cee987aaa8f647aec48015,soʔsoʔ,soʔsoʔ,,,fey1986,5429,,,,"to drip, drain water off",False,False
+227-8cbad96aced40b3838dd9f07f6ef5772-1,,227,8cbad96aced40b3838dd9f07f6ef5772,spat,spat,,,fey1986,5161,,,,four,False,False
+227-d7fb0cc22fde040d34f516cc2b394769-1,,227,d7fb0cc22fde040d34f516cc2b394769,stek,stek,,,fey1986,5201,,,,"to literally cut, sever",False,False
+227-80edaf1f57601f795dc701b00c3fbec0-1,,227,80edaf1f57601f795dc701b00c3fbec0,t-ita-anan,t-ita-anan,,,fey1986,3004,,,,to us (incl.),False,False
+227-e04ee73bf3d84733e0daddcecd8440c0-1,,227,e04ee73bf3d84733e0daddcecd8440c0,t<om>aŋic,t<om>aŋic,,,fey1986,7773,,,,"to cry, weep",False,False
+227-6cf51af0b16fbeca73a7986a40867c1e-1,,227,6cf51af0b16fbeca73a7986a40867c1e,t<om>okol,t<om>okol,,,fey1986,10497,,,,"to sprout, come out of the ground",False,False
+227-76145f3025ab4f7fa3186f39daadd053-1,,227,76145f3025ab4f7fa3186f39daadd053,ta-neŋneŋ-an,ta-neŋneŋ-an,,,fey1986,3664,,,,something to look at and get an idea from,False,False
+227-3ca0ca6d03e5a1616f15107016fe05e1-1,,227,3ca0ca6d03e5a1616f15107016fe05e1,ta-tolo,ta-tolo,,,fey1986,8437,,,,"three, of humans",False,False
+227-00362eab518d5a429c809d3d3e647ad2-1,,227,00362eab518d5a429c809d3d3e647ad2,ta-tosa,ta-tosa,,,fey1986,7877,,,,"two, of people",False,False
+227-a4c962bf70cce28a89dd30f08646e09b-1,,227,a4c962bf70cce28a89dd30f08646e09b,tadem,tadem,,,fey1986,7437,,,,"grave, tomb",False,False
+227-8e4cd95d76200a0d7fa7406569c25a66-1,,227,8e4cd95d76200a0d7fa7406569c25a66,tadem-en,tadem-en,,,fey1986,7451,,,,to bury,False,False
+227-745a8f44a422ee09a74d110f87b7ca7f-1,,227,745a8f44a422ee09a74d110f87b7ca7f,tafad,tafad,,,fey1986,7176,,,,a disembodied head gotten in headhunting or war,False,False
+227-173a059d9dd99f07bb46c7a1ef5a3088-1,,227,173a059d9dd99f07bb46c7a1ef5a3088,tafak,tafak,,,fey1986,,True,,,tobacco,False,False
+227-f86932dbc9946e18e1279eab4c0130b5-1,,227,f86932dbc9946e18e1279eab4c0130b5,tafo,tafo,,,fey1986,6635,,,,"to wrap up, to make a bundle",False,False
+227-2ca578aa88ec758e564db6fea28039f2-1,,227,2ca578aa88ec758e564db6fea28039f2,takaw,takaw,,,fey1986,1937,,,,steal,False,False
+227-5e58e27883fa86c163e7929fe27365ec-1,,227,5e58e27883fa86c163e7929fe27365ec,takec,takec,,,fey1986,5535,,,,embrace,False,False
+227-3747ca3380bc10a5ca0f99bd54dfea2b-1,,227,3747ca3380bc10a5ca0f99bd54dfea2b,takec,takec,,,fey1986,10390,,,,"to embrace, to hold in one’s arms",False,False
+227-cf382612df3c8bb7bfa4c53800ec1702-1,,227,cf382612df3c8bb7bfa4c53800ec1702,taktak,taktak,,,fey1986,10430,,,,to pour out of a container,False,False
+227-a119f2cd553327376d24b82e01fae355-1,,227,a119f2cd553327376d24b82e01fae355,tala,tala,,,fey1986,6679,,,,to wait,False,False
+227-489644372268fadc349cb197e2fa5b4f-1,,227,489644372268fadc349cb197e2fa5b4f,talaw,talaw,,,fey1986,5481,,,,"be afraid, fear (generic term)",False,False
+227-3886bc9c9655241c5737d45eec5447bb-1,,227,3886bc9c9655241c5737d45eec5447bb,tali,tali,,,fey1986,6621,,,,taro,False,False
+227-fc09982bee3eb211b2e58058ebb18810-1,,227,fc09982bee3eb211b2e58058ebb18810,taliyok,taliyok,,,fey1986,5483,,,,"perimeter, area around the outside; go around",False,False
+227-c3da40b59db77b51318b15f77a63a9c0-1,,227,c3da40b59db77b51318b15f77a63a9c0,talod,talod,,,fey1986,1977,,,,"all kinds of grass, weeds (generic term)",False,False
+227-024b1247b99828fabaa8e713e0f500d6-1,,227,024b1247b99828fabaa8e713e0f500d6,taloʔan,taloʔan,,,fey1986,6698,,,,"hut, temporary shelter for use in the fields",False,False
+227-63133a23a1b9f7564d7ecd745f180fa4-1,,227,63133a23a1b9f7564d7ecd745f180fa4,tama,tama,,,fey1986,5491,,,,to find; to be right; to hit on target,False,False
+227-95c86ace16496ea6dbd2c69bd6eb903c-1,,227,95c86ace16496ea6dbd2c69bd6eb903c,tamohoŋ,tamohoŋ,,,fey1986,12788,,,,"hat, cap",False,False
+227-e06e8f54b69f9c1cb1aabbd0755cd8bf-1,,227,e06e8f54b69f9c1cb1aabbd0755cd8bf,tanam,tanam,,,fey1986,5522,,,,to try to do something; to taste,False,False
+227-5b2728a85d6b254a19e7bc13abc1fb7c-1,,227,5b2728a85d6b254a19e7bc13abc1fb7c,tano-cokor,tano-cokor,,,fey1986,5467,,,,to take along nothing but a cane; for an old person to have only a cane on which to lean,False,False
+227-6862253874ad4327049c0d5bc46df248-1,,227,6862253874ad4327049c0d5bc46df248,tarodoʔ,tarodoʔ,,,fey1986,,,,,"fingers, toes",False,False
+227-e13a508444ca99c3a6fb49352fe585b8-1,,227,e13a508444ca99c3a6fb49352fe585b8,tawa,tawa,,,fey1986,2023,,,,generic for laugh with positive and negative meanings,False,False
+227-f374c2ea5e19add36b6fb0beff6e694b-1,,227,f374c2ea5e19add36b6fb0beff6e694b,taŋic,taŋic,,,fey1986,2039,,,,cry; expressed or unexpressed grief,False,False
+227-bd8a0f89ed474600b259bd538ecec074-1,,227,bd8a0f89ed474600b259bd538ecec074,taŋila,taŋila,,,fey1986,2037,,,,"ear, ears",False,False
+227-a576048d1bd5d605d6cf0a5f91bba4d3-1,,227,a576048d1bd5d605d6cf0a5f91bba4d3,tekep,tekep,,,fey1986,10472,,,,the name of a trap,False,False
+227-3051a3f19686b0de5c5a9763ee0a375b-1,,227,3051a3f19686b0de5c5a9763ee0a375b,tekoŋ,tekoŋ,,,fey1986,10759,,,,to bang; the sound of a thud,False,False
+227-2e8e2a12089ef3d6a0805877e89ea74b-1,,227,2e8e2a12089ef3d6a0805877e89ea74b,tektek,tektek,,,fey1986,8913,,,,"to peck, with reference to birds and chickens",False,False
+227-a287d1c3efc789ae93d9958299c98579-1,,227,a287d1c3efc789ae93d9958299c98579,tepeŋ,tepeŋ,,,fey1986,12110,,,,to measure grain with a large measure,False,False
+227-ae5f8460dda1a26289c20f7e17304bbf-1,,227,ae5f8460dda1a26289c20f7e17304bbf,terter ~ teltel,terter ~ teltel,,,fey1986,5586,,,,"to be shaken or jolted, as when riding in a vehicle",False,False
+227-7276b758523ee3a7515d54e5c82d0996-1,,227,7276b758523ee3a7515d54e5c82d0996,tevun,tevun,,,fey1986,2050,,,,well (water source),False,False
+227-57001292cfc8419f224c63795e0ad2c7-1,,227,57001292cfc8419f224c63795e0ad2c7,tfon,tfon,,,fey1986,2050,,,,"a well, a source of water",False,False
+227-2ec83c00ff572ba76891ad88d663a65a-1,,227,2ec83c00ff572ba76891ad88d663a65a,tifek,tifek,,,fey1986,,,,,to mill grain,False,False
+227-9fb3a903f691b6076bd4c963e83e3e26-1,,227,9fb3a903f691b6076bd4c963e83e3e26,tikolac,tikolac,,,fey1986,6707,,,,"a quail, bamboo partridge",False,False
+227-50fd76e33fe5b9617c5ca99008af8904-1,,227,50fd76e33fe5b9617c5ca99008af8904,timol,timol,,,fey1986,7343,,,,south,False,False
+227-e809cc608db249eaf1b13d564503dbca-1,,227,e809cc608db249eaf1b13d564503dbca,tinaɁi,tinaɁi,,,fey1986,2006,,,,intestines,False,False
+227-66c637536bf2abdc15c9eb1250e285e7-1,,227,66c637536bf2abdc15c9eb1250e285e7,tisek,tisek,,,fey1986,,,,,"to stick a needle through the middle of to hold together, as a hair bun",False,False
+227-8f159b93b5eadda11f1c16c8a5a8e8fc-1,,227,8f159b93b5eadda11f1c16c8a5a8e8fc,tiyad,tiyad,,,fey1986,7812,,,,"belly, stomach",False,False
+227-ea9217445b719ea86ee9210d2b60acb7-1,,227,ea9217445b719ea86ee9210d2b60acb7,tiŋas,tiŋas,,,fey1986,2098,,,,have food caught in one's teeth,False,False
+227-655592ef4caa311f46142e1a0cb56d65-1,,227,655592ef4caa311f46142e1a0cb56d65,tkep,tkep,,,fey1986,,,,,kind of trap,False,False
+227-c44ef29d106508ea1ba0399e91394067-1,,227,c44ef29d106508ea1ba0399e91394067,tkes,tkes,,,fey1986,6622,,,,small species of bamboo,False,False
+227-bfadd363c444939f186e1246ac175020-1,,227,bfadd363c444939f186e1246ac175020,tkiʔ,tkiʔ,,,fey1986,5565,,,,make a sound; the sound of rocks hitting,False,False
+227-8d49b16cc95d0958baf3fa1e4e2d7872-1,,227,8d49b16cc95d0958baf3fa1e4e2d7872,tkoŋ,tkoŋ,,,fey1986,,,,,to bang,False,False
+227-b9ab21e06718c4b4b6d27d0379ee0fc6-1,,227,b9ab21e06718c4b4b6d27d0379ee0fc6,tnem,tnem,,,fey1986,6700,,,,salty water (as is found in the village of Haciriwan),False,False
+227-180401aa781ff68c882e76789b886a79-1,,227,180401aa781ff68c882e76789b886a79,toda,toda,,,fey1986,8373,,,,an eel,False,False
+227-3ca1337f33c1cf8b8ddb43c6b72b4e53-1,,227,3ca1337f33c1cf8b8ddb43c6b72b4e53,todoh,todoh,,,fey1986,2122,,,,"to burn (generic); to roast, barbecue",False,False
+227-a6bbef64fb30e379c6144233947e0e07-1,,227,a6bbef64fb30e379c6144233947e0e07,todoh-en,todoh-en,,,fey1986,2122,,,,to burn something,False,False
+227-9ee4987bd0e0dd87c616a39317105e4e-1,,227,9ee4987bd0e0dd87c616a39317105e4e,tokar,tokar,,,fey1986,5702,,,,"a ladder, stairs",False,False
+227-d441511e463ff3a3c08ca65608146511-1,,227,d441511e463ff3a3c08ca65608146511,toked,toked,,,fey1986,8931,,,,a crossbeam in a building,False,False
+227-9a1b07dff7c38f1903fa20a0f9ae258c-1,,227,9a1b07dff7c38f1903fa20a0f9ae258c,toko,toko,,,fey1986,5667,,,,the large center beam of a house or a ship's mast,False,False
+227-b8f1c83f12542b2a446dd1957b7eb538-1,,227,b8f1c83f12542b2a446dd1957b7eb538,toktok,toktok,,,fey1986,10573,,,,to hit with a hammer,False,False
+227-35d6d33467aae9a2e3dccb4b6b027878-1,,227,35d6d33467aae9a2e3dccb4b6b027878,tolo,tolo,,,fey1986,8414,,,,three,False,False
+227-e2d609a67c68b329be3e00b570742cc2-1,,227,e2d609a67c68b329be3e00b570742cc2,tomay,tomay,,,fey1986,6567,,,,"the Formosan black bear; be fierce, violent",False,False
+227-20d3b5946cd8ebcf816205cb75946627-1,,227,20d3b5946cd8ebcf816205cb75946627,tona,tona,,,fey1986,,,,,these (unnamed) people,False,False
+227-3d042bdcd1a37c710ac8fb451e5a36c7-1,,227,3d042bdcd1a37c710ac8fb451e5a36c7,"toris, tosir",toris,,,fey1986,2146,,,,a line on paper or a line of planted rice plants,False,False
+227-3d042bdcd1a37c710ac8fb451e5a36c7-2,,227,3d042bdcd1a37c710ac8fb451e5a36c7,"toris, tosir",tosir,,,fey1986,2146,,,,a line on paper or a line of planted rice plants,False,False
+227-22b84b6e35ace0cd87f805ecf020ff36-1,,227,22b84b6e35ace0cd87f805ecf020ff36,toros ~ tosor,toros ~ tosor,,,fey1986,7350,,,,knee,False,False
+227-e2323bb8a8c9ab063f53c41169214e36-1,,227,e2323bb8a8c9ab063f53c41169214e36,toroʔ,toroʔ,,,fey1986,8820,,,,to point with the finger; to point figuratively; to pick,False,False
+227-2c3f24ed6185bbfca9c5a7e3d4b9b994-1,,227,2c3f24ed6185bbfca9c5a7e3d4b9b994,toroʔ-en,toroʔ-en,,,fey1986,8833,,,,be pointed at,False,False
+227-a5e91b89eedbb469ad2375cf74382487-1,,227,a5e91b89eedbb469ad2375cf74382487,tosa,tosa,,,fey1986,7874,,,,two (non-humans),False,False
+227-84ae46e0d58626500098408232cbf604-1,,227,84ae46e0d58626500098408232cbf604,toŋtoŋ,toŋtoŋ,,,fey1986,10559,,,,the sound of drums,False,False
+227-5b88c2c822bfbb26e6b7deed376a547a-1,,227,5b88c2c822bfbb26e6b7deed376a547a,tsek,tsek,,,fey1986,2077,,,,"pierce, stab",False,False
+227-ebd556e6dfc99dbed29675ce1c6c68e5-2,,227,ebd556e6dfc99dbed29675ce1c6c68e5,tsiɬal,tsiɬal,,,fey1986,5287,,,,sun,False,False
+227-0f3e030df47b709f4bd2ef62f37b7f57-1,,227,0f3e030df47b709f4bd2ef62f37b7f57,tumus,tumus,,,fey1986,2119,,,,head louse,False,False
+227-2ed99d8fb99753b3730cf6b8697be6fe-1,,227,2ed99d8fb99753b3730cf6b8697be6fe,təfos,təfos,,,fey1986,7952,,,,sugarcane,False,False
+227-37c24a3158dc6f1aab7f6398e8cf5f70-2,,227,37c24a3158dc6f1aab7f6398e8cf5f70,vaŋes,vaŋes,,,fey1986,7227,,,,skin,False,False
+227-e75067bc7ec2c861c468984958779e1c-1,,227,e75067bc7ec2c861c468984958779e1c,vetuʔ,vetuʔ,,,ferrell1969,820,,,,callus ([Ferrell 1969](Source#cldf:ferrell1969)),False,False
+227-0de959beaa82daa7df6ef2286d071a6d-1,,227,0de959beaa82daa7df6ef2286d071a6d,w-ama,w-ama,,,fey1986,134,,,,father,False,False
+227-28b26be59c986170c572133aaace31c2-1,,227,28b26be59c986170c572133aaace31c2,wadis,wadis,,,fey1986,6602,,,,tooth,False,False
+227-958ca2337c577aa8ae6230e88adeafc2-1,,227,958ca2337c577aa8ae6230e88adeafc2,wakwak,wakwak,,,fey1986,5941,,,,white-breasted water hen,False,False
+227-d417ff0a227b49227de526d6e96d1743-1,,227,d417ff0a227b49227de526d6e96d1743,walay,walay,,,fey1986,6783,,,,string; noodles,False,False
+227-320381dbf7cd2f31c04baa6b36e1c682-1,,227,320381dbf7cd2f31c04baa6b36e1c682,wali,wali,,,fey1986,5968,,,,East,False,False
+227-12fbd9a82ca79e24885ea26a33878899-1,,227,12fbd9a82ca79e24885ea26a33878899,waray,waray,,,fey1986,5963,,,,separate two parties that are quarreling,False,False
+227-db9c5c35129b9e6e3b42beae4f61c8b2-1,,227,db9c5c35129b9e6e3b42beae4f61c8b2,watawat,watawat,,,fey1986,5977,,,,wave something back and forth (as a flag),False,False
+227-fe4067905d63ee18e762ad9d62df8e30-1,,227,fe4067905d63ee18e762ad9d62df8e30,wawa,wawa,,,fey1986,,,,,"offspring, children",False,False
+227-686730b75426b7650f1e235038d18688-1,,227,686730b75426b7650f1e235038d18688,waʔay,waʔay,,,fey1986,5962,,,,legs including the feet,False,False
+227-ff2850a459024e9d5f39c727be44d0a8-1,,227,ff2850a459024e9d5f39c727be44d0a8,wiŋawiŋ,wiŋawiŋ,,,fey1986,6007,,,,wag one's tail,False,False
+227-2310a22f6469526b55a6c34a0f2682dd-1,,227,2310a22f6469526b55a6c34a0f2682dd,ŋafŋaf,ŋafŋaf,,,fey1986,6040,,,,"eat grass, as a cow does",False,False
+227-c3a97e94c6b080847f6ba93afd50a3c3-1,,227,c3a97e94c6b080847f6ba93afd50a3c3,ŋaŋan,ŋaŋan,,,fey1986,7493,,,,"name, title, designation; character, reputation",False,False
+227-d8355948568f2e85b8f084c97ee19c9b-1,,227,d8355948568f2e85b8f084c97ee19c9b,ŋisŋis,ŋisŋis,,,fey1986,6683,,,,beard,False,False
+227-818df792e5f524af2f21c097e1f7507f-1,,227,818df792e5f524af2f21c097e1f7507f,ŋitŋit,ŋitŋit,,,fey1986,6070,,,,to gnaw (on bones or wood),False,False
+227-41d1de28e96dc1cde568d3b068fa17bb-1,,227,41d1de28e96dc1cde568d3b068fa17bb,ŋosoʔ,ŋosoʔ,,,fey1986,7553,,,,nose,False,False
+227-e1fb5c8d0d9e3ef832529d75dd827e7a-1,,227,e1fb5c8d0d9e3ef832529d75dd827e7a,ɬa-ɬintaq,ɬa-ɬintaq,,,fey1986,10104,,,,mountain leech,False,False
+227-e386df9ee22e271da0b7d489447870ff-1,,227,e386df9ee22e271da0b7d489447870ff,ɬihiv,ɬihiv,,,fey1986,7123,,,,cave,False,False
+227-c865acb01b6639aa74f4a49fda760445-1,,227,c865acb01b6639aa74f4a49fda760445,ɬuka,ɬuka,,,fey1986,3707,,,,"wound, injury",False,False
+227-3f93c3611b7123049adf61c99de5332c-1,,227,3f93c3611b7123049adf61c99de5332c,ɬuqus nu ukak,ɬuqus nu ukak,,,fey1986,7124,,,,marrow (lit. ‘marrow of the bones’),False,False
+227-6243ba7895ad5237644bc132e301cb24-1,,227,6243ba7895ad5237644bc132e301cb24,ʔacawa,ʔacawa,,,fey1986,4294,,,,"child’s spouse, son-in-law or daughter-in-law",False,False
+227-cde2fde1fa1551a704d775ce2315915d-1,,227,cde2fde1fa1551a704d775ce2315915d,ʔada,ʔada,,,fey1986,7126,,,,enemy,False,False
+227-3e21ab62fb17400301d9f0156b6c3031-1,,227,3e21ab62fb17400301d9f0156b6c3031,ʔadawaŋ,ʔadawaŋ,,,fey1986,,,,,gateway,False,False
+227-994c4c44f834192821fcc151c606ab9a-1,,227,994c4c44f834192821fcc151c606ab9a,ʔadigo,ʔadigo,,,fey1986,4233,,,,shadow; human soul or spirit,False,False
+227-02333b34be251dae88baf6eec345d761-1,,227,02333b34be251dae88baf6eec345d761,ʔadit,ʔadit,,,fey1986,4212,,,,scab over a healing wound,False,False
+227-7a069c23854db69bf9cec1b28150f6cb-2,,227,7a069c23854db69bf9cec1b28150f6cb,ʔafala,ʔafala,,,fey1986,4087,,,,shoulder,False,False
+227-7a069c23854db69bf9cec1b28150f6cb-3,,227,7a069c23854db69bf9cec1b28150f6cb,ʔafaraʔ-an,ʔafaraʔ-an,,,ferrell1969,4089,,,,shoulder ([Ferrell 1969](Source#cldf:ferrell1969)),False,False
+227-09e3fe02185c5b3c52d2f576d0a3dfc3-1,,227,09e3fe02185c5b3c52d2f576d0a3dfc3,ʔafo,ʔafo,,,fey1986,4114,,,,ashes; fertilizer,False,False
+227-b443eff8b21bfbc9e31308e8f1824cfc-1,,227,b443eff8b21bfbc9e31308e8f1824cfc,ʔalapit,ʔalapit,,,fey1986,,,,,"tweezers, chopsticks",False,False
+227-a160546aefba0c52a9778a1aaf0b97b8-1,,227,a160546aefba0c52a9778a1aaf0b97b8,ʔalem,ʔalem,,,fey1986,4280,,,,anteater with long tongue: Manis tricupis,False,False
+227-0711adbe89d61263e806b232ba788db5-1,,227,0711adbe89d61263e806b232ba788db5,ʔalol,ʔalol,,,fey1986,4183 4412,,,,be carried away by water so that it is no longer seen,False,False
+227-504825d4548f6df412e7c3a373ce525e-1,,227,504825d4548f6df412e7c3a373ce525e,ʔalopal,ʔalopal,,,fey1986,12783,,,,persimmon tree and fruit: Diospyros kaki,False,False
+227-8d8d1437907bca79900ac5f0ea1f5c73-1,,227,8d8d1437907bca79900ac5f0ea1f5c73,ʔamis,ʔamis,,,fey1986,4198,,,,north,False,False
+227-bbbd53e913a404b04abf373dc1dac49b-1,,227,bbbd53e913a404b04abf373dc1dac49b,ʔanikak,ʔanikak,,,fey1986,,,,,crow,False,False
+227-d9a3f059d6018ee1e8878bd7f1a9927c-1,,227,d9a3f059d6018ee1e8878bd7f1a9927c,ʔaol,ʔaol,,,fey1986,4373,,,,bamboo (generic),False,False
+227-78e65b352fb44793b61611e0b2a3b1e3-1,,227,78e65b352fb44793b61611e0b2a3b1e3,ʔapocok,ʔapocok,,,fey1986,4266,,,,the very top of a mountain,False,False
+227-914ebd441704caba0d47dfdd1f2069ed-1,,227,914ebd441704caba0d47dfdd1f2069ed,ʔapol,ʔapol,,,fey1986,4267,,,,white; lime paste made from burnt white stone soaked in water that becomes powder,False,False
+227-b0f60a5db7081031d3b87dfb28a16c5b-1,,227,b0f60a5db7081031d3b87dfb28a16c5b,ʔardo,ʔardo,,,fey1986,7082,,,,"swamp grass, used in making things",False,False
+227-d59bd12680d0ac85dcb680cadbcc1901-1,,227,d59bd12680d0ac85dcb680cadbcc1901,ʔasolo,ʔasolo,,,fey1986,4303,,,,a wood or stone pestle used to mill rice,False,False
+227-ab309313142df64b0c8a000f1c11a12e-1,,227,ab309313142df64b0c8a000f1c11a12e,ʔatay,ʔatay,,,fey1986,4123,,,,liver,False,False
+227-dac6b8c15c1e78d1bf73d8963e2e82d0-1,,227,dac6b8c15c1e78d1bf73d8963e2e82d0,ʔatimela,ʔatimela,,,fey1986,4357,,,,fleas,False,False
+227-8efea38dc940bbbdc9698fd91c345da0-1,,227,8efea38dc940bbbdc9698fd91c345da0,ʔatip,ʔatip,,,fey1986,4359,,,,a weaver's bar,False,False
+227-2d0f293770997ba0a8cdb6697c7d99cb-1,,227,2d0f293770997ba0a8cdb6697c7d99cb,ʔawʔaw,ʔawʔaw,,,fey1986,4384,,,,to bark; the noise of a dog,False,False
+227-31ccbec1134c7c398747d28d1e3dcbd9-1,,227,31ccbec1134c7c398747d28d1e3dcbd9,ʔayam,ʔayam,,,fey1986,4386,,,,"bird, chicken",False,False
+227-0410004e3ade5071b6fe58eaf453a6a8-1,,227,0410004e3ade5071b6fe58eaf453a6a8,ʔaŋlis,ʔaŋlis,,,fey1986,4399,,,,strong smell of fish,False,False
+227-18b54a143fc1ea437608dafdf8eb816f-1,,227,18b54a143fc1ea437608dafdf8eb816f,ʔaŋsit,ʔaŋsit,,,fey1986,4403,,,,the stink of a skunk; the smell of certains kinds of plants,False,False
+227-9fd8301ac24fb88e65d9d7cd1dd1b1ec-1,,227,9fd8301ac24fb88e65d9d7cd1dd1b1ec,ʔaƚipaŋpaŋ,ʔaƚipaŋpaŋ,,,ogawa1933,4230,,,,butterfly ([Ogawa 1934](Source#cldf:ogawa1933)),False,False
+227-5c7dd1bc038900841230c3b3cc4a5f92-1,,227,5c7dd1bc038900841230c3b3cc4a5f92,ʔcak,ʔcak,,,fey1986,4478,,,,"ripe, edible; cooked, done",False,False
+227-bb88b6c0e6be4c6ef81841dde4445e50-1,,227,bb88b6c0e6be4c6ef81841dde4445e50,ʔdef,ʔdef,,,fey1986,4459,,,,spread out over the whole area,False,False
+227-938fee41e7d3308310f87248ef975956-1,,227,938fee41e7d3308310f87248ef975956,ʔdef,ʔdef,,,fey1986,4456,,,,to close,False,False
+227-fdd828599da0093f3611933c73ff9bdc-1,,227,fdd828599da0093f3611933c73ff9bdc,ʔetol,ʔetol,,,fey1986,4426,,,,"sexual arousal, sexual passion",False,False
+227-974b1e06db3795914d7de139ab34ab2a-1,,227,974b1e06db3795914d7de139ab34ab2a,ʔi,ʔi,,,fey1986,,,,,an untranslatable particle at the end of a dependent clause,False,False
+227-add76a7cc555d94424895da2077c6e27-1,,227,add76a7cc555d94424895da2077c6e27,ʔilos,ʔilos,,,fey1986,4548,,,,toilet paper; anything used for wiping,False,False
+227-dcc4baa432cdbecf52c85a613de42331-1,,227,dcc4baa432cdbecf52c85a613de42331,ʔinap,ʔinap,,,fey1986,4535,,,,"jealousy, be jealous",False,False
+227-288d2ad77da2d9daf90b6c27c4b5c6a5-1,,227,288d2ad77da2d9daf90b6c27c4b5c6a5,ʔisʔis,ʔisʔis,,,fey1986,12784,,,,to shave (referring to beard or hair),False,False
+227-33fdc84cc783217f808a7e1129f5b7ae-1,,227,33fdc84cc783217f808a7e1129f5b7ae,ʔmin,ʔmin,,,fey1986,4446,,,,complete; all; every one included,False,False
+227-89dc848ce01e1065264422072f34fa5c-1,,227,89dc848ce01e1065264422072f34fa5c,ʔoaŋ,ʔoaŋ,,,fey1986,4619,,,,to howl; high-pitched sound of a dog,False,False
+227-d782a6592e5271e67455154c54252c87-1,,227,d782a6592e5271e67455154c54252c87,ʔokot,ʔokot,,,fey1986,,,,,"huddle, as when cold",False,False
+227-271409a039c90455cd9b9e0c93682b44-1,,227,271409a039c90455cd9b9e0c93682b44,ʔokot,ʔokot,,,fey1986,4651,,,,"to huddle, as when cold",False,False
+227-b9ad632059541c051c2cdcaccbcf3ac9-1,,227,b9ad632059541c051c2cdcaccbcf3ac9,ʔoniŋ,ʔoniŋ,,,fey1986,4646,,,,"dirt, soil of clothing or skin",False,False
+227-23678db5efde9ab46bce8c23a6d91b50-1,,227,23678db5efde9ab46bce8c23a6d91b50,ʔorad,ʔorad,,,fey1986,4779,,,,rain,False,False
+227-e155e1bb4a9c38e3baf90637ab7865df-1,,227,e155e1bb4a9c38e3baf90637ab7865df,ʔorip,ʔorip,,,fey1986,4636,,,,life,False,False
+227-3406f7eba92ac2c244e65e7daa1face1-1,,227,3406f7eba92ac2c244e65e7daa1face1,ʔosŋet,ʔosŋet,,,fey1986,4751,,,,an expression of anger,False,False
+227-271409a039c90455cd9b9e0c93682b44-2,,227,271409a039c90455cd9b9e0c93682b44,ʔotkok,ʔotkok,,,fey1986,,,,,"to huddle, as when cold",False,False
+227-dc61406b3dbceb30c3055361e850f20a-1,,227,dc61406b3dbceb30c3055361e850f20a,ʔowal,ʔowal,,,fey1986,,,,,pry with a crowbar,False,False
+227-70a1887c7081c3a89935db82e7f07401-1,,227,70a1887c7081c3a89935db82e7f07401,ʔoway,ʔoway,,,fey1986,4614,,,,"reeds made from a plant that grows in the mountains; plant used in tying together poles, furniture, baskets",False,False
+227-5755baa7d106a26e32839a0876f04f3e-1,,227,5755baa7d106a26e32839a0876f04f3e,ʔoŋto,ʔoŋto,,,fey1986,,True,,,pipe for smoking,False,False
+227-83368f29e6d092aacef9e4b10b0185ab-1,,227,83368f29e6d092aacef9e4b10b0185ab,ʔpi,ʔpi,,,fey1986,,,,,hem (< *),False,False
+227-dfa4e826dfefe4a09a55f4d39b2818e5-1,,227,dfa4e826dfefe4a09a55f4d39b2818e5,ʔtah,ʔtah,,,fey1986,4422,,,,chaff,False,False
+227-8df018c31b60b39f8262af543e89bf54-1,,227,8df018c31b60b39f8262af543e89bf54,ʔtot,ʔtot,,,fey1986,4497,,,,to pass gas from bloating,False,False
+227-894701f6859a9d5c3c045fd6f355dbf5-1,,227,894701f6859a9d5c3c045fd6f355dbf5,ʔuƚuq,ʔuƚuq,,,fey1986,4723,,,,beads,False,False
+227-894701f6859a9d5c3c045fd6f355dbf5-2,,227,894701f6859a9d5c3c045fd6f355dbf5,ʔuɬuq,ʔuɬuq,,,tsuchida1976,5818,,,,beads ([Tsuchida 1976](Source#cldf:tsuchida1976)),False,False
+227-50f8b6c98b0f9a271a562632405ae63d-1,,227,50f8b6c98b0f9a271a562632405ae63d,ʔəkuŋ,ʔəkuŋ,,,fey1986,4432,,,,owl,False,False
+227-f3cb6f1e060470759dc389dff7da0c2b-1,,227,f3cb6f1e060470759dc389dff7da0c2b,ʔəmu,ʔəmu,,,fey1986,6686,,,,"New Year’s cake, made of sweet sticky rice",False,False
+19260-b3816433a51c4839aac6ebfdc16faa49-1,,19260,b3816433a51c4839aac6ebfdc16faa49,alunah,alunah,,,ogawa1933;ferrell1979,7226,,,,large variety of ant,False,False
+19260-c23946c050885b2de6860f47f2bf6787-1,,19260,c23946c050885b2de6860f47f2bf6787,ano-cila,ano-cila,,,ogawa1933;ferrell1979,6709,,,,tomorrow,False,False
+19260-c23946c050885b2de6860f47f2bf6787-2,,19260,c23946c050885b2de6860f47f2bf6787,anu-tsila,anu-tsila,,,ogawa1933;ferrell1979,6709,,,,tomorrow,False,False
+19260-ce4cdff7b632d3367ccdb7626fb540f7-1,,19260,ce4cdff7b632d3367ccdb7626fb540f7,ceŋet,ceŋet,,,ogawa1933;ferrell1979,9538,,,,tick (insect),False,False
+19260-93befa5dd7e2f43be962b4c792d0a9d1-1,,19260,93befa5dd7e2f43be962b4c792d0a9d1,cila sato,cila sato,,,ogawa1933;ferrell1979,6709,,,,next day,False,False
+19260-c725f898abdbcef5a53dda94af17b755-1,,19260,c725f898abdbcef5a53dda94af17b755,cila-cila,cila-cila,,,ogawa1933;ferrell1979,6709,,,,frequently,False,False
+19260-98e89bbbb4878ec0cc7833f0f91276c2-1,,19260,98e89bbbb4878ec0cc7833f0f91276c2,falah,falah,,,ogawa1933;ferrell1979,652,,,,ember,False,False
+19260-eac9e8dd8575f4c7831f1f6a72607126-1,,19260,eac9e8dd8575f4c7831f1f6a72607126,ina-cila,ina-cila,,,ogawa1933;ferrell1979,6709,,,,yesterday,False,False
+19260-d2d3c654dc9745baf2827054318ef601-1,,19260,d2d3c654dc9745baf2827054318ef601,irus,irus,,,ogawa1933;ferrell1979,4532,,,,wooden spoon,False,False
+19260-7f830cd731b62521f8d33b75203a2f30-1,,19260,7f830cd731b62521f8d33b75203a2f30,kanuʔus,kanuʔus,,,ogawa1933;ferrell1979,7274,,,,"fingernail, claw",False,False
+19260-06a47394f64ba2bbb25d10867fff08ba-1,,19260,06a47394f64ba2bbb25d10867fff08ba,kasuy,kasuy,,,ogawa1933;ferrell1979,7794,,,,tree; firewood,False,False
+19260-97997986dfc905c6fee9d5c9628ac525-1,,19260,97997986dfc905c6fee9d5c9628ac525,kawkaw,kawkaw,,,ogawa1933;ferrell1979,7119,,,,sickle,False,False
+19260-ea4169bf81d6ea9bed48491c2cb8b3ed-1,,19260,ea4169bf81d6ea9bed48491c2cb8b3ed,laviʔi,laviʔi,,,ogawa1933;ferrell1979,4806,,,,"evening, night",False,False
+19260-e2dee36945e1dbd149392438ad915917-1,,19260,e2dee36945e1dbd149392438ad915917,likat,likat,,,ogawa1933;ferrell1979,7276,,,,"light, ray; lamp",False,False
+19260-27a3cb53318b47c03e85e60d25eb5313-1,,19260,27a3cb53318b47c03e85e60d25eb5313,likat nu tsiɬal,likat nu tsiɬal,,,ogawa1933;ferrell1979,7276,,,,ray of sunlight,False,False
+19260-c03ca69903e6fe03b5df4ec664cc6021-1,,19260,c03ca69903e6fe03b5df4ec664cc6021,mi-palu,mi-palu,,,ogawa1933;ferrell1979,7422,,,,to fight with fists,False,False
+19260-c68311a9939bd5ac53ef6cc5dc429475-1,,19260,c68311a9939bd5ac53ef6cc5dc429475,mi-patsuk,mi-patsuk,,,ogawa1933;ferrell1979,11213,,,,to stab,False,False
+19260-a0d4fb628434dd3b931c48d98f302fab-1,,19260,a0d4fb628434dd3b931c48d98f302fab,mi-taqis,mi-taqis,,,ogawa1933;ferrell1979,1997,,,,"to sew (, )",False,False
+19260-24cb9ef496c704f67e3646836cfd4494-1,,19260,24cb9ef496c704f67e3646836cfd4494,mi-ɬaŋuy,mi-ɬaŋuy,,,ogawa1933;ferrell1979,8380,,,,to swim,False,False
+19260-2feaaf89c21770ea5c21196bc33848dd-1,,19260,2feaaf89c21770ea5c21196bc33848dd,sa-qaɬev,sa-qaɬev,,,ogawa1933;ferrell1979,7258,,,,door,False,False
+19260-7276b758523ee3a7515d54e5c82d0996-1,,19260,7276b758523ee3a7515d54e5c82d0996,tevun,tevun,,,ogawa1933;ferrell1979,2050,,,,well (water source),False,False
+19260-ebd556e6dfc99dbed29675ce1c6c68e5-1,,19260,ebd556e6dfc99dbed29675ce1c6c68e5,tsiɬal,tsiɬal,,,ogawa1933;ferrell1979,5287,,,,sun,False,False
+19260-0f3e030df47b709f4bd2ef62f37b7f57-1,,19260,0f3e030df47b709f4bd2ef62f37b7f57,tumus,tumus,,,ogawa1933;ferrell1979,2119,,,,head louse,False,False
+19260-37c24a3158dc6f1aab7f6398e8cf5f70-1,,19260,37c24a3158dc6f1aab7f6398e8cf5f70,vaŋes,vaŋes,,,ogawa1933;ferrell1979,7227,,,,skin,False,False
+19260-e1fb5c8d0d9e3ef832529d75dd827e7a-1,,19260,e1fb5c8d0d9e3ef832529d75dd827e7a,ɬa-ɬintaq,ɬa-ɬintaq,,,ogawa1933;ferrell1979,10104,,,,mountain leech,False,False
+19260-e386df9ee22e271da0b7d489447870ff-1,,19260,e386df9ee22e271da0b7d489447870ff,ɬihiv,ɬihiv,,,ogawa1933;ferrell1979,7123,,,,cave,False,False
+19260-c865acb01b6639aa74f4a49fda760445-1,,19260,c865acb01b6639aa74f4a49fda760445,ɬuka,ɬuka,,,ogawa1933;ferrell1979,3707,,,,"wound, injury",False,False
+19260-3f93c3611b7123049adf61c99de5332c-1,,19260,3f93c3611b7123049adf61c99de5332c,ɬuqus nu ukak,ɬuqus nu ukak,,,ogawa1933;ferrell1979,7124,,,,marrow (lit. ‘marrow of the bones’),False,False
+19547-a82fd95db10ff25dfad39f07372ebe37-1,,19547,a82fd95db10ff25dfad39f07372ebe37,ma-simdim,ma-simdim,,,,7569,,,,dark,False,False
+1087-d98bf5834ee1355150f76ff850da6612-1,,1087,d98bf5834ee1355150f76ff850da6612,-ʔu,-ʔu,,,tsuchida1976,8769,,,,1sg genitive,False,False
+1087-f308b616329f9b1aa7437e48e40f7bed-1,,1087,f308b616329f9b1aa7437e48e40f7bed,akʔi,akʔi,,,tsuchida1976,6552,,,,grandfather,False,False
+1087-0de959beaa82daa7df6ef2286d071a6d-1,,1087,0de959beaa82daa7df6ef2286d071a6d,amó,amó,,,tsuchida1976,134,,,,father,False,False
+1087-95d81d92a91d9bcb752344c84577fe10-1,,1087,95d81d92a91d9bcb752344c84577fe10,baʔi,baʔi,,,szakos1993,6438,,,,grandmother ([Szakos 1993](Source#cldf:szakos1993)),False,False
+1087-41b400e8245cdc3ac003487b7780f5af-1,,1087,41b400e8245cdc3ac003487b7780f5af,bonə,bonə,,,tsuchida1976,8027,,,,to eat,False,False
+1087-7659182992ed205987aad96e00094e92-1,,1087,7659182992ed205987aad96e00094e92,borcə,borcə,,,tsuchida1976,7720,,,,to bite,False,False
+1087-31ba888f8bf9110c4a76466d9168c44e-1,,1087,31ba888f8bf9110c4a76466d9168c44e,c<m>uhu,c<m>uhu,,,tsuchida1976,2122,,,,to roast right on the fire,False,False
+1087-32478ef751ab0a81974a3aa8569607b9-1,,1087,32478ef751ab0a81974a3aa8569607b9,caʔi,caʔi,,,tsuchida1976,6611,,,,dirty,False,False
+1087-c01a2057ed2e71970b125e72ae2f1311-1,,1087,c01a2057ed2e71970b125e72ae2f1311,cfuʔo,cfuʔo,,,tsuchida1976,1106,,,,stomach,False,False
+1087-9460370bb0ca1c98a779b1bcc6861c2c-1,,1087,9460370bb0ca1c98a779b1bcc6861c2c,chumu,chumu,,,tsuchida1976,7456,,,,water,False,False
+1087-c91052e204ca5d86be3d47bc28df52a5-1,,1087,c91052e204ca5d86be3d47bc28df52a5,cmoi,cmoi,,,tsuchida1976,6567,,,,the Formosan black bear,False,False
+1087-2817c8f92c04fd83fcae96457f1fc366-1,,1087,2817c8f92c04fd83fcae96457f1fc366,co-cvo,co-cvo,,,tsuchida1976,2025,,,,laugh; to laugh,False,False
+1087-e64d7fff8a4b9e1e6400ac1776960467-1,,1087,e64d7fff8a4b9e1e6400ac1776960467,cou,cou,,,tsuchida1976,2014,,,,"person, human being",False,False
+1087-17d965747c701d6ffb406cad0f4265dc-1,,1087,17d965747c701d6ffb406cad0f4265dc,covhi,covhi,,,tsuchida1976,6634,,,,far,False,False
+1087-3c68cbe461787ba38509df85e731f1a6-1,,1087,3c68cbe461787ba38509df85e731f1a6,cronə,cronə,,,tsuchida1976,7589,,,,road,False,False
+1087-64828f852a28aff0bd972ed8291502e0-1,,1087,64828f852a28aff0bd972ed8291502e0,cucʔu,cucʔu,,,tsuchida1976,6708,,,,"ginger, Zingiber officinale",False,False
+1087-0dc94d985a7da19f3dfa2a03d1eff70e-1,,1087,0dc94d985a7da19f3dfa2a03d1eff70e,czou,czou,,,tsuchida1976,2094,,,,kind of tasty river fish,False,False
+1087-559209cb62f4918958e8157aa1389fdc-1,,1087,559209cb62f4918958e8157aa1389fdc,cəfə,cəfə,,,tsuchida1976,4137,,,,deadfall trap to catch rats,False,False
+1087-a57fc812a9521b8c0ede9a2724351a55-1,,1087,a57fc812a9521b8c0ede9a2724351a55,cərhə,cərhə,,,tsuchida1976,2143,,,,bone,False,False
+1087-77236776bd7c34e9b9943ff9971d382d-1,,1087,77236776bd7c34e9b9943ff9971d382d,cʔosə,cʔosə,,,tsuchida1976,6682,,,,camphor laurel: Cinnamomum camphora,False,False
+1087-cdb319c5776acf3f088564228af8c4a8-1,,1087,cdb319c5776acf3f088564228af8c4a8,e-pri,e-pri,,,tsuchida1976,8112,,,,to choose,False,False
+1087-30056e1cab7a61d256fc8edd970d14f5-1,,1087,30056e1cab7a61d256fc8edd970d14f5,eimo,eimo,,,tsuchida1976,7384,,,,five,False,False
+1087-acab8a08d87398bb78bcb3aa85d07336-1,,1087,acab8a08d87398bb78bcb3aa85d07336,eipo-psoh-i,eipo-psoh-i,,,tsuchida1976,6646,,,,twice,False,False
+1087-81fd830c85363675edb98d2879916d8c-1,,1087,81fd830c85363675edb98d2879916d8c,es-a,es-a,,,tsuchida1976,12722,,,,boundary,False,False
+1087-b8a9f715dbb64fd5c56e7783c6820a61-1,,1087,b8a9f715dbb64fd5c56e7783c6820a61,euso,euso,,,tsuchida1976,7874,,,,two,False,False
+1087-c9c6922e73d8f46eff9b018823948d81-1,,1087,c9c6922e73d8f46eff9b018823948d81,eutuka,eutuka,,,tsuchida1976,6586,,,,"rabbit, hare",False,False
+1087-5c7772433820420a3745fa3576ad8428-1,,1087,5c7772433820420a3745fa3576ad8428,eʔuho,eʔuho,,,tsuchida1976,6585,,,,clouded leopard,False,False
+1087-56b6195d5fbf06236990f574cbed14cc-1,,1087,56b6195d5fbf06236990f574cbed14cc,fahri,fahri,,,tsuchida1976,,,,,cypress (considered best for making boards),False,False
+1087-22af645d1859cb5ca6da0c484f1f37ea-1,,1087,22af645d1859cb5ca6da0c484f1f37ea,farv-a,farv-a,,,tsuchida1976,645,,,,new,False,False
+1087-5de560dfbd3111197969fd3b0e9f0d73-1,,1087,5de560dfbd3111197969fd3b0e9f0d73,farŋə,farŋə,,,tsuchida1976,9176,,,,rib,False,False
+1087-0a840ef45467fb3932dbf2c2896c5cbf-1,,1087,0a840ef45467fb3932dbf2c2896c5cbf,fatu,fatu,,,tsuchida1976,6485,,,,stone,False,False
+1087-c387f70f58691d0dca74ddd3636393a4-1,,1087,c387f70f58691d0dca74ddd3636393a4,fkorə,fkorə,,,tsuchida1976,611,,,,a plant: Smilax china,False,False
+1087-0a79d67595d64edde2afa2a77fe37791-1,,1087,0a79d67595d64edde2afa2a77fe37791,fkuu,fkuu,,,tsuchida1976,1681,,,,a star visible in the twelfth lunar month: the Dipper,False,False
+1087-b7383e7f37706df3edc73f0f93242943-1,,1087,b7383e7f37706df3edc73f0f93242943,frohe,frohe,,,tsuchida1976,1533,,,,"moon, month",False,False
+1087-86f9ca9cd7c73d15a09a5d522545e61b-1,,1087,86f9ca9cd7c73d15a09a5d522545e61b,frəʔə,frəʔə,,,tsuchida1976,965,,,,domesticated pig,False,False
+1087-6988aeab7def3d1a4d0ae231a144db0b-1,,1087,6988aeab7def3d1a4d0ae231a144db0b,fsi-fsi,fsi-fsi,,,tsuchida1976,6651,,,,pubic hair,False,False
+1087-4b37cca76ab68b7ff0dff19524bc7082-1,,1087,4b37cca76ab68b7ff0dff19524bc7082,fsoi,fsoi,,,szakos1993,7070,,,,"a plant with a root like a sweet potato, formerly eaten by the Tsou ([Szakos 1993](Source#cldf:szakos1993))",False,False
+1087-d3b6d998f96857c5c47187685ecfc79d-1,,1087,d3b6d998f96857c5c47187685ecfc79d,fsu,fsu,,,tsuchida1976,1797,,,,hunting bow,False,False
+1087-25bf1ae610ce85e7036ab89b2ba91a9d-1,,1087,25bf1ae610ce85e7036ab89b2ba91a9d,fuzu,fuzu,,,tsuchida1976,441,,,,wild pig,False,False
+1087-257ac4a3408e23f9484d4cbc43312fa3-1,,1087,257ac4a3408e23f9484d4cbc43312fa3,fŋosə,fŋosə,,,tsuchida1976,7114,,,,a tree: Melia azedarach,False,False
+1087-96e89a298e0a9f469b9ae458d6afae9f-1,,1087,96e89a298e0a9f469b9ae458d6afae9f,fŋuu,fŋuu,,,tsuchida1976,,,,,head,False,False
+1087-96e89a298e0a9f469b9ae458d6afae9f-2,,1087,96e89a298e0a9f469b9ae458d6afae9f,fŋúu,fŋúu,,,tsuchida1976,12775,,,,head,False,False
+1087-7033cc3ffe32d2068ae5fff2bc616652-1,,1087,7033cc3ffe32d2068ae5fff2bc616652,fərsə,fərsə,,,tsuchida1976,950,,,,husked rice,False,False
+1087-8c8c4367bbabd0ff176950c82a2b39df-1,,1087,8c8c4367bbabd0ff176950c82a2b39df,fʔiri,fʔiri,,,tsuchida1976,,,,,goiter,False,False
+1087-e63b10d0069a7ce68aea7cb964d1f3ae-1,,1087,e63b10d0069a7ce68aea7cb964d1f3ae,fʔuhu,fʔuhu,,,tsuchida1976,9177,,,,back (anat.),False,False
+1087-43e04869280cb29260f75c535d8d9eb2-1,,1087,43e04869280cb29260f75c535d8d9eb2,hehŋe,hehŋe,,,tsuchida1976,4722,,,,tree with sticky fruits: Cordia myxa,False,False
+1087-73bbd566536e2c09568defc61f5b9f48-1,,1087,73bbd566536e2c09568defc61f5b9f48,hici,hici,,,tsuchida1976,4212,,,,leather,False,False
+1087-89f23dba6d6797c24b9477e66afd5772-1,,1087,89f23dba6d6797c24b9477e66afd5772,hicu,hicu,,,tsuchida1976,4207,,,,"spirit, god",False,False
+1087-05c8d50c1e798a7f1e9251065156244b-1,,1087,05c8d50c1e798a7f1e9251065156244b,hio-rapo,hio-rapo,,,tsuchida1976,8157,,,,seeds for sowing,False,False
+1087-e4294c299d1a0c809b4362cbc3cee7e6-1,,1087,e4294c299d1a0c809b4362cbc3cee7e6,hipsi,hipsi,,,tsuchida1976,8860,,,,"thin, flat",False,False
+1087-24cff31b6c5cf502b2bd1d14ec8be25d-1,,1087,24cff31b6c5cf502b2bd1d14ec8be25d,hisi,hisi,,,tsuchida1976,6602,,,,"tooth, tusk",False,False
+1087-be5d5d37542d75f93a87094459f76678-1,,1087,be5d5d37542d75f93a87094459f76678,ho,ho,,,tsuchida1976,3652,,,,and,False,False
+1087-813f8ce580f276558ce9e5093468b1ab-1,,1087,813f8ce580f276558ce9e5093468b1ab,hos-a,hos-a,,,tsuchida1976,8159,,,,village,False,False
+1087-e50081b0de0be206cd443d20094d3894-1,,1087,e50081b0de0be206cd443d20094d3894,hu-m-cói,hu-m-cói,,,tsuchida1976,37,,,,dead man,False,False
+1087-8b99308ec860f405c6ae69cbbbf5ea1c-1,,1087,8b99308ec860f405c6ae69cbbbf5ea1c,hup-a,hup-a,,,tsuchida1976,4249,,,,hunting territory,False,False
+1087-49fc0f0e011efbcb8b9ac65d361a3cc9-1,,1087,49fc0f0e011efbcb8b9ac65d361a3cc9,həhŋə,həhŋə,,,tsuchida1976,4243,,,,a tree: Cordia sp.,False,False
+1087-0b18a3d7b9c43ff1750d2baa4606b8d0-1,,1087,0b18a3d7b9c43ff1750d2baa4606b8d0,ima,ima,,,tsuchida1976,12644,,,,drink,False,False
+1087-6ee6a213cb02554a63b1867143572e70-1,,1087,6ee6a213cb02554a63b1867143572e70,inó,inó,,,tsuchida1976,2887,,,,mother,False,False
+1087-13c6ec4d637abf025245ea70999caa6f-1,,1087,13c6ec4d637abf025245ea70999caa6f,kuzo,kuzo,,,tsuchida1976,6642,,,,"bad; not like, not want; not do gladly; sickness",False,False
+1087-eeb477f75c682200ead810cbe0d31c55-1,,1087,eeb477f75c682200ead810cbe0d31c55,luhŋu,luhŋu,,,tsuchida1976,3539,,,,rice mortar,False,False
+1087-0d37b855efc1eedf868d2cc8f180d5db-1,,1087,0d37b855efc1eedf868d2cc8f180d5db,m-aro,m-aro,,,tsuchida1976,7787,,,,to take,False,False
+1087-81b63b9d54b303edeaf9765a6915ee13-1,,1087,81b63b9d54b303edeaf9765a6915ee13,m-cói,m-cói,,,tsuchida1976,37,,,,die,False,False
+1087-97a9bccc3dd6254bd19760d42178ace9-1,,1087,97a9bccc3dd6254bd19760d42178ace9,m-eimo-hʉ,m-eimo-hʉ,,,tsuchida1976,7401,,,,fifty,False,False
+1087-8ce4fe6bc0847e53024f01c9eae36724-1,,1087,8ce4fe6bc0847e53024f01c9eae36724,m-imo,m-imo,,,tsuchida1976,12645,,,,to drink,False,False
+1087-5005b2813b1c0ef1c9cce95770a94ae6-1,,1087,5005b2813b1c0ef1c9cce95770a94ae6,"m-irʔi, riʔ-a",m-irʔi,,,tsuchida1976,2956,,,,thresh by scraping with the soles of one's feet,False,False
+1087-5005b2813b1c0ef1c9cce95770a94ae6-2,,1087,5005b2813b1c0ef1c9cce95770a94ae6,"m-irʔi, riʔ-a",riʔ-a,,,tsuchida1976,2956 4576,,,,thresh by scraping with the soles of one's feet,False,False
+1087-a119f2cd553327376d24b82e01fae355-1,,1087,a119f2cd553327376d24b82e01fae355,m-oo-tro,m-oo-tro,,,tsuchida1976,6679,,,,to wait,False,False
+1087-e04ee73bf3d84733e0daddcecd8440c0-1,,1087,e04ee73bf3d84733e0daddcecd8440c0,m-oŋsi,m-oŋsi,,,tsuchida1976,7773,,,,"to cry, weep",False,False
+1087-ab389edaabf8d841f5719d0cf64006a3-1,,1087,ab389edaabf8d841f5719d0cf64006a3,m-pusku,m-pusku,,,tsuchida1976,6647,,,,twenty,False,False
+1087-99d5cc35762fb03accd8411db756476c-1,,1087,99d5cc35762fb03accd8411db756476c,m-vore,m-vore,,,tsuchida1976,5968,,,,dry in the sun,False,False
+1087-b589d382e27bd5e3265a1c7beaa8cbea-1,,1087,b589d382e27bd5e3265a1c7beaa8cbea,m-əchə,m-əchə,,,tsuchida1976,4788,,,,to rain,False,False
+1087-f19bd0844e53369373385609e28dbf84-1,,1087,f19bd0844e53369373385609e28dbf84,mcoo,mcoo,,,tsuchida1976,8601,,,,eye,False,False
+1087-743a2ea2f21ad2dbea205b4cb29035f0-1,,1087,743a2ea2f21ad2dbea205b4cb29035f0,me-ahʔo,me-ahʔo,,,tsuchida1976,183,,,,give birth,False,False
+1087-fc889ffa1fd1d86fbc52975b8aacd7bc-1,,1087,fc889ffa1fd1d86fbc52975b8aacd7bc,mi-rapo,mi-rapo,,,tsuchida1976,8157,,,,to sow,False,False
+1087-92e32a5d49cac26285a142267b78e91e-1,,1087,92e32a5d49cac26285a142267b78e91e,mici,mici,,,tsuchida1976,6818,,,,a plant: Solanum nigrum,False,False
+1087-b65320d7f3577e2f088eb9d52314c971-1,,1087,b65320d7f3577e2f088eb9d52314c971,mo-cmo,mo-cmo,,,szakos1993,7685,,,,"the others, the rest ([Szakos 1993](Source#cldf:szakos1993))",False,False
+1087-2be27713546bb18cc4859afa187516ce-1,,1087,2be27713546bb18cc4859afa187516ce,mo-cmo cou,mo-cmo cou,,,tsuchida1976,7685,,,,"someone else, another person",False,False
+1087-5b854af42926c0bf725c5be826c18e1b-1,,1087,5b854af42926c0bf725c5be826c18e1b,mo-mo,mo-mo,,,tsuchida1976,4687,,,,work in the fields,False,False
+1087-8e64631741eced488bfd1517836a2d57-1,,1087,8e64631741eced488bfd1517836a2d57,moh-rovcu,moh-rovcu,,,tsuchida1976,7039,,,,to flow downstream,False,False
+1087-7bc30403a0d3bd325c9a8b6604c77377-1,,1087,7bc30403a0d3bd325c9a8b6604c77377,moŋoi,moŋoi,,,tsuchida1976,9147,,,,"to leave, go away, depart",False,False
+1087-b1b2a8d5bac254c86bc8194e550c5717-1,,1087,b1b2a8d5bac254c86bc8194e550c5717,mu-ʔrici,mu-ʔrici,,,tsuchida1976,7213,,,,to peel,False,False
+1087-8daafa8a9a49e82d59d9dd106f6f6b22-1,,1087,8daafa8a9a49e82d59d9dd106f6f6b22,mua-rovcu,mua-rovcu,,,tsuchida1976,7039,,,,to blow downhill,False,False
+1087-5ae5eb41baf86b8f3f18f626c8214ea1-1,,1087,5ae5eb41baf86b8f3f18f626c8214ea1,mə-ʔho,mə-ʔho,,,tsuchida1976,3173,,,,to hit the mark,False,False
+1087-0110a762e6f9f5fdfc08afbd23202a0a-1,,1087,0110a762e6f9f5fdfc08afbd23202a0a,na-ʔo,na-ʔo,,,tsuchida1976,90,,,,"1sg., I",False,False
+1087-f52b5e449a2303c031a0c3a1109360bf-1,,1087,f52b5e449a2303c031a0c3a1109360bf,nomə,nomə,,,tsuchida1976,2361,,,,six,False,False
+1087-ff6cd4a8530d103297f5782f9aaf7134-1,,1087,ff6cd4a8530d103297f5782f9aaf7134,nunu,nunu,,,ferrell1969,7789,,,,female breast ([Ferrell 1969](Source#cldf:ferrell1969)),False,False
+1087-534735884d341071762ede7af01c53e8-1,,1087,534735884d341071762ede7af01c53e8,o-p-cói,o-p-cói,,,tsuchida1976,55,,,,kill,False,False
+1087-da613d0c619cade192259d3252701966-1,,1087,da613d0c619cade192259d3252701966,o-psoh-i,o-psoh-i,,,tsuchida1976,6646,,,,go twice,False,False
+1087-98406d00f587d055bed0fcb32b72f863-1,,1087,98406d00f587d055bed0fcb32b72f863,oo-thom-ə,oo-thom-ə,,,tsuchida1976,5522,,,,to taste,False,False
+1087-da8c9392e48c7cf903419a1e7103f9a2-1,,1087,da8c9392e48c7cf903419a1e7103f9a2,oru,oru,,,tsuchida1976,4373,,,,type of bamboo,False,False
+1087-b8d4ae38740680105a1df4f1d28b6cd5-1,,1087,b8d4ae38740680105a1df4f1d28b6cd5,p-ema (< *pa-ima),p-ema,,,tsuchida1976,12644,,,,cause to drink,False,False
+1087-65c2192767dda8e6188c8c97ba3a986a-1,,1087,65c2192767dda8e6188c8c97ba3a986a,pai,pai,,,tsuchida1976,7675,,,,rice plant; unhusked rice,False,False
+1087-720f13b4497e27b45383054262de7551-1,,1087,720f13b4497e27b45383054262de7551,pau,pau,,,tsuchida1976,11338,,,,"gall, gall bladder",False,False
+1087-2feaaf89c21770ea5c21196bc33848dd-1,,1087,2feaaf89c21770ea5c21196bc33848dd,phi-phiŋi,phi-phiŋi,,,tsuchida1976,7822,,,,door,False,False
+1087-e4ca38ae9085aae3e6c63c2b3ae60f39-1,,1087,e4ca38ae9085aae3e6c63c2b3ae60f39,pnoy,pnoy,,,tsuchida1976,8656,,,,turtledove,False,False
+1087-345efe4d31c29d958eaa9f68d09e87b1-1,,1087,345efe4d31c29d958eaa9f68d09e87b1,pono,pono,,,tsuchida1976,6474,,,,shoot with a bow,False,False
+1087-294d016a7232a375a7fce3cd5fe31fc2-1,,1087,294d016a7232a375a7fce3cd5fe31fc2,prisi-a,prisi-a,,,tsuchida1976,12715,,,,taboo,False,False
+1087-015f28b9df1bdd36427dd976fb73b29d-1,,1087,015f28b9df1bdd36427dd976fb73b29d,puzu,puzu,,,tsuchida1976,5036,,,,fire,False,False
+1087-24e1333819866adf99f72bf209cfd354-1,,1087,24e1333819866adf99f72bf209cfd354,recŋi,recŋi,,,tsuchida1976,6648,,,,pigeon peas,False,False
+1087-681a5d0833f15169a2521eb1d1226138-1,,1087,681a5d0833f15169a2521eb1d1226138,reu-vtívti,reu-vtívti,,,tsuchida1976,6003,,,,"move tail or ears (carabao, dog, etc.)",False,False
+1087-a6f83165c0223c37e459d1b4bd902e4e-1,,1087,a6f83165c0223c37e459d1b4bd902e4e,rici,rici,,,tsuchida1976,7213,,,,peelings of tubers,False,False
+1087-e6f6362248805a36c61d205dbc6f4076-1,,1087,e6f6362248805a36c61d205dbc6f4076,riʔm-a,riʔm-a,,,tsuchida1976,6575,,,,seek,False,False
+1087-63a9f0ea7bb98050796b649e85481845-1,,1087,63a9f0ea7bb98050796b649e85481845,rmisi,rmisi,,,tsuchida1976,6654,,,,root,False,False
+1087-c4e5d930209dc9e872e7c54df2c89a78-1,,1087,c4e5d930209dc9e872e7c54df2c89a78,roi,roi,,,tsuchida1976,6641,,,,"insect, worm",False,False
+1087-3343e05e36ea7bed9c6919aea23f455d-1,,1087,3343e05e36ea7bed9c6919aea23f455d,rongo-sngusngu,rongo-sngusngu,,,tsuchida1976,8598,,,,to snore,False,False
+1087-510785f3377e0ba2410bec392b502555-1,,1087,510785f3377e0ba2410bec392b502555,rsəə,rsəə,,,tsuchida1976,7667,,,,tears ([Tsuchida 1976](Source#cldf:tsuchida1976)),False,False
+1087-f9afa45f8d44b57c825be3df93d6c384-1,,1087,f9afa45f8d44b57c825be3df93d6c384,rtuu,rtuu,,,tsuchida1976,6629,,,,loquat tree and fruit: Eriobotrya deflexa,False,False
+1087-108971682b948019c47f3c2a8908d188-1,,1087,108971682b948019c47f3c2a8908d188,ruo-vri,ruo-vri,,,tsuchida1976,5996,,,,"come back, return",False,False
+1087-a570860e69b6566526bd94b9537ec16a-1,,1087,a570860e69b6566526bd94b9537ec16a,ruru,ruru,,,tsuchida1976,7542,,,,shin bone,False,False
+1087-24cb9ef496c704f67e3646836cfd4494-1,,1087,24cb9ef496c704f67e3646836cfd4494,ruu-hŋuzu,ruu-hŋuzu,,,tsuchida1976,8380,,,,to swim,False,False
+1087-81ff444c2eacfaa7a189aba57c8fdac7-1,,1087,81ff444c2eacfaa7a189aba57c8fdac7,rvorə,rvorə,,,tsuchida1976,6583,,,,flying squirrel,False,False
+1087-bac9cfad0108963d6608dadd728f9109-1,,1087,bac9cfad0108963d6608dadd728f9109,rəsə,rəsə,,,tsuchida1976,4660,,,,upper garment,False,False
+1087-5939ab15c98a6a9c1753e7eafd6a7dad-1,,1087,5939ab15c98a6a9c1753e7eafd6a7dad,s<m>orəcə,s<m>orəcə,,,tsuchida1976,8213,,,,tie tightly,False,False
+1087-c785e1ed2950e3e36b1e2ca01f299a54-1,,1087,c785e1ed2950e3e36b1e2ca01f299a54,sio ~ sizo,sio ~ sizo,,,tsuchida1976,9164,,,,nine,False,False
+1087-bb7409e82cb01b88edc816a6b2f3ec7d-1,,1087,bb7409e82cb01b88edc816a6b2f3ec7d,skuu,skuu,,,tsuchida1976,5289,,,,necklace,False,False
+1087-2da62ad3e18389c0a68653473dd8a26d-1,,1087,2da62ad3e18389c0a68653473dd8a26d,sroŋə,sroŋə,,,tsuchida1976,7523,,,,pine tree,False,False
+1087-d39f3967327daee70fac2431efa0d93d-1,,1087,d39f3967327daee70fac2431efa0d93d,suu,suu,,,tsuchida1976,5463,,,,thou,False,False
+1087-3e88197d1da226ad4422c00b4e9fa3fd-1,,1087,3e88197d1da226ad4422c00b4e9fa3fd,sífu,sífu,,,tsuchida1976,5241,,,,urine,False,False
+1087-b5c20611c9a4c98d9b06f5f728685c76-1,,1087,b5c20611c9a4c98d9b06f5f728685c76,símro,símro,,,tsuchida1976,5277,,,,"grease, fat",False,False
+1087-a8e8a03d6ed42174b148fd60195a3096-1,,1087,a8e8a03d6ed42174b148fd60195a3096,tahzucu,tahzucu,,,tsuchida1976,7254,,,,mulberry tree and fruit,False,False
+1087-7844f498b582da87b51c49db4fdde6f9-1,,1087,7844f498b582da87b51c49db4fdde6f9,timro,timro,,,tsuchida1976,4357,,,,flea,False,False
+1087-d4aefef44ccd52da1cb83382feb92235-1,,1087,d4aefef44ccd52da1cb83382feb92235,tmalə,tmalə,,,tsuchida1976,7923,,,,"to hear, listen",False,False
+1087-00b40a099eeaa871af3cbc67e22709f5-1,,1087,00b40a099eeaa871af3cbc67e22709f5,tmalə,tmalə,,,tsuchida1976,10760,,,,to hear; accept,False,False
+1087-55ddecda489615948abdde4f8ec7ed63-1,,1087,55ddecda489615948abdde4f8ec7ed63,tnoo,tnoo,,,tsuchida1976,6697,,,,a plant: Aralia decaisneana (Hance),False,False
+1087-e5f18c6746faca00f7d36f1955baa798-1,,1087,e5f18c6746faca00f7d36f1955baa798,tra-vto,tra-vto,,,tsuchida1976,5865,,,,vomit,False,False
+1087-379e86ff8a80f711680f9fb5d4b9560e-1,,1087,379e86ff8a80f711680f9fb5d4b9560e,tresi,tresi,,,tsuchida1976,1959,,,,rope,False,False
+1087-643a226803c582474d178e4535c694c1-1,,1087,643a226803c582474d178e4535c694c1,tro-cfuŋ-a,tro-cfuŋ-a,,,tsuchida1976,7116,,,,confluence of rivers,False,False
+1087-44f862630e03c7a0a5d1065f50ee4758-1,,1087,44f862630e03c7a0a5d1065f50ee4758,troe-creŋi,troe-creŋi,,,tsuchida1976,2202,,,,"to moan (of a man, as when sick)",False,False
+1087-d0c50c5b66eac1b6406e5d38e2885753-1,,1087,d0c50c5b66eac1b6406e5d38e2885753,trəfsə,trəfsə,,,tsuchida1976,12811,,,,a tree: Zelkova Formosana,False,False
+1087-35d6d33467aae9a2e3dccb4b6b027878-1,,1087,35d6d33467aae9a2e3dccb4b6b027878,turu,turu,,,tsuchida1976,8414,,,,three,False,False
+1087-24fc17c29290f4c7dd24792554bf5488-1,,1087,24fc17c29290f4c7dd24792554bf5488,ua-frihi,ua-frihi,,,tsuchida1976,7115,,,,the last,False,False
+1087-37970883737e43eeec028a16fe19ec9b-1,,1087,37970883737e43eeec028a16fe19ec9b,uŋo,uŋo,,,tsuchida1976,4753,,,,mushroom (generic),False,False
+1087-a72a2e1c751b6833a76bd77179027ce8-1,,1087,a72a2e1c751b6833a76bd77179027ce8,vhona,vhona,,,tsuchida1976,5956,,,,right (not left),False,False
+1087-24d27c169c2c881eb09a065116f2aa5c-1,,1087,24d27c169c2c881eb09a065116f2aa5c,voru,voru,,,tsuchida1976,5943,,,,eight,False,False
+1087-7973317bdaac700ecde1732199a4de51-1,,1087,7973317bdaac700ecde1732199a4de51,vri-na,vri-na,,,tsuchida1976,5998,,,,left side,False,False
+1087-16b6e00e620f2725dafdd82430f4e0bc-1,,1087,16b6e00e620f2725dafdd82430f4e0bc,vrocə,vrocə,,,tsuchida1976,5840,,,,blood vessel,False,False
+1087-abaecf8ca3f98dc13eeecbac263cd3ed-1,,1087,abaecf8ca3f98dc13eeecbac263cd3ed,zomə,zomə,,,tsuchida1976,4386,,,,bird,False,False
+1087-ffe181130430aff6386df37df36347f8-1,,1087,ffe181130430aff6386df37df36347f8,ósni,ósni,,,tsuchida1976,5089,,,,immediately,False,False
+1087-c7f5229a1bcc8ab9323b1bc13b961276-1,,1087,c7f5229a1bcc8ab9323b1bc13b961276,ŋ-hoʔə,ŋ-hoʔə,,,tsuchida1976,183,,,,pregnant,False,False
+1087-8a3fd5be41bff93b2015c23170ae25a1-1,,1087,8a3fd5be41bff93b2015c23170ae25a1,ŋ-ohcu,ŋ-ohcu,,,tsuchida1976,4412,,,,adrift,False,False
+1087-ec4cfa480673b7743a90300de75ca3bd-1,,1087,ec4cfa480673b7743a90300de75ca3bd,ŋoz-i,ŋoz-i,,,tsuchida1976,9146,,,,"leave, depart",False,False
+1087-9f7c0b2c8326238633d2ba7f066968f3-1,,1087,9f7c0b2c8326238633d2ba7f066968f3,ʔcuu,ʔcuu,,,tsuchida1976,7640,,,,louse (of head),False,False
+1087-fd7255a0901fff0dbec817d981823bfe-1,,1087,fd7255a0901fff0dbec817d981823bfe,ʔue,ʔue,,,tsuchida1976,4614,,,,rattan,False,False
+1088-86f9ca9cd7c73d15a09a5d522545e61b-1,,1088,86f9ca9cd7c73d15a09a5d522545e61b,frəʔə,frəʔə,,,,965,,,,domesticated pig,False,False
+19315-97a9bccc3dd6254bd19760d42178ace9-1,,19315,97a9bccc3dd6254bd19760d42178ace9,m-eimo-hʉ,m-eimo-hʉ,,,,7401,,,,fifty,False,False
