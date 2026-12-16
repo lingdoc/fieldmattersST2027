@@ -1,8 +1,8 @@
 # Field Matters 2027 Shared Task on Automatic Interlinear Glossing
 
-System repository for **Team `lingdoc`** in the **Field Matters 2027 Shared Task on Automatic Interlinear Glossing** (official task repository: [`field-matters/ST2027`](https://github.com)).
+System repository for **Team `lingdoc`** in the **Field Matters 2027 Shared Task on Automatic Interlinear Glossing** (official task repository: [`field-matters/ST2027`](https://github.com/field-matters/ST2027)).
 
-This system fine-tunes [`lecslab/glosslm`](https://huggingface.co) (a ByT5-based multilingual interlinear glossing model) using a **two-stage curriculum**—**Stage 1**: parallel, lexical, and morphological warm-up pretraining; **Stage 2**: IGT fine-tuning with dictionary hint conditioning and language-specific orthographic/morphological post-processing—across all three evaluation tracks:
+This system fine-tunes [`lecslab/glosslm`](https://huggingface.co/lecslab/glosslm) (a ByT5-based multilingual interlinear glossing model) using a **two-stage curriculum**—**Stage 1**: parallel, lexical, and morphological warm-up pretraining; **Stage 2**: IGT fine-tuning with dictionary hint conditioning and language-specific orthographic/morphological post-processing—across all three evaluation tracks:
 
 * **`existing_set` (5 languages):** Hokkaido Ainu (`ainu1240`), Gitxsan (`gitx1241`), Lezgian (`lezg1247`), Natügu (`natu1246`), Nyangbo (`nyan1302`)
 * **`new_set` (5 languages):** Amis (`amis1246`), Even (`even1260`), Japhug (`japh1234`), Mukri Kurdish (`mukr1239`), Tsou (`tsou1248`)
@@ -129,7 +129,7 @@ ST2027/
    ```
 2. **Resource Notes:**
    * All harvested per-language lookup lexicons (`resources/*/<iso>_merged_lexicon.json`) are pre-built and tracked directly in the repository.
-   * To keep the public repository compact, the 49 MB scanned PDF of John Batchelor's *Ainu–English–Japanese Dictionary* (`resources/phase_1/ain_batchelor_dict.pdf`, public domain on [Archive.org](https://archive.org)) is excluded from Git; its extracted entries are already cached in `resources/phase_1/ain_merged_lexicon.json`, and `harvest_lexicons.py` skips missing PDFs gracefully.
+   * To keep the public repository compact, the 49 MB scanned PDF of John Batchelor's *Ainu–English–Japanese Dictionary* (`resources/phase_1/ain_batchelor_dict.pdf`, public domain on [Archive.org](https://archive.org/details/ainuenglishjapan00batcuoft)) is excluded from Git; its extracted entries are already cached in `resources/phase_1/ain_merged_lexicon.json`, and `harvest_lexicons.py` skips missing PDFs gracefully.
    * `resources/phase_2/acd_cldf/` is filtered to the two target Formosan varieties (`amis1246` and `tsou1248`).
 
 ---
